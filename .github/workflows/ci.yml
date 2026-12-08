@@ -2,8 +2,14 @@ name: CI
 
 on:
   push:
-    branches: ["**"]
+    branches: [main]          # other branches are tested through their pull request, not twice
   pull_request:
+  workflow_dispatch:
+
+concurrency:
+  # A newer commit on the same branch or pull request replaces the run in progress (macOS runners are scarce).
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
