@@ -1,0 +1,43 @@
+/* Design system tokens: "studio console". Dark first; a light theme for bright rooms.
+   One accent (meter amber) for state and the primary action; LEDs carry status. */
+:root {
+  --desk: #1b1e24;          /* page background */
+  --panel: #23272f;         /* raised surfaces */
+  --panel-2: #2b303a;       /* inputs, hover */
+  --line: #343a45;          /* dividers */
+  --text: #e7e4dd;          /* console legend ivory */
+  --muted: #9aa0aa;
+  --signal: #f2b33d;        /* meter amber: primary action, focus, active */
+  --signal-ink: #1b1e24;    /* text on signal */
+  --link: #f2b33d;
+  --ok: #5cc28a;
+  --warn: #e8a33a;
+  --err: #e5615b;
+  --info: #7fa7d9;
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fs-1: 0.8125rem;        /* small print */
+  --fs-2: 0.9375rem;        /* body */
+  --fs-3: 1.125rem;         /* section title */
+  --fs-4: 1.5rem;           /* page title */
+  --fs-5: 2.25rem;          /* tempo readout */
+  --lh: 1.5;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px;
+  --r-sm: 4px;              /* controls */
+  --r-md: 8px;              /* panels */
+  --rail: 76px;
+  --strip: 64px;
+  --focus: 0 0 0 2px var(--desk), 0 0 0 4px var(--signal);
+  --t-fast: 120ms;
+}
+
+:root[data-theme="light"] {
+  --desk: #eceae5; --panel: #f7f6f2; --panel-2: #e2dfd8; --line: #cfcbc2;
+  --text: #22252b; --muted: #555b64; --signal: #e0a028; --signal-ink: #22252b; --link: #8a5a00;
+  --ok: #24804f; --warn: #a76400; --err: #b8352f; --info: #2f5f9a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0ms; }
+}

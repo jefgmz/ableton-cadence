@@ -1,0 +1,324 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "techno",
+ "name": "Techno",
+ "version": "1.0.0",
+ "description": "Hypnotic techno: driving kick, rolling bass, a repeating motif and slow development over long sections.",
+ "category": "genre",
+ "genre": "techno",
+ "mood": [
+  "hypnotic",
+  "dark"
+ ],
+ "tempo": {
+  "bpm": 130,
+  "range": [
+   124,
+   140
+  ]
+ },
+ "key": {
+  "root": "A",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "i",
+  "VII",
+  "i"
+ ],
+ "bars_per_chord": 2,
+ "humanize": 0.05,
+ "seed": 31,
+ "tags": [
+  "techno",
+  "dance",
+  "minimal"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69
+  },
+  {
+   "name": "Low End",
+   "color_index": 26
+  },
+  {
+   "name": "Music",
+   "color_index": 4
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Echo",
+      "Delay"
+     ],
+     "character": [
+      "dub",
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "production_notes": [
+  "Techno develops by small changes: filter, delay feedback and one element in or out every 8-16 bars."
+ ],
+ "tracks": [
+  {
+   "name": "Kick",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "909 Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.85
+   },
+   "clip": {
+    "pattern": "drums/techno_drive",
+    "voices": [
+     "kick"
+    ]
+   }
+  },
+  {
+   "name": "Hats & Perc",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 2,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "909 Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.7,
+    "sends": {
+     "Reverb": 0.1
+    }
+   },
+   "clip": {
+    "pattern": "drums/techno_drive",
+    "voices": [
+     "hat_closed",
+     "hat_open",
+     "clap",
+     "rim",
+     "perc"
+    ]
+   }
+  },
+  {
+   "name": "Rumble",
+   "role": "bass",
+   "group": "Low End",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "analog"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "filter",
+     "preferred": [
+      "Auto Filter"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "saturation",
+     "preferred": [
+      "Saturator"
+     ],
+     "character": [
+      "warm"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.75
+   },
+   "clip": {
+    "pattern": "bass/rolling_16ths"
+   },
+   "notes": "A rolling bass under the kick; the filter keeps it dark."
+  },
+  {
+   "name": "Motif",
+   "role": "lead",
+   "group": "Music",
+   "priority": 4,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "fm",
+     "percussive"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Delay": 0.3
+    }
+   },
+   "clip": {
+    "pattern": "motif/pendulum",
+    "center": 60
+   }
+  },
+  {
+   "name": "Stabs",
+   "role": "chords",
+   "group": "Music",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "digital"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Reverb": 0.3,
+     "Delay": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "chords/offbeat_stabs",
+    "variation": "C"
+   }
+  },
+  {
+   "name": "Atmosphere",
+   "role": "pad",
+   "group": "Music",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "texture",
+    "character": [
+     "evolving"
+    ]
+   },
+   "mixer": {
+    "volume": 0.45,
+    "sends": {
+     "Reverb": 0.5
+    }
+   },
+   "clip": {
+    "pattern": "chords/sustained"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 16,
+   "energy": 0.4,
+   "tracks": [
+    "Kick",
+    "Hats & Perc"
+   ]
+  },
+  {
+   "name": "Build",
+   "kind": "build",
+   "bars": 16,
+   "energy": 0.6,
+   "tracks": [
+    "Kick",
+    "Hats & Perc",
+    "Rumble",
+    "Motif"
+   ]
+  },
+  {
+   "name": "Peak",
+   "kind": "drop",
+   "bars": 32,
+   "energy": 0.95
+  },
+  {
+   "name": "Break",
+   "kind": "breakdown",
+   "bars": 16,
+   "energy": 0.3,
+   "tier": "standard",
+   "tracks": [
+    "Motif",
+    "Stabs",
+    "Atmosphere"
+   ]
+  },
+  {
+   "name": "Peak 2",
+   "kind": "drop",
+   "bars": 32,
+   "energy": 1.0,
+   "tier": "advanced"
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 16,
+   "energy": 0.35,
+   "tracks": [
+    "Kick",
+    "Hats & Perc"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

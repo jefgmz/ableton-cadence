@@ -1,0 +1,176 @@
+{
+ "name": "Lo-fi hip hop session",
+ "description": "Session started from the Lo-fi hip hop guide",
+ "genre": "lofi",
+ "tempo": 80.0,
+ "time_signature": [
+  4,
+  4
+ ],
+ "key": "Eb",
+ "scale": "major",
+ "progression": "IVmaj7 iii7 ii7 Imaj7",
+ "bars_per_chord": 1,
+ "humanize": 0.0,
+ "seed": 1,
+ "sections": [
+  {
+   "name": "GUIDE",
+   "bars": 4,
+   "guide": true
+  },
+  {
+   "name": "Intro",
+   "bars": 4
+  },
+  {
+   "name": "A",
+   "bars": 16
+  },
+  {
+   "name": "B",
+   "bars": 16
+  },
+  {
+   "name": "A2",
+   "bars": 16
+  },
+  {
+   "name": "Outro",
+   "bars": 4
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "name": "Reverb",
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "Lo-Fi Tech Kit",
+     "Boom Bap Kit"
+    ],
+    "category": [
+     "drums",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [
+    {
+     "name": "Vinyl Distortion",
+     "params": {
+      "Crackle Volume": "20%"
+     }
+    }
+   ],
+   "mixer": {
+    "volume": 0.75
+   },
+   "color_index": 69,
+   "part": {
+    "kind": "drums",
+    "pattern": "lofi",
+    "clip_name": "GUIDE Drums: lofi"
+   },
+   "sections": {
+    "Intro": null,
+    "A": null,
+    "B": null,
+    "A2": null,
+    "Outro": null
+   }
+  },
+  {
+   "name": "Keys",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "E-Piano Dreamy",
+     "E-Piano MKI Mellow"
+    ],
+    "category": [
+     "sounds",
+     "instruments",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [
+    {
+     "name": "Auto Filter"
+    },
+    {
+     "name": "Vinyl Distortion"
+    }
+   ],
+   "mixer": {
+    "volume": 0.68,
+    "sends": {
+     "Reverb": 0.3
+    }
+   },
+   "color_index": 26,
+   "part": {
+    "kind": "chords",
+    "style": "sustained",
+    "center": 62,
+    "clip_name": "GUIDE Keys: IVmaj7-iii7-ii7-Imaj7"
+   },
+   "sections": {
+    "Intro": null,
+    "A": null,
+    "B": null,
+    "A2": null,
+    "Outro": null
+   }
+  },
+  {
+   "name": "Bass",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "Upright Ambient Bass",
+     "Wood Bass"
+    ],
+    "category": [
+     "sounds",
+     "instruments",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [],
+   "mixer": {
+    "volume": 0.72
+   },
+   "color_index": 13,
+   "part": {
+    "kind": "bass",
+    "style": "root_whole",
+    "octave": 1,
+    "clip_name": "GUIDE Bass: IVmaj7-iii7-ii7-Imaj7"
+   },
+   "sections": {
+    "Intro": null,
+    "A": null,
+    "B": null,
+    "A2": null,
+    "Outro": null
+   }
+  }
+ ],
+ "locators": true
+}

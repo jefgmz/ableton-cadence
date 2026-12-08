@@ -1,0 +1,140 @@
+{
+ "assumptions": [
+  "No key given: the style's default key will be chosen",
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "Key E phrygian chosen from the style's scales",
+  "Tempo 135 BPM from the style's range [60, 180]"
+ ],
+ "chords": [
+  "Em7",
+  "Am7",
+  "G7",
+  "Fmaj7"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "IDM: irregular at 135 BPM in 7/8. Form: through composed.",
+   "topic": "style"
+  },
+  {
+   "text": "i (E): tonic (rest), tension 0.1; iv (A): predominant (movement), tension 0.5; III (G): tonic (rest), tension 0.1; bII (F): predominant (movement), tension 0.6",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick breakbeat, snare backbeat, hats sixteenth, swing 0.00.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (8 bars, energy 0.8)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "E phrygian",
+ "production_notes": [
+  "Rules are prompts, not limits: displace, mangle, resample",
+  "Odd meters welcome"
+ ],
+ "progression": [
+  "i",
+  "iv",
+  "III",
+  "bII"
+ ],
+ "sections": [
+  {
+   "bars": 8,
+   "energy": 0.8,
+   "name": "Loop",
+   "roles": [
+    "drums",
+    "bass",
+    "pad",
+    "arp"
+   ]
+  }
+ ],
+ "style": "experimental/idm",
+ "tempo_bpm": 135.0,
+ "time_signature": "7/8",
+ "title": "experimental idm loop in 7/8",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "drums: kick breakbeat, snare backbeat, hats sixteenth, swing 50%",
+     "notes": 152
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Glas Kit",
+    "Quark Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: offbeat over i iv III bII",
+     "notes": 16
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Granite Shard",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "pad: sustained over i iv III bII",
+     "notes": 32
+    }
+   },
+   "name": "Pad",
+   "role": "pad",
+   "sound": [
+    "Spektrum",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "arp: arp_updown over i iv III bII",
+     "notes": 60
+    }
+   },
+   "name": "Arp",
+   "role": "arp",
+   "sound": [
+    "Glitch Sequence",
+    "Drift",
+    "Analog"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [],
+  "passed": true,
+  "review_status": "draft",
+  "score": 1.0,
+  "warnings": 0
+ }
+}

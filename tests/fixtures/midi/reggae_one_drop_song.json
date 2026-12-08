@@ -1,0 +1,337 @@
+{
+ "assumptions": [
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "Tempo 76 BPM from the style's range [66, 90]"
+ ],
+ "chords": [
+  "Dm",
+  "Gm"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Reggae: swung, laid_back at 76 BPM in 4/4. Form: verse hook.",
+   "topic": "style"
+  },
+  {
+   "text": "i (D): tonic (rest), tension 0.1; iv (G): predominant (movement), tension 0.5",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick one_drop, snare one_drop, hats eighth, swing 0.30.",
+   "topic": "groove"
+  },
+  {
+   "text": "Intro (4 bars, energy 0.4) → Hook (8 bars, energy 0.8) → Verse (16 bars, energy 0.6) → Hook 2 (8 bars, energy 0.8) → Verse 2 (16 bars, energy 0.7) → Hook 3 (8 bars, energy 0.9) → Outro (4 bars, energy 0.4)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "D minor",
+ "production_notes": [
+  "Bass and kick loudest",
+  "Skank short, panned, high-passed",
+  "Dub throws on the delay"
+ ],
+ "progression": [
+  "i",
+  "iv"
+ ],
+ "sections": [
+  {
+   "bars": 4,
+   "energy": 0.4,
+   "name": "Intro",
+   "roles": [
+    "drums"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.85,
+   "name": "Hook",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "keys",
+    "lead"
+   ]
+  },
+  {
+   "bars": 16,
+   "energy": 0.6,
+   "name": "Verse",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "keys"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.85,
+   "name": "Hook 2",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "keys",
+    "lead"
+   ]
+  },
+  {
+   "bars": 16,
+   "energy": 0.65,
+   "name": "Verse 2",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "keys"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.9,
+   "name": "Hook 3",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "keys",
+    "lead"
+   ]
+  },
+  {
+   "bars": 4,
+   "energy": 0.4,
+   "name": "Outro",
+   "roles": [
+    "drums",
+    "bass"
+   ]
+  }
+ ],
+ "style": "reggae",
+ "tempo_bpm": 76.0,
+ "time_signature": "4/4",
+ "title": "roots reggae song in D minor",
+ "tracks": [
+  {
+   "clips": {
+    "Hook": {
+     "bars": 8,
+     "description": "drums: kick one_drop, snare one_drop, hats eighth, swing 55%",
+     "notes": 82
+    },
+    "Hook 2": {
+     "bars": 8,
+     "description": "drums: kick one_drop, snare one_drop, hats eighth, swing 55%",
+     "notes": 82
+    },
+    "Hook 3": {
+     "bars": 8,
+     "description": "drums: kick one_drop, snare one_drop, hats eighth, swing 55%",
+     "notes": 82
+    },
+    "Intro": {
+     "bars": 4,
+     "description": "drums: kick one_drop, snare one_drop, hats eighth, swing 55%",
+     "notes": 44
+    },
+    "Outro": {
+     "bars": 4,
+     "description": "drums: kick one_drop, snare one_drop, hats eighth, swing 55%",
+     "notes": 41
+    },
+    "Verse": {
+     "bars": 8,
+     "description": "drums: kick one_drop, snare one_drop, hats eighth, swing 55%",
+     "notes": 88
+    },
+    "Verse 2": {
+     "bars": 8,
+     "description": "drums: kick one_drop, snare one_drop, hats eighth, swing 55%",
+     "notes": 88
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Selectah Kit",
+    "Riddim Rager Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Hook": {
+     "bars": 8,
+     "description": "bass: reggae over i iv, swing 55%",
+     "notes": 40
+    },
+    "Hook 2": {
+     "bars": 8,
+     "description": "bass: reggae over i iv, swing 55%",
+     "notes": 40
+    },
+    "Hook 3": {
+     "bars": 8,
+     "description": "bass: reggae over i iv, swing 55%",
+     "notes": 40
+    },
+    "Outro": {
+     "bars": 4,
+     "description": "bass: reggae over i iv, swing 55%",
+     "notes": 20
+    },
+    "Verse": {
+     "bars": 8,
+     "description": "bass: reggae over i iv, swing 55%",
+     "notes": 40
+    },
+    "Verse 2": {
+     "bars": 8,
+     "description": "bass: reggae over i iv, swing 55%",
+     "notes": 40
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Skanker Bass",
+    "Selekta Bass",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Hook": {
+     "bars": 8,
+     "description": "chords: skank over i iv, swing 55%",
+     "notes": 54
+    },
+    "Hook 2": {
+     "bars": 8,
+     "description": "chords: skank over i iv, swing 55%",
+     "notes": 54
+    },
+    "Hook 3": {
+     "bars": 8,
+     "description": "chords: skank over i iv, swing 55%",
+     "notes": 54
+    },
+    "Verse": {
+     "bars": 8,
+     "description": "chords: skank over i iv, swing 55%",
+     "notes": 54
+    },
+    "Verse 2": {
+     "bars": 8,
+     "description": "chords: skank over i iv, swing 55%",
+     "notes": 54
+    }
+   },
+   "name": "Chords",
+   "role": "chords",
+   "sound": [
+    "Reggae Chords Guitar",
+    "Clav Clean",
+    "E-Piano MKI Mellow"
+   ]
+  },
+  {
+   "clips": {
+    "Hook": {
+     "bars": 8,
+     "description": "keys: bubble over i iv, swing 55%",
+     "notes": 180
+    },
+    "Hook 2": {
+     "bars": 8,
+     "description": "keys: bubble over i iv, swing 55%",
+     "notes": 180
+    },
+    "Hook 3": {
+     "bars": 8,
+     "description": "keys: bubble over i iv, swing 55%",
+     "notes": 180
+    },
+    "Verse": {
+     "bars": 8,
+     "description": "keys: bubble over i iv, swing 55%",
+     "notes": 180
+    },
+    "Verse 2": {
+     "bars": 8,
+     "description": "keys: bubble over i iv, swing 55%",
+     "notes": 180
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "Organ Percussive",
+    "Organ Basic",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Hook": {
+     "bars": 8,
+     "description": "lead: sparse over i iv, swing 55%",
+     "notes": 8
+    },
+    "Hook 2": {
+     "bars": 8,
+     "description": "lead: sparse over i iv, swing 55%",
+     "notes": 8
+    },
+    "Hook 3": {
+     "bars": 8,
+     "description": "lead: sparse over i iv, swing 55%",
+     "notes": 8
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Air Flute Magnus",
+    "Basic Silk Horns",
+    "Drift"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [
+   {
+    "area": "phrase",
+    "detail": "longest run 8",
+    "name": "no long repeated-note runs",
+    "section": "Hook",
+    "status": "warn",
+    "track": "Lead"
+   },
+   {
+    "area": "phrase",
+    "detail": "100% steps",
+    "name": "mostly stepwise with some leaps",
+    "section": "Hook",
+    "status": "warn",
+    "track": "Lead"
+   }
+  ],
+  "passed": true,
+  "review_status": "draft",
+  "score": 0.992,
+  "warnings": 2
+ }
+}

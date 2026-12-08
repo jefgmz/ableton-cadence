@@ -1,0 +1,111 @@
+{
+ "id": "rock",
+ "name": "Rock",
+ "aliases": [
+  "rock music",
+  "indie rock",
+  "alternative"
+ ],
+ "tempo": {
+  "range": [
+   90,
+   160
+  ],
+  "typical": 120
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "backbeat",
+  "snare": "backbeat",
+  "hats": "eighth",
+  "swing": 0.0,
+  "feel": [
+   "straight"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Dry Session Kit",
+    "Acoustic Core Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Electric Driven Bass",
+    "Electric Basic Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_eighths",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Power Chords Guitar",
+    "Clean Basic Guitar",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "pop_pulse"
+  },
+  "lead": {
+   "sound": [
+    "Strat Bright Guitar",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "counter"
+  }
+ },
+ "harmony": {
+  "style": "modal_major",
+  "scales": [
+   "major",
+   "mixolydian",
+   "minor_pentatonic"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "pop_song",
+  "section_bars": 8
+ },
+ "production": [
+  "Real drums feel: vary velocity",
+  "Guitars doubled and panned",
+  "Bass locks with the kick"
+ ],
+ "subgenres": {
+  "punk": {
+   "name": "Punk",
+   "tempo": {
+    "typical": 170,
+    "range": [
+     150,
+     200
+    ]
+   },
+   "rhythm": {
+    "hats": "eighth"
+   }
+  },
+  "indie": {
+   "name": "Indie rock",
+   "tempo": {
+    "typical": 118
+   }
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "jazz",
+ "name": "Jazz",
+ "aliases": [
+  "bebop",
+  "jazz music",
+  "jazzy"
+ ],
+ "tempo": {
+  "range": [
+   60,
+   220
+  ],
+  "typical": 140
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "sparse",
+  "snare": "none",
+  "hats": "quarter",
+  "swing": 0.66,
+  "feel": [
+   "swung"
+  ],
+  "percussion": [
+   {
+    "voice": "ride",
+    "hits": 4,
+    "rotation": 0
+   }
+  ],
+  "swing_unit": 0.5
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Dry Session Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Upright Bass",
+    "Upright Close Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "walking",
+   "octave": 1
+  },
+  "keys": {
+   "sound": [
+    "Grand Piano",
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "broken"
+  },
+  "lead": {
+   "sound": [
+    "Sax Lead",
+    "Basic Silk Horns",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "counter"
+  }
+ },
+ "harmony": {
+  "style": "jazz",
+  "scales": [
+   "major",
+   "dorian",
+   "mixolydian"
+  ],
+  "extensions": "extended",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "head_solos",
+  "section_bars": 32
+ },
+ "production": [
+  "Swing feel on ride and hats",
+  "Walking bass outlines chord tones",
+  "Comping leaves space for the soloist"
+ ],
+ "subgenres": {
+  "modal_jazz": {
+   "name": "Modal jazz",
+   "harmony": {
+    "style": "modal_minor",
+    "scales": [
+     "dorian"
+    ],
+    "bars_per_chord": 4
+   }
+  },
+  "jazz_funk": {
+   "name": "Jazz-funk",
+   "tempo": {
+    "typical": 100
+   },
+   "rhythm": {
+    "kick": "breakbeat",
+    "snare": "backbeat",
+    "hats": "sixteenth",
+    "swing": 0.2
+   },
+   "roles": {
+    "bass": {
+     "style": "octave"
+    }
+   }
+  }
+ }
+}

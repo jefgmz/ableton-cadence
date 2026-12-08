@@ -1,0 +1,284 @@
+{
+ "id": "reggae",
+ "name": "Reggae",
+ "aliases": [
+  "roots reggae",
+  "roots",
+  "one drop"
+ ],
+ "tempo": {
+  "range": [
+   66,
+   90
+  ],
+  "typical": 76
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "one_drop",
+  "snare": "one_drop",
+  "snare_voice": "rim",
+  "hats": "eighth",
+  "swing": 0.3,
+  "feel": [
+   "swung",
+   "laid_back"
+  ],
+  "pocket": {
+   "chords": 0.008,
+   "keys": 0.004
+  }
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Selectah Kit",
+    "Riddim Rager Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Skanker Bass",
+    "Selekta Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "reggae",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Reggae Chords Guitar",
+    "Clav Clean",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "skank"
+  },
+  "keys": {
+   "sound": [
+    "Organ Percussive",
+    "Organ Basic",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "bubble"
+  },
+  "lead": {
+   "sound": [
+    "Air Flute Magnus",
+    "Basic Silk Horns",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sparse"
+  }
+ },
+ "harmony": {
+  "style": "two_chord_minor",
+  "scales": [
+   "minor",
+   "dorian",
+   "major"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "verse_hook",
+  "section_bars": 8
+ },
+ "production": [
+  "Bass and kick loudest",
+  "Skank short, panned, high-passed",
+  "Dub throws on the delay"
+ ],
+ "subgenres": {
+  "steppers": {
+   "name": "Steppers",
+   "rhythm": {
+    "kick": "steppers"
+   },
+   "roles": {
+    "bass": {
+     "style": "steppers_bass"
+    }
+   }
+  },
+  "dub": {
+   "name": "Dub",
+   "arrangement": {
+    "form": "loop",
+    "section_bars": 16
+   },
+   "production": [
+    "Mute and unmute instruments live",
+    "Spring reverb and tape delay"
+   ]
+  },
+  "lovers_rock": {
+   "name": "Lovers rock",
+   "tempo": {
+    "typical": 80
+   },
+   "harmony": {
+    "style": "functional_major"
+   }
+  },
+  "reggae_fusion": {
+   "name": "Reggae fusion",
+   "tempo": {
+    "typical": 92,
+    "range": [
+     85,
+     100
+    ]
+   },
+   "harmony": {
+    "style": "functional_minor",
+    "extensions": "sevenths"
+   },
+   "roles": {
+    "keys": {
+     "sound": [
+      "E-Piano Rhodish",
+      "E-Piano MKI Mellow",
+      "Electric",
+      "Grand Piano"
+     ],
+     "style": "broken"
+    }
+   },
+   "production": [
+    "Reggae groove with pop/R&B harmony"
+   ]
+  },
+  "ska": {
+   "name": "Ska",
+   "aliases": [
+    "ska jamaicano",
+    "two tone",
+    "2 tone"
+   ],
+   "tempo": {
+    "typical": 128,
+    "range": [
+     108,
+     160
+    ]
+   },
+   "rhythm": {
+    "kick": "half_note",
+    "snare": "backbeat",
+    "snare_voice": "snare",
+    "hats": "eighth",
+    "open_hat_offbeat": true,
+    "swing": 0.2,
+    "feel": [
+     "upbeat",
+     "bouncy"
+    ]
+   },
+   "harmony": {
+    "style": "three_chord",
+    "scales": [
+     "major",
+     "minor"
+    ],
+    "extensions": "triads"
+   },
+   "roles": {
+    "bass": {
+     "style": "walking"
+    },
+    "chords": {
+     "style": "double_skank",
+     "sound": [
+      "Clean Basic Guitar",
+      "Reggae Chords Guitar",
+      "Electric"
+     ]
+    },
+    "keys": {
+     "style": "skank",
+     "sound": [
+      "Organ Soft",
+      "Organ Basic",
+      "Grand Piano"
+     ]
+    },
+    "lead": {
+     "style": "hook",
+     "sound": [
+      "Basic Silk Horns",
+      "Drift",
+      "Analog"
+     ]
+    }
+   },
+   "arrangement": {
+    "form": "verse_hook",
+    "section_bars": 8
+   },
+   "production": [
+    "Guitar upstrokes on every off-beat; the walking bass and the horns carry the tune"
+   ]
+  },
+  "rocksteady": {
+   "name": "Rocksteady",
+   "aliases": [
+    "rock steady"
+   ],
+   "tempo": {
+    "typical": 80,
+    "range": [
+     70,
+     92
+    ]
+   },
+   "rhythm": {
+    "kick": "one_drop",
+    "snare": "one_drop",
+    "hats": "eighth",
+    "swing": 0.3
+   },
+   "harmony": {
+    "style": "three_chord",
+    "scales": [
+     "major",
+     "minor"
+    ],
+    "extensions": "triads"
+   },
+   "roles": {
+    "bass": {
+     "style": "reggae"
+    },
+    "chords": {
+     "style": "skank"
+    },
+    "keys": {
+     "style": "bubble"
+    }
+   },
+   "arrangement": {
+    "form": "pop_song",
+    "section_bars": 8
+   },
+   "production": [
+    "Slower than ska, the bass gets melodic and the guitar settles on 2 and 4"
+   ]
+  }
+ }
+}

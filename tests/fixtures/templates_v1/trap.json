@@ -1,0 +1,168 @@
+{
+  "name": "trap",
+  "genre": "trap",
+  "description": "Trap: half-time drums with rolling hats, long 808, dark minor pad and bell lead.",
+  "tempo": 140,
+  "time_signature": [
+    4,
+    4
+  ],
+  "key": "C#",
+  "scale": "minor",
+  "progression": "i VI iv v",
+  "bars_per_chord": 2,
+  "humanize": 0.05,
+  "seed": 13,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": 4
+    },
+    {
+      "name": "Hook",
+      "bars": 8
+    },
+    {
+      "name": "Verse",
+      "bars": 16
+    },
+    {
+      "name": "Hook 2",
+      "bars": 8
+    }
+  ],
+  "returns": [
+    {
+      "name": "Reverb",
+      "effects": [
+        {
+          "name": "Reverb",
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Drums",
+      "color_index": 69,
+      "instrument": {
+        "category": [
+          "drums",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Street Mind Kit",
+          "808 Core Kit"
+        ]
+      },
+      "mixer": {
+        "volume": 0.8
+      },
+      "part": {
+        "kind": "drums",
+        "pattern": "trap"
+      },
+      "sections": {
+        "Intro": null
+      }
+    },
+    {
+      "name": "808",
+      "color_index": 13,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Sub 808 Pitch Boom",
+          "808 Pure",
+          "Operator"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Saturator"
+        }
+      ],
+      "mixer": {
+        "volume": 0.82
+      },
+      "part": {
+        "kind": "bass",
+        "style": "sub_808",
+        "octave": 1
+      },
+      "sections": {
+        "Intro": null
+      }
+    },
+    {
+      "name": "Pad",
+      "color_index": 40,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Dark Corner Pad",
+          "Dark Poly Pad",
+          "Wavetable"
+        ]
+      },
+      "mixer": {
+        "volume": 0.55,
+        "sends": {
+          "Reverb": 0.35
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "sustained",
+        "center": 60
+      }
+    },
+    {
+      "name": "Bells",
+      "color_index": 5,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Basic Bells",
+          "Dusty Bells",
+          "Operator"
+        ]
+      },
+      "mixer": {
+        "volume": 0.58,
+        "sends": {
+          "Reverb": 0.3
+        }
+      },
+      "part": {
+        "kind": "lead",
+        "style": "hook",
+        "center": 79
+      },
+      "sections": {
+        "Verse": {
+          "style": "counter"
+        }
+      }
+    }
+  ]
+}

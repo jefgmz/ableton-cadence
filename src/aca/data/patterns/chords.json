@@ -1,0 +1,1322 @@
+{
+ "format": "aca.patterns",
+ "schema_version": 1,
+ "patterns": [
+  {
+   "id": "chords/sustained",
+   "role": "chords",
+   "name": "Sustained",
+   "description": "Whole-bar voiced chords for pads and organs.",
+   "tags": [
+    "ambient",
+    "cinematic",
+    "pop",
+    "electronic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 16,
+       "tone": "chord",
+       "vel": 80
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 8,
+       "tone": "chord",
+       "vel": 80
+      },
+      {
+       "at": 8,
+       "len": 8,
+       "tone": "chord",
+       "vel": 74
+      }
+     ]
+    }
+   },
+   "voicing": "spread"
+  },
+  {
+   "id": "chords/offbeat_stabs",
+   "role": "chords",
+   "name": "Off-beat stabs",
+   "description": "Short chord stabs on the off-beats: house and dub.",
+   "tags": [
+    "house",
+    "electronic",
+    "reggae"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 9,
+       "len": 1,
+       "tone": "chord",
+       "vel": 80
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "chord",
+       "vel": 92
+      }
+     ]
+    },
+    "C": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "chord",
+       "vel": 96
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "chord",
+       "vel": 80
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 84
+      },
+      {
+       "at": 11,
+       "len": 1,
+       "tone": "chord",
+       "vel": 80
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90
+      }
+     ]
+    }
+   },
+   "feel": {
+    "swing": 0.15
+   }
+  },
+  {
+   "id": "chords/pop_quarters",
+   "role": "chords",
+   "name": "Pop quarters",
+   "description": "Even quarter-note chords that sit under a vocal.",
+   "tags": [
+    "pop",
+    "rock",
+    "songwriting"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 3,
+       "tone": "chord",
+       "vel": 86
+      },
+      {
+       "at": 4,
+       "len": 3,
+       "tone": "chord",
+       "vel": 86
+      },
+      {
+       "at": 8,
+       "len": 3,
+       "tone": "chord",
+       "vel": 86
+      },
+      {
+       "at": 12,
+       "len": 3,
+       "tone": "chord",
+       "vel": 86
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "chord",
+       "vel": 90
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "chord",
+       "vel": 78
+      },
+      {
+       "at": 8,
+       "len": 6,
+       "tone": "chord",
+       "vel": 86
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "chord",
+       "vel": 78
+      }
+     ]
+    }
+   },
+   "voicing": "close"
+  },
+  {
+   "id": "chords/skank",
+   "role": "chords",
+   "name": "Skank",
+   "description": "Short chords on beats 2 and 4: the reggae guitar and keys role.",
+   "tags": [
+    "reggae"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 4,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 12,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 4,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 70
+      },
+      {
+       "at": 12,
+       "len": 1,
+       "tone": "chord",
+       "vel": 92
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "chord",
+       "vel": 70
+      }
+     ]
+    }
+   },
+   "feel": {
+    "swing": 0.3,
+    "pocket": 0.008
+   }
+  },
+  {
+   "id": "chords/organ_bubble",
+   "role": "chords",
+   "name": "Organ bubble",
+   "description": "The reggae organ 'bubble': a short chord on every off-beat eighth with a softer sixteenth right after it, low in the register, under the guitar skank. Swing makes it bounce.",
+   "tags": [
+    "reggae",
+    "dub",
+    "rocksteady",
+    "dancehall"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "voicing": "close",
+   "center": 55,
+   "feel": {
+    "swing": 0.3
+   },
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 86,
+       "gate": 0.6
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "chord",
+       "vel": 62,
+       "gate": 0.6
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 86,
+       "gate": 0.6
+      },
+      {
+       "at": 7,
+       "len": 1,
+       "tone": "chord",
+       "vel": 62,
+       "gate": 0.6
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 86,
+       "gate": 0.6
+      },
+      {
+       "at": 11,
+       "len": 1,
+       "tone": "chord",
+       "vel": 62,
+       "gate": 0.6
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "chord",
+       "vel": 86,
+       "gate": 0.6
+      },
+      {
+       "at": 15,
+       "len": 1,
+       "tone": "chord",
+       "vel": 62,
+       "gate": 0.6
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 86,
+       "gate": 0.6
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "chord",
+       "vel": 62,
+       "gate": 0.6
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 86,
+       "gate": 0.6
+      },
+      {
+       "at": 7,
+       "len": 1,
+       "tone": "chord",
+       "vel": 62,
+       "gate": 0.6
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 86,
+       "gate": 0.6
+      },
+      {
+       "at": 11,
+       "len": 1,
+       "tone": "chord",
+       "vel": 62,
+       "gate": 0.6
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "chord",
+       "vel": 84,
+       "gate": 0.8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "chords/rnb_comp",
+   "role": "chords",
+   "name": "R&B comp",
+   "description": "Laid-back comp with anticipations, suited to electric piano.",
+   "tags": [
+    "rnb",
+    "soul",
+    "hiphop",
+    "jazz"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "chord",
+       "vel": 82
+      },
+      {
+       "at": 7,
+       "len": 3,
+       "tone": "chord",
+       "vel": 74
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "chord",
+       "vel": 78
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 3,
+       "tone": "chord",
+       "vel": 84
+      },
+      {
+       "at": 3,
+       "len": 4,
+       "tone": "chord",
+       "vel": 74
+      },
+      {
+       "at": 10,
+       "len": 4,
+       "tone": "chord",
+       "vel": 80
+      }
+     ]
+    }
+   },
+   "feel": {
+    "swing": 0.25,
+    "pocket": 0.01
+   }
+  },
+  {
+   "id": "chords/power",
+   "role": "chords",
+   "name": "Power chords",
+   "description": "Root and fifth 8ths for rock guitars and synth pads.",
+   "tags": [
+    "rock",
+    "pop"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 90
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "root",
+       "vel": 100
+      },
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "fifth",
+       "vel": 96
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root",
+       "vel": 90
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 86
+      },
+      {
+       "at": 8,
+       "len": 8,
+       "tone": "root",
+       "vel": 96
+      },
+      {
+       "at": 8,
+       "len": 8,
+       "tone": "fifth",
+       "vel": 92
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "chords/waltz",
+   "role": "chords",
+   "name": "Waltz chords",
+   "description": "Chords on beats 2 and 3 (3/4).",
+   "tags": [
+    "pop",
+    "folk",
+    "cinematic"
+   ],
+   "meters": [
+    [
+     3,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 4,
+       "len": 3,
+       "tone": "chord",
+       "vel": 80
+      },
+      {
+       "at": 8,
+       "len": 3,
+       "tone": "chord",
+       "vel": 76
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 12,
+       "tone": "chord",
+       "vel": 74
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "chords/six_eight",
+   "role": "chords",
+   "name": "Six-eight chords",
+   "description": "Broken triplet-feel chords (6/8).",
+   "tags": [
+    "pop",
+    "soul",
+    "ballad"
+   ],
+   "meters": [
+    [
+     6,
+     8
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "chord",
+       "vel": 82
+      },
+      {
+       "at": 6,
+       "len": 6,
+       "tone": "chord",
+       "vel": 78
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "root",
+       "vel": 80
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "third",
+       "vel": 72
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 72
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root",
+       "vel": 78
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "third",
+       "vel": 70
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "fifth",
+       "vel": 70
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "chords/montuno",
+   "role": "chords",
+   "name": "Piano montuno",
+   "description": "A one-bar piano guajeo: chord tones doubled in octaves on a syncopated eighth figure (draft: real montunos are written against the clave).",
+   "tags": [
+    "latin",
+    "salsa",
+    "son",
+    "timba"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "center": 72,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "v3",
+       "vel": 92,
+       "gate": 0.85
+      },
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "v3",
+       "vel": 80,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "v1",
+       "vel": 82,
+       "gate": 0.85
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "v1",
+       "vel": 70,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "v2",
+       "vel": 90,
+       "gate": 0.85
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "v2",
+       "vel": 78,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "v1",
+       "vel": 80,
+       "gate": 0.85
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "v1",
+       "vel": 68,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "v3",
+       "vel": 88,
+       "gate": 0.85
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "v3",
+       "vel": 76,
+       "oct": -1,
+       "gate": 0.85
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "v2",
+       "vel": 88,
+       "gate": 0.85
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "v2",
+       "vel": 76,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "v3",
+       "vel": 82,
+       "gate": 0.85
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "v3",
+       "vel": 70,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "v1",
+       "vel": 90,
+       "gate": 0.85
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "v1",
+       "vel": 78,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "v2",
+       "vel": 80,
+       "gate": 0.85
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "v2",
+       "vel": 68,
+       "oct": -1,
+       "gate": 0.85
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "v3",
+       "vel": 86,
+       "gate": 0.85
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "v3",
+       "vel": 74,
+       "oct": -1,
+       "gate": 0.85
+      }
+     ]
+    }
+   },
+   "max_voices": 3
+  },
+  {
+   "id": "chords/requinto",
+   "role": "chords",
+   "name": "Requinto arpeggio",
+   "description": "Bolero and bachata guitar: the bass note on the beat, the chord arpeggiated up and back in eighths.",
+   "tags": [
+    "latin",
+    "bolero",
+    "bachata",
+    "ballad"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "center": 64,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "root",
+       "vel": 86,
+       "oct": -1
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "v2",
+       "vel": 78
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "v3",
+       "vel": 84
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "v4",
+       "vel": 78
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "v3",
+       "vel": 84
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "v2",
+       "vel": 78
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "v3",
+       "vel": 84
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "v4",
+       "vel": 78
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "root",
+       "vel": 86,
+       "oct": -1
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "v3",
+       "vel": 78
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "v4",
+       "vel": 84
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "v2",
+       "vel": 78
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "v4",
+       "vel": 84
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "v3",
+       "vel": 78
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "v2",
+       "vel": 84
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "v1",
+       "vel": 78
+      }
+     ]
+    }
+   },
+   "max_voices": 3
+  },
+  {
+   "id": "chords/upstroke",
+   "role": "chords",
+   "name": "Ska upstroke",
+   "description": "Short guitar upstrokes on every off-beat eighth: ska and early reggae.",
+   "tags": [
+    "ska",
+    "reggae",
+    "rocksteady"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "feel": {
+    "swing": 0.2
+   },
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.6
+      },
+      {
+       "at": 15,
+       "len": 1,
+       "tone": "chord",
+       "vel": 66,
+       "gate": 0.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "chords/cumbia_offbeat",
+   "role": "chords",
+   "name": "Cumbia off-beats",
+   "description": "Guitar or piano chords on the off-beats with a lighter one on the beat: the cumbia comp under the accordion.",
+   "tags": [
+    "latin",
+    "cumbia"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "feel": {
+    "swing": 0.1
+   },
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.7
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.7
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.7
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.7
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 1,
+       "tone": "chord",
+       "vel": 70,
+       "gate": 0.6
+      },
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.7
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.7
+      },
+      {
+       "at": 8,
+       "len": 1,
+       "tone": "chord",
+       "vel": 70,
+       "gate": 0.6
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "chord",
+       "vel": 90,
+       "gate": 0.7
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "chord",
+       "vel": 88,
+       "gate": 0.8
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

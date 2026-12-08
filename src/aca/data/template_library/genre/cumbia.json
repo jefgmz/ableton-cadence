@@ -1,0 +1,327 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "version": "1.0.0",
+ "category": "genre",
+ "genre": "latin",
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ },
+ "id": "cumbia",
+ "name": "Cumbia",
+ "subgenre": "cumbia",
+ "description": "Cumbia: kick on 1 and 3, guacharaca in sixteenth pairs, the llamador on the off-beats, a swaying bass, off-beat guitar and an accordion-style lead.",
+ "mood": [
+  "festive",
+  "warm"
+ ],
+ "tempo": {
+  "bpm": 96,
+  "range": [
+   85,
+   108
+  ]
+ },
+ "key": {
+  "root": "A",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "iv",
+  "V7",
+  "i"
+ ],
+ "swing": 0.1,
+ "humanize": 0.25,
+ "seed": 53,
+ "tags": [
+  "latin",
+  "cumbia",
+  "tropical"
+ ],
+ "groups": [
+  {
+   "name": "Percusión",
+   "color_index": 20,
+   "notes": "The groove is the percussion: guacharaca, llamador and bombo."
+  },
+  {
+   "name": "Música",
+   "color_index": 5
+  },
+  {
+   "name": "Vocals",
+   "color_index": 44,
+   "tier": "standard"
+  }
+ ],
+ "returns": [
+  {
+   "name": "Room",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Echo",
+      "Delay"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "production_notes": [
+  "Keep the guacharaca bright and a little left, the llamador right: they answer each other.",
+  "The bass sways on 1 and 3; never fill the off-beats, they belong to the llamador and the guitar."
+ ],
+ "tracks": [
+  {
+   "name": "Bombo",
+   "role": "drums",
+   "group": "Percusión",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "808 Core Kit",
+     "909 Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/cumbia"
+   },
+   "notes": "Kick on 1 and 3, rim on the off-beat of 2 and 4, the guacharaca on the maracas (an electronic, sonidera-style kit)."
+  },
+  {
+   "name": "Llamador",
+   "role": "percussion",
+   "group": "Percusión",
+   "priority": 2,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit",
+     "Latin Percussion Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6
+   },
+   "clip": {
+    "pattern": "percussion/llamador"
+   }
+  },
+  {
+   "name": "Bajo",
+   "role": "bass",
+   "group": "Música",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "preferred": [
+     "Upright Bass",
+     "Drift"
+    ],
+    "character": [
+     "warm",
+     "round"
+    ]
+   },
+   "mixer": {
+    "volume": 0.82
+   },
+   "clip": {
+    "pattern": "bass/cumbia"
+   }
+  },
+  {
+   "name": "Guitarra",
+   "role": "chords",
+   "group": "Música",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "guitar",
+    "preferred": [
+     "Nylon Basic Guitar",
+     "Clean Basic Guitar"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Room": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "chords/cumbia_offbeat"
+   }
+  },
+  {
+   "name": "Acordeón",
+   "role": "lead",
+   "group": "Música",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "lead",
+    "preferred": [
+     "Accordion",
+     "Basic Silk Horns",
+     "Drift"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Room": 0.2,
+     "Delay": 0.1
+    }
+   },
+   "clip": {
+    "pattern": "melody/call_response"
+   }
+  },
+  {
+   "name": "Güiro",
+   "role": "percussion",
+   "group": "Percusión",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.45
+   },
+   "clip": {
+    "pattern": "percussion/guacharaca",
+    "variation": "B"
+   }
+  },
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ]
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Room": 0.15
+    }
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 4,
+   "energy": 0.4,
+   "tracks": [
+    "Bombo",
+    "Llamador",
+    "Guitarra"
+   ]
+  },
+  {
+   "name": "Verso",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.6
+  },
+  {
+   "name": "Coro",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.85
+  },
+  {
+   "name": "Instrumental",
+   "kind": "breakdown",
+   "bars": 8,
+   "energy": 0.7,
+   "tier": "standard",
+   "tracks": [
+    "Bombo",
+    "Llamador",
+    "Bajo",
+    "Acordeón",
+    "Güiro"
+   ],
+   "notes": "The accordion takes the melody over the rhythm section."
+  },
+  {
+   "name": "Verso 2",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.65,
+   "tier": "advanced"
+  },
+  {
+   "name": "Coro 2",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.9,
+   "tier": "standard"
+  },
+  {
+   "name": "Final",
+   "kind": "outro",
+   "bars": 4,
+   "energy": 0.4,
+   "tracks": [
+    "Bombo",
+    "Llamador",
+    "Bajo"
+   ],
+   "vary": false
+  }
+ ]
+}

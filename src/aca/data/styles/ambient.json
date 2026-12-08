@@ -1,0 +1,109 @@
+{
+ "id": "ambient",
+ "name": "Ambient",
+ "aliases": [
+  "ambient music",
+  "drone",
+  "atmospheric"
+ ],
+ "tempo": {
+  "range": [
+   60,
+   90
+  ],
+  "typical": 70
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "none",
+  "snare": "none",
+  "hats": "quarter",
+  "swing": 0.0,
+  "feel": [
+   "free"
+  ]
+ },
+ "roles": {
+  "pad": {
+   "sound": [
+    "Rising Fog Pad",
+    "Seashore Pad",
+    "Simple Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "keys": {
+   "sound": [
+    "Grand Piano",
+    "Celesta Sustained",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "arp_updown"
+  },
+  "bass": {
+   "sound": [
+    "Basic Sub Sine",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_whole",
+   "octave": 1
+  },
+  "lead": {
+   "sound": [
+    "Air Flute Magnus",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sparse"
+  }
+ },
+ "harmony": {
+  "style": "modal_major",
+  "scales": [
+   "lydian",
+   "major",
+   "dorian"
+  ],
+  "extensions": "extended",
+  "bars_per_chord": 4
+ },
+ "arrangement": {
+  "form": "through_composed",
+  "section_bars": 16
+ },
+ "production": [
+  "Long reverbs and slow attacks",
+  "Evolving textures over beats",
+  "Few events, much space"
+ ],
+ "subgenres": {
+  "ambient_techno": {
+   "name": "Ambient techno",
+   "tempo": {
+    "typical": 118,
+    "range": [
+     110,
+     125
+    ]
+   },
+   "rhythm": {
+    "kick": "four_on_floor",
+    "hats": "eighth"
+   }
+  }
+ }
+}

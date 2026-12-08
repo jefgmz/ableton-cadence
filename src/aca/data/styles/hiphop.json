@@ -1,0 +1,208 @@
+{
+ "id": "hiphop",
+ "name": "Hip-Hop",
+ "aliases": [
+  "hip hop",
+  "hip-hop",
+  "rap",
+  "boom bap"
+ ],
+ "tempo": {
+  "range": [
+   80,
+   100
+  ],
+  "typical": 90
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "breakbeat",
+  "snare": "backbeat",
+  "hats": "eighth",
+  "swing": 0.55,
+  "feel": [
+   "swung"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Boom Bap Kit",
+    "Street Mind Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Hip-Hop Sub Bass",
+    "Upright Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_fifth",
+   "octave": 1
+  },
+  "keys": {
+   "sound": [
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "broken"
+  },
+  "lead": {
+   "sound": [
+    "Synthetic Flute",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sparse"
+  }
+ },
+ "harmony": {
+  "style": "jazz_minor",
+  "scales": [
+   "dorian",
+   "minor"
+  ],
+  "extensions": "sevenths",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "verse_hook",
+  "section_bars": 16
+ },
+ "production": [
+  "Swing on hats, not quantized",
+  "Loud punchy snare",
+  "Leave space for the vocal"
+ ],
+ "subgenres": {
+  "trap": {
+   "name": "Trap",
+   "tempo": {
+    "range": [
+     130,
+     150
+    ],
+    "typical": 140
+   },
+   "rhythm": {
+    "kick": "half_time",
+    "snare": "half_time",
+    "snare_voice": "clap",
+    "hats": "sixteenth",
+    "swing": 0.0,
+    "feel": [
+     "half_time"
+    ]
+   },
+   "roles": {
+    "bass": {
+     "sound": [
+      "Sub 808 Pitch Boom",
+      "808 Pure",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ],
+     "style": "sub_808"
+    },
+    "keys": {
+     "sound": [
+      "Basic Bells",
+      "Dusty Bells",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ],
+     "style": "arp_up"
+    }
+   },
+   "harmony": {
+    "style": "modal_minor",
+    "scales": [
+     "minor",
+     "harmonic_minor"
+    ],
+    "extensions": "triads",
+    "bars_per_chord": 2
+   },
+   "production": [
+    "Rolling hats, tuned 808 with glides"
+   ]
+  },
+  "lofi": {
+   "name": "Lo-fi hip-hop",
+   "tempo": {
+    "range": [
+     70,
+     90
+    ],
+    "typical": 80
+   },
+   "rhythm": {
+    "swing": 0.65
+   },
+   "harmony": {
+    "style": "jazz",
+    "extensions": "sevenths"
+   },
+   "production": [
+    "Vinyl noise, low-passed drums",
+    "Imperfect timing"
+   ]
+  },
+  "drill": {
+   "name": "Drill",
+   "tempo": {
+    "range": [
+     138,
+     145
+    ],
+    "typical": 142
+   },
+   "rhythm": {
+    "kick": "half_time",
+    "snare": "half_time",
+    "hats": "sixteenth",
+    "swing": 0.1
+   },
+   "roles": {
+    "bass": {
+     "sound": [
+      "Sub 808 Bass",
+      "Talking 808 Bass",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ],
+     "style": "sub_808"
+    }
+   },
+   "harmony": {
+    "style": "cinematic",
+    "scales": [
+     "minor",
+     "harmonic_minor"
+    ]
+   },
+   "production": [
+    "Sliding 808s",
+    "Dark, sparse melodies"
+   ]
+  }
+ }
+}

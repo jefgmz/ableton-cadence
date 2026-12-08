@@ -1,0 +1,214 @@
+{
+ "name": "Reggae (roots / one drop) session",
+ "description": "Session started from the Reggae (roots / one drop) guide",
+ "genre": "reggae",
+ "tempo": 74.0,
+ "time_signature": [
+  4,
+  4
+ ],
+ "key": "A",
+ "scale": "minor",
+ "progression": "i iv",
+ "bars_per_chord": 1,
+ "humanize": 0.0,
+ "seed": 1,
+ "sections": [
+  {
+   "name": "GUIDE",
+   "bars": 4,
+   "guide": true
+  },
+  {
+   "name": "Intro",
+   "bars": 4
+  },
+  {
+   "name": "Verse",
+   "bars": 16
+  },
+  {
+   "name": "Chorus",
+   "bars": 8
+  },
+  {
+   "name": "Verse 2",
+   "bars": 16
+  },
+  {
+   "name": "Chorus 2",
+   "bars": 8
+  },
+  {
+   "name": "Dub",
+   "bars": 16
+  },
+  {
+   "name": "Outro",
+   "bars": 8
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "name": "Reverb",
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "candidates": [
+      "Echo",
+      "Delay"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "Selectah Kit",
+     "Dry Session Kit"
+    ],
+    "category": [
+     "drums",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [
+    {
+     "name": "Glue Compressor",
+     "params": {
+      "Threshold": -10,
+      "Makeup": 2
+     }
+    }
+   ],
+   "mixer": {
+    "volume": 0.8,
+    "sends": {
+     "Reverb": 0.1
+    }
+   },
+   "color_index": 69,
+   "part": {
+    "kind": "drums",
+    "pattern": "one_drop",
+    "clip_name": "GUIDE Drums: one_drop"
+   },
+   "sections": {
+    "Intro": null,
+    "Verse": null,
+    "Chorus": null,
+    "Verse 2": null,
+    "Chorus 2": null,
+    "Dub": null,
+    "Outro": null
+   }
+  },
+  {
+   "name": "Bass",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "Skanker Bass",
+     "Selekta Bass"
+    ],
+    "category": [
+     "sounds",
+     "instruments",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [
+    {
+     "name": "EQ Eight"
+    },
+    {
+     "name": "Compressor"
+    }
+   ],
+   "mixer": {
+    "volume": 0.85
+   },
+   "color_index": 13,
+   "part": {
+    "kind": "bass",
+    "style": "root_whole",
+    "octave": 1,
+    "clip_name": "GUIDE Bass: i-iv"
+   },
+   "sections": {
+    "Intro": null,
+    "Verse": null,
+    "Chorus": null,
+    "Verse 2": null,
+    "Chorus 2": null,
+    "Dub": null,
+    "Outro": null
+   }
+  },
+  {
+   "name": "Skank",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "Reggae Chords Guitar",
+     "Clean Basic Guitar"
+    ],
+    "category": [
+     "sounds",
+     "instruments",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [
+    {
+     "name": "Auto Filter"
+    }
+   ],
+   "mixer": {
+    "volume": 0.7,
+    "pan": -0.25,
+    "sends": {
+     "Reverb": 0.2,
+     "Delay": 0.1
+    }
+   },
+   "color_index": 26,
+   "part": {
+    "kind": "chords",
+    "style": "sustained",
+    "center": 64,
+    "clip_name": "GUIDE Skank: i-iv"
+   },
+   "sections": {
+    "Intro": null,
+    "Verse": null,
+    "Chorus": null,
+    "Verse 2": null,
+    "Chorus 2": null,
+    "Dub": null,
+    "Outro": null
+   }
+  }
+ ],
+ "locators": true
+}

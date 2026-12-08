@@ -1,0 +1,174 @@
+{
+ "assumptions": [
+  "No key given: the style's default key will be chosen",
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "Key D major chosen from the style's scales",
+  "Tempo 78 BPM from the style's range [70, 90]"
+ ],
+ "chords": [
+  "Em7",
+  "Gmaj7",
+  "A7",
+  "Dmaj7"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Neo-soul: swung, laid_back at 78 BPM in 4/4. Form: pop song.",
+   "topic": "style"
+  },
+  {
+   "text": "ii7 (E): predominant (movement), tension 0.6; IVmaj7 (G): predominant (movement), tension 0.5; V7 (A): dominant (tension that wants to resolve), tension 0.9; Imaj7 (D): tonic (rest), tension 0.1 — resolves the previous dominant",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick half_time, snare backbeat, hats sixteenth, swing 0.40.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (8 bars, energy 0.8)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "D major",
+ "production_notes": [
+  "Rich extended chords (9ths, 11ths)",
+  "Laid-back drums behind the beat",
+  "Vocal-first mix",
+  "Live-feel drums, Rhodes, upright or electric bass"
+ ],
+ "progression": [
+  "ii7",
+  "IVmaj7",
+  "V7",
+  "Imaj7"
+ ],
+ "sections": [
+  {
+   "bars": 8,
+   "energy": 0.8,
+   "name": "Loop",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "pad",
+    "lead"
+   ]
+  }
+ ],
+ "style": "rnb/neo_soul",
+ "tempo_bpm": 78.0,
+ "time_signature": "4/4",
+ "title": "neo soul loop",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "drums: kick half_time, snare backbeat, hats sixteenth, swing 57%",
+     "notes": 162
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Late Nite Kit",
+    "808 Core Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: root_fifth over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 18
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Electric Basic Bass",
+    "Synth Pop Bass",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "keys: broken over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 104
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow",
+    "E-Piano MKI Mellow"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "pad: sustained over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 24
+    }
+   },
+   "name": "Pad",
+   "role": "pad",
+   "sound": [
+    "Analog Soft Pad",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "lead: sparse over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 8
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Sweet Lead",
+    "Drift",
+    "Analog"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [
+   {
+    "area": "harmony",
+    "detail": "ends on Imaj7 (T)",
+    "name": "loop turns around (ends away from the tonic)",
+    "status": "warn"
+   },
+   {
+    "area": "phrase",
+    "detail": "100% steps",
+    "name": "mostly stepwise with some leaps",
+    "section": "Loop",
+    "status": "warn",
+    "track": "Lead"
+   }
+  ],
+  "passed": true,
+  "review_status": "draft",
+  "score": 0.981,
+  "warnings": 2
+ }
+}

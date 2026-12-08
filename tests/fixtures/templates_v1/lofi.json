@@ -1,0 +1,157 @@
+{
+  "name": "lofi",
+  "genre": "lofi",
+  "description": "Lo-fi beat: lazy swung drums, warm keys with major sevenths, simple bass and vinyl crunch.",
+  "tempo": 78,
+  "time_signature": [
+    4,
+    4
+  ],
+  "key": "Eb",
+  "scale": "major",
+  "progression": "IVmaj7 iii7 ii7 Imaj7",
+  "bars_per_chord": 1,
+  "humanize": 0.35,
+  "seed": 2,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": 4
+    },
+    {
+      "name": "A",
+      "bars": 8
+    },
+    {
+      "name": "B",
+      "bars": 8
+    },
+    {
+      "name": "Outro",
+      "bars": 4
+    }
+  ],
+  "returns": [
+    {
+      "name": "Reverb",
+      "effects": [
+        {
+          "name": "Reverb",
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Drums",
+      "color_index": 69,
+      "instrument": {
+        "category": [
+          "drums",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Lo-Fi Tech Kit",
+          "Boom Bap Kit"
+        ]
+      },
+      "effects": [
+        {
+          "candidates": [
+            "Vinyl Distortion",
+            "Redux"
+          ]
+        }
+      ],
+      "mixer": {
+        "volume": 0.75
+      },
+      "part": {
+        "kind": "drums",
+        "pattern": "lofi"
+      },
+      "sections": {
+        "Intro": null,
+        "Outro": null
+      }
+    },
+    {
+      "name": "Keys",
+      "color_index": 26,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "E-Piano Dreamy",
+          "Shy LoFi Keys",
+          "Electric"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Auto Filter"
+        },
+        {
+          "candidates": [
+            "Vinyl Distortion",
+            "Redux"
+          ]
+        }
+      ],
+      "mixer": {
+        "volume": 0.68,
+        "sends": {
+          "Reverb": 0.3
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "sustained",
+        "center": 62
+      },
+      "sections": {
+        "B": {
+          "style": "broken"
+        }
+      }
+    },
+    {
+      "name": "Bass",
+      "color_index": 13,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Upright Ambient Bass",
+          "Wood Bass",
+          "Operator"
+        ]
+      },
+      "mixer": {
+        "volume": 0.74
+      },
+      "part": {
+        "kind": "bass",
+        "style": "root_whole"
+      },
+      "sections": {
+        "Intro": null,
+        "B": {
+          "style": "walking"
+        }
+      }
+    }
+  ]
+}

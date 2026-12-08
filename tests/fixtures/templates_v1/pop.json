@@ -1,0 +1,272 @@
+{
+  "name": "pop",
+  "genre": "pop",
+  "description": "Modern pop: four-chord loop, punchy backbeat, eighth-note bass, piano pulse, pad and a hook lead.",
+  "tempo": 118,
+  "time_signature": [
+    4,
+    4
+  ],
+  "key": "C",
+  "scale": "major",
+  "progression": "I V vi IV",
+  "bars_per_chord": 1,
+  "humanize": 0.15,
+  "seed": 3,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": 4
+    },
+    {
+      "name": "Verse",
+      "bars": 8
+    },
+    {
+      "name": "Pre-Chorus",
+      "bars": 4
+    },
+    {
+      "name": "Chorus",
+      "bars": 8
+    },
+    {
+      "name": "Bridge",
+      "bars": 4,
+      "progression": "vi IV I V"
+    },
+    {
+      "name": "Final Chorus",
+      "bars": 8
+    }
+  ],
+  "returns": [
+    {
+      "name": "Reverb",
+      "effects": [
+        {
+          "name": "Reverb",
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Delay",
+      "effects": [
+        {
+          "candidates": [
+            "Echo",
+            "Delay"
+          ],
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Drums",
+      "color_index": 69,
+      "instrument": {
+        "category": [
+          "drums",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Crisp Kit",
+          "808 Core Kit",
+          "Gen Purpose Kit"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Drum Buss"
+        },
+        {
+          "candidates": [
+            "Glue Compressor",
+            "Compressor"
+          ],
+          "params": {
+            "Threshold": -12,
+            "Makeup": 2
+          }
+        }
+      ],
+      "mixer": {
+        "volume": 0.8,
+        "sends": {
+          "Reverb": 0.1
+        }
+      },
+      "part": {
+        "kind": "drums",
+        "pattern": "pop_backbeat"
+      },
+      "sections": {
+        "Intro": null,
+        "Verse": "pop_halftime",
+        "Pre-Chorus": {
+          "pattern": "pop_halftime",
+          "fill": true
+        },
+        "Bridge": "pop_halftime",
+        "Chorus": {
+          "pattern": "pop_backbeat",
+          "fill": true
+        }
+      }
+    },
+    {
+      "name": "Bass",
+      "color_index": 13,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Synth Pop Bass",
+          "Basic Analog Bass",
+          "Drift"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Saturator"
+        }
+      ],
+      "mixer": {
+        "volume": 0.8
+      },
+      "part": {
+        "kind": "bass",
+        "style": "root_eighths"
+      },
+      "sections": {
+        "Intro": null,
+        "Verse": {
+          "style": "root_whole"
+        }
+      }
+    },
+    {
+      "name": "Piano",
+      "color_index": 26,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Grand Piano",
+          "Electric"
+        ]
+      },
+      "mixer": {
+        "volume": 0.7,
+        "sends": {
+          "Reverb": 0.2
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "pop_pulse"
+      },
+      "sections": {
+        "Intro": {
+          "style": "broken"
+        },
+        "Verse": {
+          "style": "broken"
+        },
+        "Bridge": {
+          "style": "sustained"
+        }
+      }
+    },
+    {
+      "name": "Pad",
+      "color_index": 40,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Analog Soft Pad",
+          "Simple Pad",
+          "Wavetable"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Chorus-Ensemble"
+        }
+      ],
+      "mixer": {
+        "volume": 0.55,
+        "sends": {
+          "Reverb": 0.35
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "sustained",
+        "center": 67
+      },
+      "sections": {
+        "Verse": null
+      }
+    },
+    {
+      "name": "Lead",
+      "color_index": 5,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Sweet Lead",
+          "Basic Retro Lead",
+          "Drift"
+        ]
+      },
+      "mixer": {
+        "volume": 0.65,
+        "sends": {
+          "Reverb": 0.2,
+          "Delay": 0.2
+        }
+      },
+      "part": {
+        "kind": "lead",
+        "style": "hook"
+      },
+      "sections": {
+        "Intro": null,
+        "Verse": {
+          "style": "counter"
+        },
+        "Pre-Chorus": null,
+        "Bridge": {
+          "style": "sparse"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1138 @@
+{
+ "format": "aca.patterns",
+ "schema_version": 1,
+ "patterns": [
+  {
+   "id": "bass/root_eighths",
+   "role": "bass",
+   "name": "Root eighths",
+   "description": "Steady 8th notes on the chord root: the foundation of pop and rock.",
+   "tags": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "root"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "fifth"
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "fifth"
+      }
+     ]
+    },
+    "C": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "approach"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/offbeat_house",
+   "role": "bass",
+   "name": "Off-beat house bass",
+   "description": "Bass on the off-beats, leaving the kick its own space.",
+   "tags": [
+    "house",
+    "electronic",
+    "techno"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "root"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 7,
+       "len": 1,
+       "tone": "octave"
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "fifth"
+      },
+      {
+       "at": 15,
+       "len": 1,
+       "tone": "approach"
+      }
+     ]
+    },
+    "C": {
+     "events": [
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "root",
+       "vel": 70
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "octave"
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 11,
+       "len": 1,
+       "tone": "root",
+       "vel": 70
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "fifth"
+      }
+     ]
+    }
+   },
+   "feel": {
+    "swing": 0.15
+   }
+  },
+  {
+   "id": "bass/rolling_16ths",
+   "role": "bass",
+   "name": "Rolling 16ths",
+   "description": "Three off-kick 16ths per beat: the rolling techno and trance bass.",
+   "tags": [
+    "techno",
+    "electronic",
+    "trance"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 1,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 5,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 7,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 9,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 11,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 13,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 15,
+       "len": 1,
+       "tone": "root"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 1,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 2,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "octave"
+      },
+      {
+       "at": 5,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 7,
+       "len": 1,
+       "tone": "octave"
+      },
+      {
+       "at": 9,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 11,
+       "len": 1,
+       "tone": "octave"
+      },
+      {
+       "at": 13,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 15,
+       "len": 1,
+       "tone": "octave"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/sub_long",
+   "role": "bass",
+   "name": "Long sub",
+   "description": "One long note per chord change: a sub or 808 foundation.",
+   "tags": [
+    "hiphop",
+    "trap",
+    "ambient",
+    "cinematic",
+    "rnb"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 16,
+       "tone": "root"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 10,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 6,
+       "tone": "root",
+       "vel": 84
+      }
+     ]
+    },
+    "C": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 4,
+       "tone": "root",
+       "vel": 84
+      },
+      {
+       "at": 10,
+       "len": 6,
+       "tone": "fifth",
+       "vel": 90
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/boom_bap",
+   "role": "bass",
+   "name": "Boom bap bass",
+   "description": "Bass that follows the kick, with a passing note into the next bar.",
+   "tags": [
+    "hiphop",
+    "rnb",
+    "soul"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "tone": "root"
+      },
+      {
+       "at": 7,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 4,
+       "tone": "fifth"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 3,
+       "tone": "root"
+      },
+      {
+       "at": 7,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 3,
+       "tone": "third"
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "approach"
+      }
+     ]
+    }
+   },
+   "feel": {
+    "swing": 0.55
+   }
+  },
+  {
+   "id": "bass/one_drop",
+   "role": "bass",
+   "name": "One drop bass",
+   "description": "Round, melodic bass that rests on beat one and walks the chord.",
+   "tags": [
+    "reggae",
+    "dub"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 2,
+       "len": 3,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "fifth"
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "tone": "root"
+      },
+      {
+       "at": 13,
+       "len": 2,
+       "tone": "third"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 2,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 5,
+       "len": 1,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "fifth"
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "octave"
+      },
+      {
+       "at": 13,
+       "len": 3,
+       "tone": "approach"
+      }
+     ]
+    }
+   },
+   "feel": {
+    "swing": 0.3
+   }
+  },
+  {
+   "id": "bass/syncopated",
+   "role": "bass",
+   "name": "Syncopated groove",
+   "description": "16th syncopation with octave pops for R&B, funk and pop.",
+   "tags": [
+    "rnb",
+    "funk",
+    "pop",
+    "soul"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 3,
+       "tone": "root"
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "octave",
+       "vel": 84
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 10,
+       "len": 1,
+       "tone": "fifth"
+      },
+      {
+       "at": 11,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "seventh"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "tone": "root",
+       "vel": 76
+      },
+      {
+       "at": 4,
+       "len": 1,
+       "tone": "octave"
+      },
+      {
+       "at": 7,
+       "len": 2,
+       "tone": "fifth"
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "root"
+      },
+      {
+       "at": 13,
+       "len": 1,
+       "tone": "third"
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "approach"
+      }
+     ]
+    }
+   },
+   "feel": {
+    "swing": 0.2
+   }
+  },
+  {
+   "id": "bass/waltz",
+   "role": "bass",
+   "name": "Waltz bass",
+   "description": "Root on 1, fifth on 3 (3/4).",
+   "tags": [
+    "pop",
+    "folk",
+    "cinematic"
+   ],
+   "meters": [
+    [
+     3,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "tone": "root"
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "tone": "fifth"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "tone": "root"
+      },
+      {
+       "at": 4,
+       "len": 4,
+       "tone": "third"
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "tone": "fifth"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/six_eight",
+   "role": "bass",
+   "name": "Six-eight bass",
+   "description": "Root on each dotted-quarter pulse (6/8).",
+   "tags": [
+    "pop",
+    "soul",
+    "ballad"
+   ],
+   "meters": [
+    [
+     6,
+     8
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "root"
+      },
+      {
+       "at": 6,
+       "len": 6,
+       "tone": "fifth"
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "tone": "root"
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "tone": "third"
+      },
+      {
+       "at": 6,
+       "len": 6,
+       "tone": "fifth"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/tumbao",
+   "role": "bass",
+   "name": "Tumbao",
+   "description": "Salsa and son tumbao: silent on the one, the fifth on the 'and' of 2, the next chord's root anticipated on beat 4 and held over the bar line.",
+   "tags": [
+    "latin",
+    "salsa",
+    "son",
+    "timba"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 6,
+       "len": 6,
+       "tone": "fifth",
+       "vel": 100
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "tone": "next_root",
+       "vel": 108
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 6,
+       "len": 4,
+       "tone": "fifth",
+       "vel": 100
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "tone": "octave",
+       "vel": 86
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "tone": "next_root",
+       "vel": 108
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/cumbia",
+   "role": "bass",
+   "name": "Cumbia bass",
+   "description": "Root on 1, the fifth below on 3, a pickup on the 'and' of 4: the bass sways under the guacharaca.",
+   "tags": [
+    "latin",
+    "cumbia"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "feel": {
+    "swing": 0.1
+   },
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "root",
+       "vel": 106
+      },
+      {
+       "at": 8,
+       "len": 5,
+       "tone": "low_fifth",
+       "vel": 96
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "root",
+       "vel": 84
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 6,
+       "tone": "root",
+       "vel": 106
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "tone": "low_fifth",
+       "vel": 96
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "third",
+       "vel": 86
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "approach",
+       "vel": 88
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/walking",
+   "role": "bass",
+   "name": "Walking",
+   "description": "Quarter-note walk: root on 1, chord tones on the strong beats, a step into the next root on 4 (ska, jazz, rockabilly).",
+   "tags": [
+    "jazz",
+    "ska",
+    "swing",
+    "latin"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "tone": "root",
+       "vel": 100
+      },
+      {
+       "at": 4,
+       "len": 4,
+       "tone": "third",
+       "vel": 90
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "tone": "fifth",
+       "vel": 96
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "tone": "approach",
+       "vel": 90
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "tone": "root",
+       "vel": 100
+      },
+      {
+       "at": 4,
+       "len": 4,
+       "tone": "fifth",
+       "vel": 90
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "tone": "octave",
+       "vel": 96
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "tone": "approach",
+       "vel": 90
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bass/bachata",
+   "role": "bass",
+   "name": "Bachata bass",
+   "description": "Root on 1 and again on the 'and' of 2, the fifth on 3, the next root anticipated on the 'and' of 4.",
+   "tags": [
+    "latin",
+    "bachata"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 5,
+       "tone": "root",
+       "vel": 104
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "root",
+       "vel": 84
+      },
+      {
+       "at": 8,
+       "len": 5,
+       "tone": "fifth",
+       "vel": 96
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "next_root",
+       "vel": 92
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 5,
+       "tone": "root",
+       "vel": 104
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "tone": "third",
+       "vel": 84
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "tone": "fifth",
+       "vel": 96
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "tone": "octave",
+       "vel": 80
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "tone": "next_root",
+       "vel": 92
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

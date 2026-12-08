@@ -1,0 +1,570 @@
+{
+ "format": "aca.patterns",
+ "schema_version": 1,
+ "patterns": [
+  {
+   "id": "drums/four_on_floor",
+   "role": "drums",
+   "name": "Four on the floor",
+   "description": "Kick on every beat, clap on 2 and 4, off-beat open hat.",
+   "tags": [
+    "house",
+    "electronic",
+    "techno",
+    "pop"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x...x...x...x...",
+     "clap": "....x.......x...",
+     "hat_closed": "..x...x...x...x.",
+     "hat_open": "..o...o...o...o."
+    },
+    "B": {
+     "kick": "x...x...x...x...",
+     "clap": "....x.......x...",
+     "hat_closed": "xoxoxoxoxoxoxoxo",
+     "hat_open": "..x...x...x...x."
+    },
+    "C": {
+     "kick": "x...x...x...x..o",
+     "clap": "....x.......x...",
+     "hat_closed": "xoxoxoxoxoxoxoxo",
+     "shaker": "o.o.o.o.o.o.o.o.",
+     "hat_open": "..x...x...x...x."
+    },
+    "fill": {
+     "kick": "x...x...x...x...",
+     "clap": "....x.......xxxx",
+     "hat_closed": "xoxoxoxoxoxoxoxo"
+    }
+   },
+   "feel": {
+    "swing": 0.15
+   }
+  },
+  {
+   "id": "drums/techno_drive",
+   "role": "drums",
+   "name": "Driving techno",
+   "description": "Steady kick, rolling 16th hats, sparse clap and rumble ghost kicks.",
+   "tags": [
+    "techno",
+    "electronic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "X...X...X...X...",
+     "hat_closed": "oxoxoxoxoxoxoxox",
+     "clap": "....x.......x..."
+    },
+    "B": {
+     "kick": "X...X...X...X..o",
+     "hat_closed": "oxoxoxoxoxoxoxox",
+     "hat_open": "..x...x...x...x.",
+     "rim": "...o.....o....o."
+    },
+    "C": {
+     "kick": "X..oX...X..oX...",
+     "hat_closed": "xxxxxxxxxxxxxxxx",
+     "hat_open": "..x...x...x...x.",
+     "clap": "....x.......x...",
+     "perc": ".o.....o.o.....o"
+    },
+    "fill": {
+     "kick": "X...X...X...X.X.",
+     "hat_closed": "xxxxxxxxxxxxxxxx",
+     "clap": "....x...x.x.xxxx"
+    }
+   }
+  },
+  {
+   "id": "drums/boom_bap",
+   "role": "drums",
+   "name": "Boom bap",
+   "description": "Kick and snare conversation with swung 8th hats.",
+   "tags": [
+    "hiphop",
+    "boom_bap"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x......x..x.....",
+     "snare": "....x.......x...",
+     "hat_closed": "x.x.x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x......x.xx...o.",
+     "snare": "....x.......x..o",
+     "hat_closed": "x.x.x.x.x.xox.x."
+    },
+    "fill": {
+     "kick": "x......x..x.....",
+     "snare": "....x.......x.xx",
+     "hat_closed": "x.x.x.x.x.x....."
+    }
+   },
+   "feel": {
+    "swing": 0.55
+   }
+  },
+  {
+   "id": "drums/trap",
+   "role": "drums",
+   "name": "Trap",
+   "description": "Half-time snare on 3 with 16th hats and a rolled hat at the end.",
+   "tags": [
+    "hiphop",
+    "trap",
+    "rnb"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x.....x...x.....",
+     "snare": "........x.......",
+     "hat_closed": "x.x.x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x.....x..x..x...",
+     "snare": "........x.......",
+     "hat_closed": "xxx.x.x.x.xxxxxx",
+     "hat_open": "...........x...."
+    },
+    "fill": {
+     "kick": "x.....x...x.....",
+     "snare": "........x...xxxx",
+     "hat_closed": "xxxxxxxxxxxxxxxx"
+    }
+   }
+  },
+  {
+   "id": "drums/pop_backbeat",
+   "role": "drums",
+   "name": "Pop backbeat",
+   "description": "Kick on 1 and the 'and' of 3, snare on 2 and 4, straight 8ths.",
+   "tags": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x.......x.x.....",
+     "snare": "....x.......x...",
+     "hat_closed": "x.x.x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x.....x.x.x.....",
+     "snare": "....x.......x...",
+     "hat_closed": "xoxoxoxoxoxoxoxo",
+     "tambourine": "....x.......x..."
+    },
+    "fill": {
+     "kick": "x.......x.......",
+     "snare": "....x.......xxxx",
+     "tom_low": "..............x.",
+     "crash": "x..............."
+    }
+   }
+  },
+  {
+   "id": "drums/rock_beat",
+   "role": "drums",
+   "name": "Rock beat",
+   "description": "Kick 1 and 3, snare 2 and 4, driving 8th ride or hat, crash on the downbeat variation.",
+   "tags": [
+    "rock",
+    "pop"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x.......x.......",
+     "snare": "....X.......X...",
+     "hat_closed": "x.x.x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x.....x.x.......",
+     "snare": "....X.......X...",
+     "ride": "x.x.x.x.x.x.x.x.",
+     "crash": "x..............."
+    },
+    "C": {
+     "kick": "x.x...x.x.x.....",
+     "snare": "....X.......X..o",
+     "hat_open": "x.x.x.x.x.x.x.x."
+    },
+    "fill": {
+     "kick": "x.......x.......",
+     "snare": "....X...xxxx....",
+     "tom_mid": "............xx..",
+     "tom_low": "..............xx"
+    }
+   },
+   "answer": null
+  },
+  {
+   "id": "drums/one_drop",
+   "role": "drums",
+   "name": "One drop",
+   "description": "Kick and rim together on beat 3 only, swung hats: the space is the groove.",
+   "tags": [
+    "reggae"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "........x.......",
+     "rim": "........x.......",
+     "hat_closed": "x.x.x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "........x.......",
+     "rim": "........x.......",
+     "hat_closed": "x.xox.x.x.xox.x.",
+     "hat_open": "..............o."
+    },
+    "fill": {
+     "kick": "........x.......",
+     "snare": "........x...xxxx",
+     "hat_closed": "x.x.x.x.x......."
+    }
+   },
+   "feel": {
+    "swing": 0.3
+   }
+  },
+  {
+   "id": "drums/steppers",
+   "role": "drums",
+   "name": "Steppers",
+   "description": "Kick on every beat under a rim on 3: the driving reggae and dub feel.",
+   "tags": [
+    "reggae",
+    "dub"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x...x...x...x...",
+     "rim": "........x.......",
+     "hat_closed": "x.x.x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x...x...x...x...",
+     "snare": "........x.......",
+     "hat_closed": "xoxoxoxoxoxoxoxo",
+     "hat_open": "..o...o...o...o."
+    }
+   },
+   "feel": {
+    "swing": 0.3
+   },
+   "answer": null
+  },
+  {
+   "id": "drums/half_time",
+   "role": "drums",
+   "name": "Half time",
+   "description": "Snare on beat 3 and an open, slow feel at any tempo.",
+   "tags": [
+    "rnb",
+    "cinematic",
+    "pop",
+    "hiphop"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x.........x.....",
+     "snare": "........x.......",
+     "hat_closed": "x...x...x...x..."
+    },
+    "B": {
+     "kick": "x.....x...x.....",
+     "snare": "........x.......",
+     "hat_closed": "x.x.x.x.x.x.x.x.",
+     "snap": "....o.......o..."
+    }
+   },
+   "feel": {
+    "swing": 0.15
+   }
+  },
+  {
+   "id": "drums/breakbeat",
+   "role": "drums",
+   "name": "Breakbeat",
+   "description": "Syncopated kick and ghosted snare in the spirit of classic breaks (written fresh).",
+   "tags": [
+    "electronic",
+    "hiphop",
+    "breaks"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x.........x.....",
+     "snare": "....x..o.o..x...",
+     "hat_closed": "x.x.x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x.x.......x..x..",
+     "snare": "....x..o....x..o",
+     "hat_closed": "x.x.x.x.x.x.x.xo"
+    }
+   },
+   "feel": {
+    "swing": 0.2
+   }
+  },
+  {
+   "id": "drums/sparse_pulse",
+   "role": "drums",
+   "name": "Sparse pulse",
+   "description": "A soft kick and a distant hat for ambient and cinematic beds.",
+   "tags": [
+    "ambient",
+    "cinematic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x...............",
+     "hat_closed": "........o......."
+    },
+    "B": {
+     "kick": "x.......o.......",
+     "hat_closed": "....o.......o...",
+     "shaker": "o.o.o.o.o.o.o.o."
+    }
+   }
+  },
+  {
+   "id": "drums/waltz",
+   "role": "drums",
+   "name": "Waltz",
+   "description": "Kick on 1, light hits on 2 and 3 (3/4).",
+   "tags": [
+    "pop",
+    "folk",
+    "cinematic"
+   ],
+   "meters": [
+    [
+     3,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x...........",
+     "snare": "....o...o...",
+     "hat_closed": "x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x.......o...",
+     "snare": "....x...o...",
+     "ride": "x.x.x.x.x.x."
+    }
+   }
+  },
+  {
+   "id": "drums/six_eight",
+   "role": "drums",
+   "name": "Six-eight",
+   "description": "Two dotted-quarter pulses per bar with the backbeat on the second (6/8).",
+   "tags": [
+    "pop",
+    "rock",
+    "soul",
+    "ballad"
+   ],
+   "meters": [
+    [
+     6,
+     8
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "kick": "x...........",
+     "snare": "......x.....",
+     "hat_closed": "x.x.x.x.x.x."
+    },
+    "B": {
+     "kick": "x.......x...",
+     "snare": "......x.....",
+     "hat_closed": "xxxxxxxxxxxx"
+    }
+   }
+  },
+  {
+   "id": "drums/ska",
+   "role": "drums",
+   "name": "Ska",
+   "description": "Kick on 1 and 3, snare on 2 and 4, eighth hats with open hats on the off-beats.",
+   "tags": [
+    "ska",
+    "reggae"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "feel": {
+    "swing": 0.2
+   },
+   "variations": {
+    "A": {
+     "kick": "x.......x.......",
+     "snare": "....x.......x...",
+     "hat_closed": "x...x...x...x...",
+     "hat_open": "..x...x...x...x."
+    },
+    "B": {
+     "kick": "x.......x.....x.",
+     "snare": "....x.......x..o",
+     "hat_closed": "x...x...x...x...",
+     "hat_open": "..x...x...x...x."
+    },
+    "fill": {
+     "kick": "x.......x.......",
+     "snare": "....x...x.x.xxxx",
+     "hat_closed": "x...x...........",
+     "crash": "x..............."
+    }
+   }
+  },
+  {
+   "id": "drums/cumbia",
+   "role": "drums",
+   "name": "Cumbia",
+   "description": "Modern cumbia kit: kick on 1 and 3, the guacharaca in sixteenth pairs, a rim on the off-beat of 2 and 4.",
+   "tags": [
+    "latin",
+    "cumbia"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "feel": {
+    "swing": 0.1
+   },
+   "variations": {
+    "A": {
+     "kick": "x.......x.......",
+     "rim": "......x.......x.",
+     "guiro_short": "x.xxx.xxx.xxx.xx"
+    },
+    "B": {
+     "kick": "x.......x.....o.",
+     "rim": "......x.......x.",
+     "guiro_short": "x.xxx.xxx.xxx.xx",
+     "conga_open": "..x.......x....."
+    },
+    "fill": {
+     "kick": "x.......x.......",
+     "rim": "......x.........",
+     "tom_mid": "........x.x.....",
+     "tom_low": "............x.x."
+    }
+   }
+  }
+ ]
+}

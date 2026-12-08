@@ -1,0 +1,16 @@
+{
+  "_doc": "Short, version-agnostic explanations of Live concepts used by the assistant. Keep factual; link to Live's manual for depth.",
+  "scenes": "A scene is a row in Session View. Launching it starts every clip in that row at once, so scenes work as song sections you can play live or record into the Arrangement.",
+  "deactivated clip": "A deactivated clip (Clip Activator off, shortcut 0) stays in place but does not play when launched. The GUIDE clips this assistant creates are deactivated so they never sound until you switch them on.",
+  "locators": "Locators are markers in the Arrangement. They help you jump between sections. Live 11 does not let scripts name them, so the assistant reports which number is which section.",
+  "return tracks": "Return tracks hold shared effects such as reverb and delay. Each track sends a variable amount of signal to them, which keeps space effects coherent and saves CPU.",
+  "sends": "A send knob sets how much of a track goes to a return track. Effects on returns are usually set to 100% wet.",
+  "sidechain": "Sidechain compression lets one sound (often the kick) turn down another (bass, pads) while it plays. In Live, enable Sidechain on a Compressor and choose the triggering track.",
+  "warping": "Warping lets Live stretch audio to the song tempo. Each audio clip has a warp mode (Beats, Tones, Texture, Re-Pitch, Complex, Complex Pro) suited to different material.",
+  "quantize": "Quantizing moves notes to the nearest grid position. Partial quantizing keeps some human feel; the Groove Pool adds swing instead of rigid timing.",
+  "groove pool": "The Groove Pool applies timing and velocity feel (swing) to clips without changing their notes permanently until you commit the groove.",
+  "drum rack": "A Drum Rack maps pads to MIDI notes (C1 = 36 is usually the kick). Each pad holds its own sample or instrument and effects.",
+  "instrument rack": "An Instrument Rack groups instruments and effects into one device with macro knobs. Saving one with a plugin preloaded is how a plugin sound can be recalled by name.",
+  "time signature": "Live counts time in quarter-note beats. A bar lasts numerator × 4 / denominator beats: 4/4 = 4 beats, 6/8 = 3 beats.",
+  "session vs arrangement": "Session View is for loops and ideas in clips and scenes; Arrangement View is the timeline of the finished song. Recording from Session into Arrangement turns jams into a structure."
+}

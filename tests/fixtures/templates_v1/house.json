@@ -1,0 +1,198 @@
+{
+  "name": "house",
+  "genre": "house",
+  "description": "Classic house: four on the floor, offbeat bass, organ/piano stabs and a filtered pad.",
+  "tempo": 124,
+  "time_signature": [
+    4,
+    4
+  ],
+  "key": "F",
+  "scale": "minor",
+  "progression": "i VI VII i",
+  "bars_per_chord": 2,
+  "humanize": 0.1,
+  "seed": 11,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": 8
+    },
+    {
+      "name": "Build",
+      "bars": 8
+    },
+    {
+      "name": "Drop",
+      "bars": 16
+    },
+    {
+      "name": "Break",
+      "bars": 8
+    },
+    {
+      "name": "Drop 2",
+      "bars": 16
+    }
+  ],
+  "returns": [
+    {
+      "name": "Reverb",
+      "effects": [
+        {
+          "name": "Reverb",
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Delay",
+      "effects": [
+        {
+          "candidates": [
+            "Echo",
+            "Delay"
+          ],
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Drums",
+      "color_index": 69,
+      "instrument": {
+        "category": [
+          "drums",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "909 Core Kit",
+          "Garage Kit"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Drum Buss"
+        }
+      ],
+      "mixer": {
+        "volume": 0.82
+      },
+      "part": {
+        "kind": "drums",
+        "pattern": "four_on_floor"
+      },
+      "sections": {
+        "Build": {
+          "pattern": "four_on_floor",
+          "fill": true
+        },
+        "Break": null
+      }
+    },
+    {
+      "name": "Bass",
+      "color_index": 13,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "House Bass",
+          "Basic FM House Bass",
+          "Operator"
+        ]
+      },
+      "mixer": {
+        "volume": 0.78
+      },
+      "part": {
+        "kind": "bass",
+        "style": "offbeat"
+      },
+      "sections": {
+        "Intro": null,
+        "Break": null
+      }
+    },
+    {
+      "name": "Stabs",
+      "color_index": 26,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Organ House",
+          "House Stab",
+          "Electric"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Auto Filter"
+        }
+      ],
+      "mixer": {
+        "volume": 0.66,
+        "sends": {
+          "Reverb": 0.2,
+          "Delay": 0.25
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "stabs"
+      },
+      "sections": {
+        "Intro": null
+      }
+    },
+    {
+      "name": "Pad",
+      "color_index": 40,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Warm Bubbly Pad",
+          "Classic Ensemble Pad",
+          "Wavetable"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Auto Filter"
+        }
+      ],
+      "mixer": {
+        "volume": 0.55,
+        "sends": {
+          "Reverb": 0.4
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "sustained",
+        "center": 65
+      }
+    }
+  ]
+}

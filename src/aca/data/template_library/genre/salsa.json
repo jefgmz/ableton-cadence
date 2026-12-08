@@ -1,0 +1,310 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "version": "1.0.0",
+ "category": "genre",
+ "genre": "latin",
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ },
+ "id": "salsa",
+ "name": "Salsa / Son",
+ "subgenre": "salsa",
+ "description": "Salsa on a 3-2 son clave: tumbao bass, piano montuno, bongo bell and conga tumbao, and a horn section for the mambo.",
+ "mood": [
+  "energetic",
+  "festive"
+ ],
+ "tempo": {
+  "bpm": 180,
+  "range": [
+   150,
+   210
+  ]
+ },
+ "key": {
+  "root": "A",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "iv",
+  "V7",
+  "i"
+ ],
+ "swing": 0.0,
+ "humanize": 0.2,
+ "seed": 59,
+ "tags": [
+  "latin",
+  "salsa",
+  "son",
+  "clave"
+ ],
+ "groups": [
+  {
+   "name": "Percusión",
+   "color_index": 20,
+   "notes": "Clave first: every part is written against it."
+  },
+  {
+   "name": "Ritmo",
+   "color_index": 5
+  },
+  {
+   "name": "Metales",
+   "color_index": 12,
+   "tier": "standard"
+  },
+  {
+   "name": "Vocals",
+   "color_index": 44,
+   "tier": "standard"
+  }
+ ],
+ "returns": [
+  {
+   "name": "Room",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Echo",
+      "Delay"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "production_notes": [
+  "Pick the clave direction (3-2 here) and keep it for the whole song; montuno and horns answer it.",
+  "The tumbao anticipates every change on beat 4: do not quantize the bass to the one.",
+  "The montuno plays in octaves; keep it bright and mono-compatible."
+ ],
+ "tracks": [
+  {
+   "name": "Clave",
+   "role": "percussion",
+   "group": "Percusión",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit",
+     "Latin Percussion Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55
+   },
+   "clip": {
+    "pattern": "percussion/clave_son"
+   },
+   "notes": "3-2 son clave: 1, 2&, 4 | 2, 3."
+  },
+  {
+   "name": "Bongó y Conga",
+   "role": "percussion",
+   "group": "Percusión",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit",
+     "Latin Percussion Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.7
+   },
+   "clip": {
+    "pattern": "percussion/salsa_bells",
+    "variation": "B"
+   },
+   "clips": {
+    "Mambo": {
+     "pattern": "percussion/salsa_bells",
+     "variation": "A"
+    },
+    "Coro": {
+     "pattern": "percussion/salsa_bells",
+     "variation": "A"
+    }
+   },
+   "notes": "Bongó martillo in the verses, the bell in the coro and mambo."
+  },
+  {
+   "name": "Bajo",
+   "role": "bass",
+   "group": "Ritmo",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "preferred": [
+     "Upright Bass",
+     "Drift"
+    ],
+    "character": [
+     "round"
+    ]
+   },
+   "mixer": {
+    "volume": 0.82
+   },
+   "clip": {
+    "pattern": "bass/tumbao"
+   }
+  },
+  {
+   "name": "Piano",
+   "role": "chords",
+   "group": "Ritmo",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "piano",
+    "preferred": [
+     "Grand Piano",
+     "Electric"
+    ]
+   },
+   "mixer": {
+    "volume": 0.62,
+    "sends": {
+     "Room": 0.12
+    }
+   },
+   "clip": {
+    "pattern": "chords/montuno"
+   }
+  },
+  {
+   "name": "Metales",
+   "role": "lead",
+   "group": "Metales",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "brass",
+    "preferred": [
+     "Basic Silk Horns",
+     "Drift"
+    ]
+   },
+   "mixer": {
+    "volume": 0.62,
+    "sends": {
+     "Room": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "melody/call_response"
+   }
+  },
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ]
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Room": 0.15
+    }
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 4,
+   "energy": 0.5,
+   "tracks": [
+    "Clave",
+    "Bongó y Conga",
+    "Piano"
+   ]
+  },
+  {
+   "name": "Canto",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.6
+  },
+  {
+   "name": "Coro",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.85
+  },
+  {
+   "name": "Mambo",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.95,
+   "tier": "standard",
+   "notes": "Horn mambo over the full rhythm section."
+  },
+  {
+   "name": "Coro 2",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.9,
+   "tier": "advanced"
+  },
+  {
+   "name": "Final",
+   "kind": "outro",
+   "bars": 4,
+   "energy": 0.5,
+   "tracks": [
+    "Clave",
+    "Bongó y Conga",
+    "Bajo",
+    "Piano"
+   ],
+   "vary": false
+  }
+ ]
+}

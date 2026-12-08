@@ -1,0 +1,272 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "sound_design",
+ "name": "Sound Design",
+ "version": "1.0.0",
+ "description": "A lab for designing sounds: synths of different types with test clips to audition them, a sampler and a resampling track.",
+ "category": "workflow",
+ "mood": [
+  "experimental"
+ ],
+ "tempo": {
+  "bpm": 120,
+  "range": [
+   60,
+   180
+  ]
+ },
+ "key": {
+  "root": "C",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "VI"
+ ],
+ "bars_per_chord": 2,
+ "seed": 131,
+ "tags": [
+  "sound design",
+  "synthesis",
+  "resampling"
+ ],
+ "groups": [
+  {
+   "name": "Synths",
+   "color_index": 4
+  },
+  {
+   "name": "Samples",
+   "color_index": 17
+  },
+  {
+   "name": "Capture",
+   "color_index": 52,
+   "tier": "standard"
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "routing": [
+  {
+   "kind": "resample",
+   "source": "Master",
+   "target": "Resample",
+   "tier": "standard",
+   "notes": "choose Resampling as the input of Resample and arm it"
+  }
+ ],
+ "production_notes": [
+  "Change one parameter at a time and listen.",
+  "Save sounds you like as presets in your User Library."
+ ],
+ "tracks": [
+  {
+   "name": "Subtractive",
+   "role": "pad",
+   "group": "Synths",
+   "priority": 1,
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "analog",
+     "subtractive"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "filter",
+     "preferred": [
+      "Auto Filter"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "clip": {
+    "pattern": "chords/sustained"
+   },
+   "clips": {
+    "Arp Test": {
+     "pattern": "arp/up_16ths"
+    }
+   },
+   "notes": "A simple synth to learn oscillators, filter and envelope."
+  },
+  {
+   "name": "Wavetable",
+   "role": "pad",
+   "group": "Synths",
+   "tier": "standard",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "preferred": [
+     "Wavetable"
+    ],
+    "character": [
+     "modern",
+     "evolving"
+    ]
+   },
+   "clip": {
+    "pattern": "chords/sustained",
+    "variation": "B"
+   },
+   "clips": {
+    "Arp Test": {
+     "pattern": "arp/broken_8ths"
+    }
+   }
+  },
+  {
+   "name": "FM",
+   "role": "keys",
+   "group": "Synths",
+   "tier": "standard",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "bells",
+    "preferred": [
+     "Operator"
+    ],
+    "character": [
+     "fm"
+    ]
+   },
+   "clip": {
+    "pattern": "motif/pendulum"
+   }
+  },
+  {
+   "name": "Experimental",
+   "role": "fx",
+   "group": "Synths",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "texture",
+    "preferred": [
+     "Meld"
+    ],
+    "character": [
+     "experimental"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "saturation",
+     "preferred": [
+      "Roar",
+      "Saturator"
+     ],
+     "character": [
+      "character"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "clip": {
+    "pattern": "motif/rising_three"
+   }
+  },
+  {
+   "name": "Sampler",
+   "role": "keys",
+   "group": "Samples",
+   "priority": 4,
+   "instrument": {
+    "kind": "instrument",
+    "function": "sampler",
+    "character": [
+     "sample-based"
+    ]
+   },
+   "clip": {
+    "pattern": "melody/sparse"
+   },
+   "notes": "Load any sample to play it across the keyboard."
+  },
+  {
+   "name": "Resample",
+   "role": "fx",
+   "type": "audio",
+   "group": "Capture",
+   "tier": "standard",
+   "notes": "Records what you hear so you can mangle it as audio."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Sustain",
+   "kind": "test",
+   "bars": 4,
+   "energy": 0.5,
+   "vary": false,
+   "notes": "Long chords: hear the attack, body and release."
+  },
+  {
+   "name": "Arp Test",
+   "kind": "test",
+   "bars": 4,
+   "energy": 0.6,
+   "vary": false,
+   "notes": "Fast notes: hear the envelope and filter movement."
+  },
+  {
+   "name": "Motion",
+   "kind": "test",
+   "bars": 8,
+   "energy": 0.5,
+   "tier": "advanced",
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

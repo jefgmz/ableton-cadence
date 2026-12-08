@@ -1,0 +1,346 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "beatmaking",
+ "name": "Beatmaking",
+ "version": "1.0.0",
+ "description": "Fast beat production with a split kit (kick, snare, hats, percussion on their own tracks), an 808, a sample slot and loop scenes.",
+ "category": "workflow",
+ "genre": "hiphop",
+ "mood": [
+  "hard",
+  "groovy"
+ ],
+ "tempo": {
+  "bpm": 90,
+  "range": [
+   60,
+   160
+  ]
+ },
+ "key": {
+  "root": "F",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "VI",
+  "VII",
+  "i"
+ ],
+ "swing": 0.3,
+ "humanize": 0.15,
+ "seed": 111,
+ "tags": [
+  "beats",
+  "hiphop",
+  "trap",
+  "loops"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69,
+   "notes": "Split kit: mix each drum on its own."
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "production_notes": [
+  "Loop scenes, not a full song: arrange later by recording scenes into the Arrangement.",
+  "Tune the 808 to the key of the beat."
+ ],
+ "tracks": [
+  {
+   "name": "Kick",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Kit-Core 808",
+     "808 Core Kit"
+    ],
+    "character": [
+     "punchy"
+    ]
+   },
+   "mixer": {
+    "volume": 0.85
+   },
+   "clip": {
+    "pattern": "drums/boom_bap",
+    "voices": [
+     "kick"
+    ]
+   },
+   "clips": {
+    "Loop C": {
+     "pattern": "drums/trap",
+     "voices": [
+      "kick"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Snare",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 2,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Kit-Core 808",
+     "808 Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8,
+    "sends": {
+     "Reverb": 0.1
+    }
+   },
+   "clip": {
+    "pattern": "drums/boom_bap",
+    "voices": [
+     "snare",
+     "clap"
+    ]
+   },
+   "clips": {
+    "Loop C": {
+     "pattern": "drums/trap",
+     "voices": [
+      "snare"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Hats",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 3,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Kit-Core 808",
+     "808 Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.65
+   },
+   "clip": {
+    "pattern": "drums/boom_bap",
+    "voices": [
+     "hat_closed",
+     "hat_open"
+    ]
+   },
+   "clips": {
+    "Loop C": {
+     "pattern": "drums/trap",
+     "variation": "B",
+     "voices": [
+      "hat_closed",
+      "hat_open"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Percussion",
+   "role": "percussion",
+   "group": "Drums",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55
+   },
+   "clip": {
+    "pattern": "percussion/tambourine_backbeat"
+   }
+  },
+  {
+   "name": "808",
+   "role": "bass",
+   "group": "Music",
+   "priority": 4,
+   "instrument": {
+    "kind": "instrument",
+    "function": "sub_bass",
+    "preferred": [
+     "808 Bass"
+    ],
+    "character": [
+     "sub"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "saturation",
+     "preferred": [
+      "Saturator"
+     ],
+     "character": [
+      "warm"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "bass/sub_long"
+   },
+   "clips": {
+    "Loop B": {
+     "pattern": "bass/sub_long",
+     "variation": "C"
+    }
+   }
+  },
+  {
+   "name": "Sample",
+   "role": "keys",
+   "group": "Music",
+   "priority": 5,
+   "instrument": {
+    "kind": "instrument",
+    "function": "sample_chop",
+    "character": [
+     "sample-based"
+    ]
+   },
+   "mixer": {
+    "volume": 0.65
+   },
+   "clip": {
+    "pattern": "chords/rnb_comp"
+   },
+   "notes": "Drop a sample into the sampler and play slices with this clip."
+  },
+  {
+   "name": "Keys",
+   "role": "keys",
+   "group": "Music",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "electric_piano",
+    "character": [
+     "electric piano"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "chords/rnb_comp",
+    "variation": "B"
+   }
+  },
+  {
+   "name": "Melody",
+   "role": "lead",
+   "group": "Music",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "bells",
+    "character": [
+     "bright"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "melody/hook"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Loop A",
+   "kind": "loop",
+   "bars": 4,
+   "energy": 0.7,
+   "notes": "The main loop: build the beat here."
+  },
+  {
+   "name": "Loop B",
+   "kind": "loop",
+   "bars": 4,
+   "energy": 0.8,
+   "notes": "A variation for the hook."
+  },
+  {
+   "name": "Loop C",
+   "kind": "loop",
+   "bars": 4,
+   "energy": 0.85,
+   "tier": "standard",
+   "notes": "A trap-style switch-up."
+  },
+  {
+   "name": "Break",
+   "kind": "breakdown",
+   "bars": 4,
+   "energy": 0.4,
+   "tier": "advanced",
+   "tracks": [
+    "Sample",
+    "Keys",
+    "Melody"
+   ]
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

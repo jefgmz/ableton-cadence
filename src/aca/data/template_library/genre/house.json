@@ -1,0 +1,307 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "house",
+ "name": "House",
+ "version": "1.0.0",
+ "description": "Classic house groove: four on the floor, off-beat bass, chord stabs and a warm pad.",
+ "category": "genre",
+ "genre": "house",
+ "subgenre": "deep_house",
+ "mood": [
+  "groovy",
+  "warm"
+ ],
+ "tempo": {
+  "bpm": 124,
+  "range": [
+   118,
+   128
+  ]
+ },
+ "key": {
+  "root": "F",
+  "scale": "minor"
+ },
+ "progression": [
+  "i7",
+  "iv7",
+  "VII",
+  "III"
+ ],
+ "swing": 0.15,
+ "humanize": 0.15,
+ "seed": 21,
+ "tags": [
+  "house",
+  "dance"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "production_notes": [
+  "Sevenths in the chords give house its warmth.",
+  "Small swing on the hats makes the groove breathe."
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "909 Core Kit",
+     "Kit-Core 909"
+    ],
+    "character": [
+     "electronic"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "drum_bus",
+     "preferred": [
+      "Drum Buss"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/four_on_floor"
+   },
+   "notes": "The house beat: kick on every beat."
+  },
+  {
+   "name": "Percussion",
+   "role": "percussion",
+   "group": "Drums",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Reverb": 0.1
+    }
+   },
+   "clip": {
+    "pattern": "percussion/conga_groove"
+   }
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "Music",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "bass/offbeat_house"
+   }
+  },
+  {
+   "name": "Chords",
+   "role": "chords",
+   "group": "Music",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "electric_piano",
+    "character": [
+     "electric piano",
+     "warm"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "mixer": {
+    "volume": 0.65,
+    "sends": {
+     "Reverb": 0.2,
+     "Delay": 0.1
+    }
+   },
+   "clip": {
+    "pattern": "chords/offbeat_stabs"
+   }
+  },
+  {
+   "name": "Pad",
+   "role": "pad",
+   "group": "Music",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "warm",
+     "wide"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Reverb": 0.35
+    }
+   },
+   "clip": {
+    "pattern": "chords/sustained"
+   }
+  },
+  {
+   "name": "Vocal Chop",
+   "role": "lead",
+   "group": "Music",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "sampler",
+    "character": [
+     "sample-based"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Delay": 0.25
+    }
+   },
+   "clip": {
+    "pattern": "melody/hook"
+   },
+   "notes": "Load a vocal sample into the sampler to play this line."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 8,
+   "energy": 0.35,
+   "tracks": [
+    "Drums",
+    "Percussion"
+   ]
+  },
+  {
+   "name": "Groove",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.7
+  },
+  {
+   "name": "Break",
+   "kind": "breakdown",
+   "bars": 8,
+   "energy": 0.4,
+   "tracks": [
+    "Chords",
+    "Pad",
+    "Vocal Chop"
+   ]
+  },
+  {
+   "name": "Drop",
+   "kind": "drop",
+   "bars": 16,
+   "energy": 0.9
+  },
+  {
+   "name": "Groove 2",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.75,
+   "tier": "advanced"
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 8,
+   "energy": 0.3,
+   "tracks": [
+    "Drums",
+    "Bass"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

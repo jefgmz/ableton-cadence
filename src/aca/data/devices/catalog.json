@@ -1,0 +1,739 @@
+{
+ "_doc": "Native Ableton Live devices the resolver may offer as alternatives. 'since' is the first Live version with the device; editions come from Ableton's product information and are NOT verified per edition by this project, so they are advisory only: availability is always confirmed against Live's browser before anything loads.",
+ "format": "aca.device_catalog",
+ "schema_version": 1,
+ "devices": [
+  {
+   "name": "Drift",
+   "kind": "instrument",
+   "functions": [
+    "synth_bass",
+    "lead",
+    "pad",
+    "pluck",
+    "keys",
+    "arp",
+    "sub_bass",
+    "organ"
+   ],
+   "character": [
+    "analog",
+    "warm",
+    "simple",
+    "subtractive"
+   ],
+   "since": "11.3",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Wavetable",
+   "kind": "instrument",
+   "functions": [
+    "pad",
+    "lead",
+    "synth_bass",
+    "pluck",
+    "texture",
+    "arp",
+    "sub_bass"
+   ],
+   "character": [
+    "modern",
+    "wide",
+    "evolving",
+    "digital"
+   ],
+   "since": "10",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Analog",
+   "kind": "instrument",
+   "functions": [
+    "synth_bass",
+    "lead",
+    "pad",
+    "brass",
+    "sub_bass",
+    "organ"
+   ],
+   "character": [
+    "analog",
+    "warm",
+    "vintage"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Operator",
+   "kind": "instrument",
+   "functions": [
+    "synth_bass",
+    "keys",
+    "bells",
+    "lead",
+    "pluck",
+    "electric_piano",
+    "sub_bass",
+    "organ"
+   ],
+   "character": [
+    "fm",
+    "bright",
+    "digital",
+    "percussive"
+   ],
+   "since": "9",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Meld",
+   "kind": "instrument",
+   "functions": [
+    "pad",
+    "texture",
+    "lead",
+    "keys"
+   ],
+   "character": [
+    "evolving",
+    "experimental",
+    "modern"
+   ],
+   "since": "12",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Electric",
+   "kind": "instrument",
+   "functions": [
+    "electric_piano",
+    "keys"
+   ],
+   "character": [
+    "electric piano",
+    "warm",
+    "vintage"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Tension",
+   "kind": "instrument",
+   "functions": [
+    "strings",
+    "pluck",
+    "guitar"
+   ],
+   "character": [
+    "physical model",
+    "string",
+    "organic"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Collision",
+   "kind": "instrument",
+   "functions": [
+    "bells",
+    "percussion",
+    "keys",
+    "mallet"
+   ],
+   "character": [
+    "physical model",
+    "mallet",
+    "metallic"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Sampler",
+   "kind": "instrument",
+   "functions": [
+    "sampler",
+    "keys",
+    "strings",
+    "piano",
+    "texture"
+   ],
+   "character": [
+    "sample-based",
+    "realistic"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": false,
+   "note": "Sampler makes no sound until you load a sample or a preset"
+  },
+  {
+   "name": "Simpler",
+   "kind": "instrument",
+   "functions": [
+    "sampler",
+    "sample_chop",
+    "texture"
+   ],
+   "character": [
+    "sample-based",
+    "simple"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": false,
+   "note": "Simpler makes no sound until you drop a sample into it"
+  },
+  {
+   "name": "Drum Sampler",
+   "kind": "instrument",
+   "functions": [
+    "drum_hit",
+    "percussion"
+   ],
+   "character": [
+    "sample-based",
+    "one-shot"
+   ],
+   "since": "12.1",
+   "editions": "all (unverified)",
+   "audible": false,
+   "note": "needs a sample to make sound"
+  },
+  {
+   "name": "Drum Rack",
+   "kind": "drum_kit",
+   "functions": [
+    "drum_kit",
+    "percussion"
+   ],
+   "character": [
+    "kit"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": false,
+   "note": "an empty Drum Rack makes no sound until you add samples or load a kit"
+  },
+  {
+   "name": "Impulse",
+   "kind": "drum_kit",
+   "functions": [
+    "drum_kit"
+   ],
+   "character": [
+    "kit",
+    "classic"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": false,
+   "note": "Impulse needs samples in its slots"
+  },
+  {
+   "name": "Reverb",
+   "kind": "audio_effect",
+   "functions": [
+    "reverb"
+   ],
+   "character": [
+    "room",
+    "hall",
+    "classic"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Hybrid Reverb",
+   "kind": "audio_effect",
+   "functions": [
+    "reverb"
+   ],
+   "character": [
+    "lush",
+    "convolution",
+    "modern",
+    "long"
+   ],
+   "since": "11",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Delay",
+   "kind": "audio_effect",
+   "functions": [
+    "delay"
+   ],
+   "character": [
+    "clean",
+    "tempo-synced"
+   ],
+   "since": "10",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Echo",
+   "kind": "audio_effect",
+   "functions": [
+    "delay",
+    "tape"
+   ],
+   "character": [
+    "tape",
+    "dub",
+    "character",
+    "modulated"
+   ],
+   "since": "10",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Compressor",
+   "kind": "audio_effect",
+   "functions": [
+    "compressor",
+    "sidechain"
+   ],
+   "character": [
+    "transparent",
+    "punch"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Glue Compressor",
+   "kind": "audio_effect",
+   "functions": [
+    "bus_compressor",
+    "compressor"
+   ],
+   "character": [
+    "bus",
+    "glue",
+    "analog"
+   ],
+   "since": "9",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Multiband Dynamics",
+   "kind": "audio_effect",
+   "functions": [
+    "multiband",
+    "compressor"
+   ],
+   "character": [
+    "mastering",
+    "precise"
+   ],
+   "since": "9",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Limiter",
+   "kind": "audio_effect",
+   "functions": [
+    "limiter"
+   ],
+   "character": [
+    "loudness",
+    "safety"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Gate",
+   "kind": "audio_effect",
+   "functions": [
+    "gate"
+   ],
+   "character": [
+    "cleanup"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "EQ Eight",
+   "kind": "audio_effect",
+   "functions": [
+    "eq"
+   ],
+   "character": [
+    "precise",
+    "surgical"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "EQ Three",
+   "kind": "audio_effect",
+   "functions": [
+    "eq"
+   ],
+   "character": [
+    "dj",
+    "broad"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Channel EQ",
+   "kind": "audio_effect",
+   "functions": [
+    "eq"
+   ],
+   "character": [
+    "simple",
+    "musical"
+   ],
+   "since": "11",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Auto Filter",
+   "kind": "audio_effect",
+   "functions": [
+    "filter"
+   ],
+   "character": [
+    "sweep",
+    "resonant"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Saturator",
+   "kind": "audio_effect",
+   "functions": [
+    "saturation",
+    "distortion"
+   ],
+   "character": [
+    "warm",
+    "drive"
+   ],
+   "since": "9",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Roar",
+   "kind": "audio_effect",
+   "functions": [
+    "saturation",
+    "distortion"
+   ],
+   "character": [
+    "aggressive",
+    "modern",
+    "character"
+   ],
+   "since": "12",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Overdrive",
+   "kind": "audio_effect",
+   "functions": [
+    "distortion",
+    "amp"
+   ],
+   "character": [
+    "pedal",
+    "guitar"
+   ],
+   "since": "9",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Pedal",
+   "kind": "audio_effect",
+   "functions": [
+    "distortion",
+    "amp"
+   ],
+   "character": [
+    "pedal",
+    "guitar",
+    "fuzz"
+   ],
+   "since": "10",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Amp",
+   "kind": "audio_effect",
+   "functions": [
+    "amp"
+   ],
+   "character": [
+    "guitar",
+    "amp"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Cabinet",
+   "kind": "audio_effect",
+   "functions": [
+    "amp"
+   ],
+   "character": [
+    "guitar",
+    "speaker"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Drum Buss",
+   "kind": "audio_effect",
+   "functions": [
+    "drum_bus",
+    "saturation",
+    "transient"
+   ],
+   "character": [
+    "punch",
+    "drums"
+   ],
+   "since": "10",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Chorus-Ensemble",
+   "kind": "audio_effect",
+   "functions": [
+    "chorus"
+   ],
+   "character": [
+    "wide",
+    "lush"
+   ],
+   "since": "11",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Phaser-Flanger",
+   "kind": "audio_effect",
+   "functions": [
+    "phaser",
+    "chorus"
+   ],
+   "character": [
+    "swirl",
+    "movement"
+   ],
+   "since": "11",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Utility",
+   "kind": "audio_effect",
+   "functions": [
+    "utility",
+    "gain",
+    "width"
+   ],
+   "character": [
+    "neutral"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Spectrum",
+   "kind": "audio_effect",
+   "functions": [
+    "meter",
+    "analyzer"
+   ],
+   "character": [
+    "neutral"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Tuner",
+   "kind": "audio_effect",
+   "functions": [
+    "tuner"
+   ],
+   "character": [
+    "neutral"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Vocoder",
+   "kind": "audio_effect",
+   "functions": [
+    "vocoder"
+   ],
+   "character": [
+    "robotic",
+    "vocal"
+   ],
+   "since": "9",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Redux",
+   "kind": "audio_effect",
+   "functions": [
+    "lofi",
+    "bitcrush"
+   ],
+   "character": [
+    "lofi",
+    "gritty"
+   ],
+   "since": "9",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Spectral Time",
+   "kind": "audio_effect",
+   "functions": [
+    "delay",
+    "texture"
+   ],
+   "character": [
+    "experimental",
+    "freeze"
+   ],
+   "since": "11",
+   "editions": "Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Grain Delay",
+   "kind": "audio_effect",
+   "functions": [
+    "delay",
+    "texture",
+    "pitch"
+   ],
+   "character": [
+    "granular",
+    "experimental"
+   ],
+   "since": "9",
+   "editions": "Standard, Suite (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Arpeggiator",
+   "kind": "midi_effect",
+   "functions": [
+    "arpeggiator"
+   ],
+   "character": [
+    "pattern"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Chord",
+   "kind": "midi_effect",
+   "functions": [
+    "chord"
+   ],
+   "character": [
+    "harmony"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Scale",
+   "kind": "midi_effect",
+   "functions": [
+    "scale"
+   ],
+   "character": [
+    "key"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Note Length",
+   "kind": "midi_effect",
+   "functions": [
+    "note_length"
+   ],
+   "character": [
+    "gate"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  },
+  {
+   "name": "Random",
+   "kind": "midi_effect",
+   "functions": [
+    "random"
+   ],
+   "character": [
+    "variation"
+   ],
+   "since": "9",
+   "editions": "all (unverified)",
+   "audible": true
+  }
+ ]
+}

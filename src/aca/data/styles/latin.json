@@ -1,0 +1,535 @@
+{
+ "id": "latin",
+ "name": "Latin",
+ "aliases": [
+  "latin music",
+  "latino"
+ ],
+ "tempo": {
+  "range": [
+   85,
+   120
+  ],
+  "typical": 95
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "dembow",
+  "snare": "dembow",
+  "hats": "eighth",
+  "swing": 0.0,
+  "feel": [
+   "syncopated"
+  ],
+  "percussion": [
+   {
+    "voice": "clave",
+    "hits": 5,
+    "rotation": 0
+   }
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Dancehall 80s Kit",
+    "Percussion Core Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Sub 808 Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "dembow_bass",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Nylon Basic Guitar",
+    "Miami Pluck",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "dembow_chords"
+  },
+  "lead": {
+   "sound": [
+    "Trinidad Plucks",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "hook"
+  }
+ },
+ "harmony": {
+  "style": "modal_minor",
+  "scales": [
+   "minor"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "verse_hook",
+  "section_bars": 8
+ },
+ "production": [
+  "Percussion layers define the style"
+ ],
+ "subgenres": {
+  "reggaeton": {
+   "name": "Reggaeton",
+   "tempo": {
+    "typical": 92,
+    "range": [
+     88,
+     98
+    ]
+   }
+  },
+  "bossa_nova": {
+   "name": "Bossa nova",
+   "tempo": {
+    "typical": 130,
+    "range": [
+     110,
+     140
+    ]
+   },
+   "rhythm": {
+    "kick": "afro",
+    "snare": "none",
+    "hats": "eighth",
+    "percussion": [
+     {
+      "voice": "rim",
+      "hits": 5,
+      "rotation": 3
+     }
+    ]
+   },
+   "harmony": {
+    "style": "jazz",
+    "extensions": "extended"
+   },
+   "roles": {
+    "bass": {
+     "style": "root_fifth",
+     "sound": [
+      "Upright Bass",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ]
+    },
+    "chords": {
+     "style": "broken",
+     "sound": [
+      "Nylon Basic Guitar",
+      "E-Piano MKI Mellow",
+      "Electric",
+      "Grand Piano"
+     ]
+    }
+   },
+   "arrangement": {
+    "form": "head_solos",
+    "section_bars": 16
+   }
+  },
+  "cumbia": {
+   "name": "Cumbia",
+   "aliases": [
+    "cumbia colombiana",
+    "cumbia sonidera",
+    "cumbia villera"
+   ],
+   "tempo": {
+    "typical": 96,
+    "range": [
+     85,
+     108
+    ]
+   },
+   "rhythm": {
+    "kick": "half_note",
+    "snare": "none",
+    "hats": "none",
+    "swing": 0.1,
+    "feel": [
+     "swaying",
+     "offbeat"
+    ],
+    "percussion": [
+     {
+      "voice": "guiro_short",
+      "steps": "x.xxx.xxx.xxx.xx"
+     },
+     {
+      "voice": "conga_open",
+      "steps": "..x...x...x...x."
+     },
+     {
+      "voice": "conga_low",
+      "steps": "o.......o......."
+     }
+    ]
+   },
+   "harmony": {
+    "style": "three_chord",
+    "scales": [
+     "major",
+     "minor"
+    ],
+    "extensions": "triads"
+   },
+   "roles": {
+    "bass": {
+     "style": "cumbia",
+     "sound": [
+      "Upright Bass",
+      "Drift",
+      "Analog",
+      "Operator"
+     ]
+    },
+    "chords": {
+     "style": "stabs",
+     "sound": [
+      "Nylon Basic Guitar",
+      "Grand Piano",
+      "Electric"
+     ]
+    },
+    "lead": {
+     "style": "hook",
+     "sound": [
+      "Accordion",
+      "Basic Silk Horns",
+      "Drift",
+      "Analog"
+     ]
+    },
+    "percussion": {
+     "sound": [
+      "Percussion Core Kit",
+      "Latin Percussion Kit",
+      "Drum Rack"
+     ]
+    },
+    "drums": {
+     "sound": [
+      "Percussion Core Kit",
+      "Drum Rack"
+     ]
+    }
+   },
+   "arrangement": {
+    "form": "verse_hook",
+    "section_bars": 8
+   },
+   "production": [
+    "The guacharaca (or güiro) keeps the sixteenths; the llamador answers on every off-beat",
+    "Bass on 1 and 3 with a pickup: it sways, it never drives"
+   ]
+  },
+  "salsa": {
+   "name": "Salsa",
+   "aliases": [
+    "salsa dura",
+    "son montuno",
+    "timba",
+    "son cubano"
+   ],
+   "tempo": {
+    "typical": 180,
+    "range": [
+     150,
+     210
+    ]
+   },
+   "rhythm": {
+    "kick": "none",
+    "snare": "none",
+    "hats": "none",
+    "swing": 0.0,
+    "feel": [
+     "clave",
+     "syncopated",
+     "driving"
+    ],
+    "percussion": [
+     {
+      "voice": "clave",
+      "steps": "x.....x.....x.......x...x......."
+     },
+     {
+      "voice": "cowbell",
+      "steps": "X...x...X...x..."
+     },
+     {
+      "voice": "conga_open",
+      "steps": "............x.x."
+     },
+     {
+      "voice": "conga_high",
+      "steps": "....x..........."
+     },
+     {
+      "voice": "conga_low",
+      "steps": "o.o.....o.o....."
+     },
+     {
+      "voice": "bongo_high",
+      "steps": "x.o.x.o.x.o.x.o."
+     }
+    ]
+   },
+   "harmony": {
+    "style": "latin_minor",
+    "scales": [
+     "minor",
+     "major"
+    ],
+    "extensions": "triads",
+    "bars_per_chord": 1
+   },
+   "roles": {
+    "percussion": {
+     "sound": [
+      "Percussion Core Kit",
+      "Latin Percussion Kit",
+      "Drum Rack"
+     ]
+    },
+    "bass": {
+     "style": "tumbao",
+     "sound": [
+      "Upright Bass",
+      "Drift",
+      "Analog",
+      "Operator"
+     ],
+     "octave": 1
+    },
+    "chords": {
+     "style": "montuno",
+     "sound": [
+      "Grand Piano",
+      "Electric",
+      "Operator"
+     ]
+    },
+    "lead": {
+     "style": "hook",
+     "sound": [
+      "Basic Silk Horns",
+      "Drift",
+      "Analog"
+     ]
+    },
+    "drums": null
+   },
+   "arrangement": {
+    "form": "verse_hook",
+    "section_bars": 8
+   },
+   "production": [
+    "Everything locks to the clave (3-2 here): the tumbao, the montuno and the horn lines answer it",
+    "The bass anticipates: the next chord arrives on beat 4, not on the one"
+   ]
+  },
+  "bolero": {
+   "name": "Bolero",
+   "aliases": [
+    "bolero romantico",
+    "trio"
+   ],
+   "tempo": {
+    "typical": 72,
+    "range": [
+     58,
+     86
+    ]
+   },
+   "rhythm": {
+    "kick": "sparse",
+    "snare": "none",
+    "hats": "none",
+    "swing": 0.0,
+    "feel": [
+     "romantic",
+     "lilting"
+    ],
+    "percussion": [
+     {
+      "voice": "bongo_high",
+      "steps": "x...x.x.x...x..."
+     },
+     {
+      "voice": "maracas",
+      "steps": "x.o.x.o.x.o.x.o."
+     }
+    ]
+   },
+   "harmony": {
+    "style": "jazz",
+    "scales": [
+     "major",
+     "minor"
+    ],
+    "extensions": "sevenths"
+   },
+   "roles": {
+    "percussion": {
+     "sound": [
+      "Percussion Core Kit",
+      "Latin Percussion Kit",
+      "Drum Rack"
+     ]
+    },
+    "bass": {
+     "style": "root_fifth",
+     "sound": [
+      "Upright Bass",
+      "Drift",
+      "Analog",
+      "Operator"
+     ]
+    },
+    "chords": {
+     "style": "requinto",
+     "sound": [
+      "Nylon Basic Guitar",
+      "Grand Piano",
+      "Electric"
+     ]
+    },
+    "pad": {
+     "style": "sustained",
+     "sound": [
+      "Strings Basis Pad",
+      "Orchestral Sweep Pad",
+      "Wavetable",
+      "Analog"
+     ]
+    },
+    "lead": {
+     "style": "sparse",
+     "sound": [
+      "Air Flute Magnus",
+      "Drift",
+      "Analog"
+     ]
+    },
+    "drums": null
+   },
+   "arrangement": {
+    "form": "pop_song",
+    "section_bars": 8
+   },
+   "production": [
+    "The requinto guitar arpeggiates and answers the voice; strings hold underneath",
+    "Bongo and maracas stay soft: the bolero rhythm is felt more than heard"
+   ]
+  },
+  "bachata": {
+   "name": "Bachata",
+   "aliases": [
+    "bachata moderna",
+    "bachata dominicana"
+   ],
+   "tempo": {
+    "typical": 130,
+    "range": [
+     116,
+     150
+    ]
+   },
+   "rhythm": {
+    "kick": "half_note",
+    "snare": "none",
+    "hats": "none",
+    "swing": 0.0,
+    "feel": [
+     "syncopated",
+     "romantic"
+    ],
+    "percussion": [
+     {
+      "voice": "guiro_short",
+      "steps": "x.xox.xox.xox.xo"
+     },
+     {
+      "voice": "bongo_high",
+      "steps": "x.o.x.o.x.o.x.oo"
+     },
+     {
+      "voice": "bongo_low",
+      "steps": "......x.......x."
+     }
+    ]
+   },
+   "harmony": {
+    "style": "latin_minor",
+    "scales": [
+     "minor",
+     "major"
+    ],
+    "extensions": "triads"
+   },
+   "roles": {
+    "drums": {
+     "sound": [
+      "Percussion Core Kit",
+      "Drum Rack"
+     ]
+    },
+    "bass": {
+     "style": "anticipated",
+     "sound": [
+      "Drift",
+      "Analog",
+      "Operator"
+     ]
+    },
+    "chords": {
+     "style": "requinto",
+     "sound": [
+      "Nylon Basic Guitar",
+      "Electric",
+      "Grand Piano"
+     ]
+    },
+    "lead": {
+     "style": "hook",
+     "sound": [
+      "Nylon Basic Guitar",
+      "Drift",
+      "Analog"
+     ]
+    }
+   },
+   "arrangement": {
+    "form": "verse_hook",
+    "section_bars": 8
+   },
+   "production": [
+    "Requinto (lead guitar) arpeggios carry the song; the bass anticipates every change",
+    "The güira never stops; the bongó switches to the bell in the mambo (the hook)"
+   ]
+  }
+ }
+}

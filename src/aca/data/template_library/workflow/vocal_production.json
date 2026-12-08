@@ -1,0 +1,335 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "vocal_production",
+ "name": "Vocal Production",
+ "version": "1.0.0",
+ "description": "A vocal session: lead, doubles, harmonies and ad-libs with a clear processing chain and vocal reverb and delay returns.",
+ "category": "workflow",
+ "mood": [
+  "polished"
+ ],
+ "tempo": {
+  "bpm": 95,
+  "range": [
+   50,
+   180
+  ]
+ },
+ "seed": 101,
+ "tags": [
+  "vocals",
+  "mixing",
+  "recording"
+ ],
+ "groups": [
+  {
+   "name": "Lead",
+   "color_index": 44,
+   "notes": "The main vocal and its doubles."
+  },
+  {
+   "name": "Backing",
+   "color_index": 45,
+   "tier": "standard"
+  },
+  {
+   "name": "Beat",
+   "color_index": 69
+  }
+ ],
+ "returns": [
+  {
+   "name": "Vocal Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Hybrid Reverb",
+      "Reverb"
+     ],
+     "character": [
+      "lush"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Vocal Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Throw",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Echo",
+      "Delay"
+     ],
+     "character": [
+      "dub"
+     ],
+     "params": {
+      "Dry/Wet": "100%",
+      "Feedback": "60%"
+     }
+    }
+   ],
+   "tier": "advanced",
+   "notes": "automate sends to this return for delay throws on last words"
+  }
+ ],
+ "routing": [
+  {
+   "kind": "input",
+   "source": "Ext. In 1",
+   "target": "Lead Vocal",
+   "tier": "minimal",
+   "notes": "your microphone input"
+  },
+  {
+   "kind": "output",
+   "source": "Lead Vocal",
+   "target": "Lead",
+   "tier": "advanced",
+   "notes": "once grouped, the group is the vocal bus"
+  }
+ ],
+ "production_notes": [
+  "Record a few full takes, then comp the best phrases.",
+  "Cut before you boost: EQ out mud (200-400 Hz) first."
+ ],
+ "notes_by_level": {
+  "beginner": [
+   "Arm Lead Vocal, press record on a scene, and sing; the processing is already in place."
+  ]
+ },
+ "tracks": [
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Lead",
+   "priority": 1,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "multiband",
+     "preferred": [
+      "Multiband Dynamics"
+     ],
+     "character": [
+      "precise"
+     ],
+     "tier": "advanced",
+     "note": "tame sibilance"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "saturation",
+     "preferred": [
+      "Saturator"
+     ],
+     "character": [
+      "warm"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Vocal Reverb": 0.15,
+     "Vocal Delay": 0.1
+    }
+   },
+   "arm": true,
+   "notes": "Clean up with EQ, then even out with the compressor."
+  },
+  {
+   "name": "Double L",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Lead",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.6,
+    "pan": -0.6
+   }
+  },
+  {
+   "name": "Double R",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Lead",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.6,
+    "pan": 0.6
+   }
+  },
+  {
+   "name": "Harmonies",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Backing",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Vocal Reverb": 0.3
+    }
+   }
+  },
+  {
+   "name": "Ad-libs",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Backing",
+   "tier": "advanced",
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Vocal Delay": 0.35,
+     "Throw": 0.0
+    }
+   }
+  },
+  {
+   "name": "Instrumental",
+   "role": "music",
+   "type": "audio",
+   "group": "Beat",
+   "priority": 2,
+   "mixer": {
+    "volume": 0.7
+   },
+   "notes": "Drop the beat or instrumental here."
+  },
+  {
+   "name": "Pitch Guide",
+   "role": "lead",
+   "group": "Beat",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "keys",
+    "character": [
+     "simple"
+    ]
+   },
+   "mixer": {
+    "volume": 0.4
+   },
+   "notes": "Play the melody here as a tuning reference."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Verse",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.5,
+   "vary": false
+  },
+  {
+   "name": "Hook",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.8,
+   "vary": false
+  },
+  {
+   "name": "Verse 2",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.55,
+   "tier": "standard",
+   "vary": false
+  },
+  {
+   "name": "Bridge",
+   "kind": "bridge",
+   "bars": 8,
+   "energy": 0.5,
+   "tier": "advanced",
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

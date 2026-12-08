@@ -1,0 +1,151 @@
+{
+ "id": "pop",
+ "name": "Pop",
+ "aliases": [
+  "pop music",
+  "mainstream"
+ ],
+ "tempo": {
+  "range": [
+   90,
+   128
+  ],
+  "typical": 110
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "backbeat",
+  "snare": "backbeat",
+  "hats": "eighth",
+  "swing": 0.0,
+  "feel": [
+   "straight"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Crisp Kit",
+    "808 Core Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Synth Pop Bass",
+    "Basic Analog Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_eighths",
+   "octave": 1
+  },
+  "keys": {
+   "sound": [
+    "Grand Piano",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "pop_pulse"
+  },
+  "pad": {
+   "sound": [
+    "Analog Soft Pad",
+    "Simple Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "lead": {
+   "sound": [
+    "Sweet Lead",
+    "Sparkle Lead",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "hook"
+  }
+ },
+ "harmony": {
+  "style": "functional_major",
+  "scales": [
+   "major",
+   "minor"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "pop_song",
+  "section_bars": 8
+ },
+ "production": [
+  "Chorus bigger than verse: add layers, widen",
+  "Leave 1-4 kHz for the vocal",
+  "Same kit throughout; change energy by subtraction"
+ ],
+ "subgenres": {
+  "synth_pop": {
+   "name": "Synth-pop",
+   "roles": {
+    "keys": {
+     "sound": [
+      "Poly Synth Brass",
+      "Juno Multi Wave",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ],
+     "style": "stabs"
+    }
+   }
+  },
+  "ballad": {
+   "name": "Pop ballad",
+   "tempo": {
+    "typical": 72,
+    "range": [
+     60,
+     84
+    ]
+   },
+   "rhythm": {
+    "kick": "half_time",
+    "snare": "half_time",
+    "hats": "quarter"
+   },
+   "roles": {
+    "keys": {
+     "style": "broken"
+    }
+   }
+  },
+  "dance_pop": {
+   "name": "Dance-pop",
+   "tempo": {
+    "typical": 122,
+    "range": [
+     118,
+     128
+    ]
+   },
+   "rhythm": {
+    "kick": "four_on_floor",
+    "snare": "clap_2_4",
+    "open_hat_offbeat": true
+   }
+  }
+ }
+}

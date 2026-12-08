@@ -1,0 +1,346 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "pop",
+ "name": "Pop",
+ "version": "1.0.0",
+ "description": "A pop song layout: drums, bass, piano and synth, a melody guide and vocal tracks, with verse, pre-chorus and chorus.",
+ "category": "genre",
+ "genre": "pop",
+ "mood": [
+  "uplifting",
+  "bright"
+ ],
+ "tempo": {
+  "bpm": 112,
+  "range": [
+   90,
+   130
+  ]
+ },
+ "key": {
+  "root": "C",
+  "scale": "major"
+ },
+ "progression": [
+  "I",
+  "V",
+  "vi",
+  "IV"
+ ],
+ "humanize": 0.1,
+ "seed": 51,
+ "tags": [
+  "pop",
+  "song"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  },
+  {
+   "name": "Vocals",
+   "color_index": 44
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "production_notes": [
+  "The chorus should be the biggest moment: more layers, higher energy.",
+  "The melody guide is a starting point, not a hook to keep."
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Kit-Core Pop",
+     "808 Core Kit"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/pop_backbeat"
+   },
+   "clips": {
+    "Chorus": {
+     "pattern": "drums/pop_backbeat",
+     "variation": "B",
+     "fill": true
+    }
+   }
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "Music",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.75
+   },
+   "clip": {
+    "pattern": "bass/root_eighths"
+   }
+  },
+  {
+   "name": "Piano",
+   "role": "keys",
+   "group": "Music",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "keys",
+    "preferred": [
+     "Grand Piano"
+    ],
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.65,
+    "sends": {
+     "Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "chords/pop_quarters"
+   },
+   "notes": "The harmony: four chords that repeat through the song."
+  },
+  {
+   "name": "Synth Pad",
+   "role": "pad",
+   "group": "Music",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "wide"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Reverb": 0.35
+    }
+   },
+   "clip": {
+    "pattern": "chords/sustained"
+   }
+  },
+  {
+   "name": "Melody Guide",
+   "role": "lead",
+   "group": "Music",
+   "instrument": {
+    "kind": "instrument",
+    "function": "lead",
+    "character": [
+     "simple"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6
+   },
+   "clip": {
+    "pattern": "melody/call_response",
+    "guide": true
+   },
+   "notes": "A deactivated guide melody: switch the clip on to hear it, then sing your own."
+  },
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "priority": 4,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ]
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Reverb": 0.2,
+     "Delay": 0.1
+    }
+   }
+  },
+  {
+   "name": "Harmonies",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "tier": "standard",
+   "mixer": {
+    "sends": {
+     "Reverb": 0.3
+    }
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 4,
+   "energy": 0.3,
+   "tracks": [
+    "Piano",
+    "Synth Pad"
+   ]
+  },
+  {
+   "name": "Verse",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.5,
+   "tracks": [
+    "Drums",
+    "Bass",
+    "Piano",
+    "Melody Guide"
+   ]
+  },
+  {
+   "name": "Pre-Chorus",
+   "kind": "build",
+   "bars": 4,
+   "energy": 0.65,
+   "tier": "standard"
+  },
+  {
+   "name": "Chorus",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.9
+  },
+  {
+   "name": "Verse 2",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.55,
+   "tier": "standard",
+   "tracks": [
+    "Drums",
+    "Bass",
+    "Piano",
+    "Melody Guide",
+    "Synth Pad"
+   ]
+  },
+  {
+   "name": "Chorus 2",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.95,
+   "tier": "standard"
+  },
+  {
+   "name": "Bridge",
+   "kind": "bridge",
+   "bars": 8,
+   "energy": 0.5,
+   "tier": "advanced",
+   "tracks": [
+    "Piano",
+    "Synth Pad",
+    "Bass"
+   ]
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 4,
+   "energy": 0.3,
+   "tracks": [
+    "Piano"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

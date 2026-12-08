@@ -1,0 +1,336 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "ambient_cinematic",
+ "name": "Ambient / Cinematic",
+ "version": "1.0.0",
+ "description": "Slow, spacious music for ambient pieces and film cues: pads, strings, piano figures, a soft pulse and long reverbs.",
+ "category": "genre",
+ "genre": "ambient",
+ "subgenre": "cinematic",
+ "mood": [
+  "atmospheric",
+  "emotional"
+ ],
+ "tempo": {
+  "bpm": 72,
+  "range": [
+   50,
+   100
+  ]
+ },
+ "key": {
+  "root": "D",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "VI",
+  "III",
+  "VII"
+ ],
+ "bars_per_chord": 2,
+ "humanize": 0.1,
+ "seed": 81,
+ "tags": [
+  "ambient",
+  "cinematic",
+  "score"
+ ],
+ "groups": [
+  {
+   "name": "Textures",
+   "color_index": 52
+  },
+  {
+   "name": "Orchestral",
+   "color_index": 17
+  },
+  {
+   "name": "Pulse",
+   "color_index": 69,
+   "tier": "standard"
+  }
+ ],
+ "returns": [
+  {
+   "name": "Long Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Hybrid Reverb",
+      "Reverb"
+     ],
+     "character": [
+      "lush",
+      "long"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Echo",
+      "Delay"
+     ],
+     "character": [
+      "modulated"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "production_notes": [
+  "Space is the instrument: long reverbs, slow attacks, few notes.",
+  "For picture, set the tempo so section changes land on cuts."
+ ],
+ "tracks": [
+  {
+   "name": "Pad",
+   "role": "pad",
+   "group": "Textures",
+   "priority": 1,
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "evolving",
+     "wide"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Long Reverb": 0.4
+    }
+   },
+   "clip": {
+    "pattern": "chords/sustained"
+   }
+  },
+  {
+   "name": "Strings",
+   "role": "pad",
+   "group": "Orchestral",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "strings",
+    "preferred": [
+     "String Ensemble"
+    ],
+    "character": [
+     "organic"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Long Reverb": 0.35
+    }
+   },
+   "clip": {
+    "pattern": "chords/sustained",
+    "variation": "B"
+   }
+  },
+  {
+   "name": "Piano",
+   "role": "keys",
+   "group": "Orchestral",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "keys",
+    "preferred": [
+     "Grand Piano"
+    ],
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Long Reverb": 0.3,
+     "Delay": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "arp/broken_8ths"
+   }
+  },
+  {
+   "name": "Melody",
+   "role": "lead",
+   "group": "Orchestral",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "lead",
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Long Reverb": 0.4
+    }
+   },
+   "clip": {
+    "pattern": "melody/sparse"
+   }
+  },
+  {
+   "name": "Pulse",
+   "role": "drums",
+   "group": "Pulse",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "character": [
+     "soft"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Long Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "drums/sparse_pulse"
+   }
+  },
+  {
+   "name": "Sub",
+   "role": "bass",
+   "group": "Pulse",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "sub_bass",
+    "character": [
+     "sub"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6
+   },
+   "clip": {
+    "pattern": "bass/sub_long"
+   }
+  },
+  {
+   "name": "Texture",
+   "role": "fx",
+   "group": "Textures",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "texture",
+    "character": [
+     "experimental",
+     "evolving"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "texture",
+     "preferred": [
+      "Grain Delay",
+      "Spectral Time"
+     ],
+     "character": [
+      "granular"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "mixer": {
+    "volume": 0.45,
+    "sends": {
+     "Long Reverb": 0.6
+    }
+   },
+   "clip": {
+    "pattern": "motif/rising_three",
+    "center": 84
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Opening",
+   "kind": "intro",
+   "bars": 8,
+   "energy": 0.2,
+   "tracks": [
+    "Pad",
+    "Texture"
+   ]
+  },
+  {
+   "name": "Rise",
+   "kind": "build",
+   "bars": 8,
+   "energy": 0.45,
+   "tracks": [
+    "Pad",
+    "Strings",
+    "Piano"
+   ]
+  },
+  {
+   "name": "Swell",
+   "kind": "climax",
+   "bars": 16,
+   "energy": 0.8
+  },
+  {
+   "name": "Reflection",
+   "kind": "breakdown",
+   "bars": 8,
+   "energy": 0.35,
+   "tier": "standard",
+   "tracks": [
+    "Piano",
+    "Melody",
+    "Pad"
+   ]
+  },
+  {
+   "name": "Resolve",
+   "kind": "outro",
+   "bars": 8,
+   "energy": 0.25,
+   "tracks": [
+    "Pad",
+    "Strings"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

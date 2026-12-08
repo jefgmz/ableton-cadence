@@ -1,0 +1,294 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "remix_production",
+ "name": "Remix Production",
+ "version": "1.0.0",
+ "description": "A remix layout: the original stems kept apart from your new drums, bass and music, with an extended club arrangement.",
+ "category": "workflow",
+ "genre": "electronic",
+ "subgenre": "remix",
+ "mood": [
+  "fresh"
+ ],
+ "tempo": {
+  "bpm": 124,
+  "range": [
+   90,
+   175
+  ]
+ },
+ "key": {
+  "root": "A",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "VI",
+  "III",
+  "VII"
+ ],
+ "seed": 161,
+ "tags": [
+  "remix",
+  "stems"
+ ],
+ "groups": [
+  {
+   "name": "Original Stems",
+   "color_index": 59,
+   "notes": "Keep the originals untouched so you can always go back."
+  },
+  {
+   "name": "New Drums",
+   "color_index": 69
+  },
+  {
+   "name": "New Music",
+   "color_index": 13
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "production_notes": [
+  "Only remix material you have permission to use (an official stem pack, a remix contest or the artist's consent).",
+  "Set the key and progression to match the original before you write new parts."
+ ],
+ "notes_by_level": {
+  "beginner": [
+   "The key here is a placeholder: find the original's key and set it with the 'key' option."
+  ]
+ },
+ "tracks": [
+  {
+   "name": "Original Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Original Stems",
+   "priority": 1,
+   "mixer": {
+    "sends": {
+     "Reverb": 0.15,
+     "Delay": 0.15
+    }
+   },
+   "notes": "Warp the vocal stem to the project tempo first."
+  },
+  {
+   "name": "Original Music",
+   "role": "music",
+   "type": "audio",
+   "group": "Original Stems",
+   "tier": "standard",
+   "mixer": {
+    "volume": 0.6
+   }
+  },
+  {
+   "name": "Original Drums",
+   "role": "drums",
+   "type": "audio",
+   "group": "Original Stems",
+   "tier": "advanced",
+   "mixer": {
+    "volume": 0.6
+   }
+  },
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "New Drums",
+   "priority": 2,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "909 Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/four_on_floor"
+   }
+  },
+  {
+   "name": "Percussion",
+   "role": "percussion",
+   "group": "New Drums",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55
+   },
+   "clip": {
+    "pattern": "percussion/shaker_16ths"
+   }
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "New Music",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "analog"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "bass/offbeat_house"
+   }
+  },
+  {
+   "name": "Chords",
+   "role": "chords",
+   "group": "New Music",
+   "priority": 4,
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "wide"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "chords/offbeat_stabs"
+   }
+  },
+  {
+   "name": "Hook Synth",
+   "role": "lead",
+   "group": "New Music",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "lead",
+    "character": [
+     "bright"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Delay": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "motif/pendulum"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 16,
+   "energy": 0.4,
+   "tracks": [
+    "Drums",
+    "Percussion"
+   ]
+  },
+  {
+   "name": "Vocal In",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.6
+  },
+  {
+   "name": "Drop",
+   "kind": "drop",
+   "bars": 16,
+   "energy": 0.9
+  },
+  {
+   "name": "Break",
+   "kind": "breakdown",
+   "bars": 16,
+   "energy": 0.35,
+   "tracks": [
+    "Original Vocal",
+    "Chords",
+    "Hook Synth"
+   ]
+  },
+  {
+   "name": "Drop 2",
+   "kind": "drop",
+   "bars": 16,
+   "energy": 1.0,
+   "tier": "standard"
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 16,
+   "energy": 0.35,
+   "tracks": [
+    "Drums",
+    "Percussion"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

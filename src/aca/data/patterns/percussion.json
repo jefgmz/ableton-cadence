@@ -1,0 +1,306 @@
+{
+ "format": "aca.patterns",
+ "schema_version": 1,
+ "patterns": [
+  {
+   "id": "percussion/shaker_16ths",
+   "role": "percussion",
+   "name": "Shaker 16ths",
+   "description": "Accented 16th shaker that lifts any groove.",
+   "tags": [
+    "house",
+    "pop",
+    "latin",
+    "afro"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "shaker": "xoooxoooxoooxooo"
+    },
+    "B": {
+     "shaker": "oxooxoxooxooxoxo"
+    }
+   },
+   "feel": {
+    "swing": 0.15
+   }
+  },
+  {
+   "id": "percussion/conga_groove",
+   "role": "percussion",
+   "name": "Conga groove",
+   "description": "Interlocking high and low conga figure.",
+   "tags": [
+    "latin",
+    "afro",
+    "house"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "conga_high": "..x...x...x.x...",
+     "conga_low": "x.....x.......x."
+    },
+    "B": {
+     "conga_high": "..x.x.x...x.x.x.",
+     "conga_low": "x.......x.....x.",
+     "bongo_high": ".o.....o.....o.."
+    }
+   },
+   "feel": {
+    "swing": 0.1
+   }
+  },
+  {
+   "id": "percussion/clave_son",
+   "role": "percussion",
+   "name": "Son clave 3-2",
+   "description": "The son clave over two bars: 3-2 (A: 1, 2&, 4 | 2, 3) or 2-3 (B). Pick one for the song and keep it.",
+   "tags": [
+    "latin",
+    "afro",
+    "house"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 2,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "clave": "x.....x.....x.......x...x......."
+    },
+    "B": {
+     "clave": "....x...x.......x.....x.....x..."
+    }
+   },
+   "answer": null
+  },
+  {
+   "id": "percussion/tambourine_backbeat",
+   "role": "percussion",
+   "name": "Tambourine backbeat",
+   "description": "Tambourine on 2 and 4 with 16th shimmer in the B variation.",
+   "tags": [
+    "pop",
+    "rock",
+    "soul"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "tambourine": "....x.......x..."
+    },
+    "B": {
+     "tambourine": "o.o.x.o.o.o.x.o."
+    }
+   }
+  },
+  {
+   "id": "percussion/afro_bell",
+   "role": "percussion",
+   "name": "Afro bell",
+   "description": "A bell line built from an even 5-over-16 spread.",
+   "tags": [
+    "afro",
+    "afro_house",
+    "latin"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "cowbell": "x..x..x..x..x..."
+    },
+    "B": {
+     "cowbell": "x..x..x..x..x...",
+     "woodblock": "..o.....o.....o."
+    }
+   }
+  },
+  {
+   "id": "percussion/guacharaca",
+   "role": "percussion",
+   "name": "Guacharaca",
+   "description": "The cumbia scraper: an eighth and two sixteenths on every beat ('chi-ki-cha').",
+   "tags": [
+    "latin",
+    "cumbia"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "feel": {
+    "swing": 0.1
+   },
+   "variations": {
+    "A": {
+     "guiro_short": "x.xxx.xxx.xxx.xx"
+    },
+    "B": {
+     "guiro_short": "X.xxx.xxX.xxx.xx",
+     "guiro_long": "..............x."
+    }
+   }
+  },
+  {
+   "id": "percussion/llamador",
+   "role": "percussion",
+   "name": "Llamador and alegre",
+   "description": "Cumbia drums: the llamador on every off-beat, the low drum marking 1 and 3.",
+   "tags": [
+    "latin",
+    "cumbia"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "conga_open": "..x...x...x...x.",
+     "conga_low": "o.......o......."
+    },
+    "B": {
+     "conga_open": "..x...x...x...x.",
+     "conga_low": "o.......o.....o.",
+     "conga_high": ".......o.......o"
+    }
+   }
+  },
+  {
+   "id": "percussion/salsa_bells",
+   "role": "percussion",
+   "name": "Salsa percussion",
+   "description": "Bongo bell on the beats, bongo martillo, and the conga tumbao (slap on 2, open tones on 4 and 4&).",
+   "tags": [
+    "latin",
+    "salsa",
+    "son"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "cowbell": "X...x...X...x...",
+     "conga_high": "....x...........",
+     "conga_open": "............x.x.",
+     "conga_low": "o.o.....o.o....."
+    },
+    "B": {
+     "bongo_high": "x.o.x.o.x.o.x.oo",
+     "conga_high": "....x...........",
+     "conga_open": "............x.x.",
+     "conga_low": "o.o.....o.o....."
+    }
+   },
+   "answer": null
+  },
+  {
+   "id": "percussion/guira",
+   "role": "percussion",
+   "name": "Güira and bongó",
+   "description": "Bachata and merengue güira with the bongó martillo.",
+   "tags": [
+    "latin",
+    "bachata",
+    "merengue"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "guiro_short": "x.xox.xox.xox.xo",
+     "bongo_high": "x.o.x.o.x.o.x.oo"
+    },
+    "B": {
+     "guiro_short": "x.xox.xox.xox.xo",
+     "bongo_high": "x.o.x.o.x.o.x.oo",
+     "bongo_low": "......x.......x."
+    }
+   }
+  },
+  {
+   "id": "percussion/bolero",
+   "role": "percussion",
+   "name": "Bolero",
+   "description": "Soft bongó on the bolero figure (1, 2, 2&, 3, 4) with maracas in eighths.",
+   "tags": [
+    "latin",
+    "bolero",
+    "ballad"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "bongo_high": "x...x.x.x...x...",
+     "maracas": "x.o.x.o.x.o.x.o."
+    },
+    "B": {
+     "bongo_high": "x...x.x.x...x.x.",
+     "bongo_low": "........o.......",
+     "maracas": "x.o.x.o.x.o.x.o."
+    }
+   }
+  }
+ ]
+}

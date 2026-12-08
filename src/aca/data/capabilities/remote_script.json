@@ -1,0 +1,270 @@
+{
+ "integration": "remote_script",
+ "source": "docs/research/COMPATIBILITY_MATRIX.md, docs/LIVE_API_NOTES.md",
+ "operations": {
+  "session.read": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "inspect": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "song.set_properties": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Key and scale map to Live's scale settings"
+   ]
+  },
+  "track.create_midi": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "track.create_audio": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "track.set_properties": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Volume is a 0..1 fader position (0.85 is about 0 dB)"
+   ]
+  },
+  "return.create": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "scene.create": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "scene.set_properties": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "device.load": {
+   "area": "devices",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "requires": [
+    "browser"
+   ],
+   "limitations": [
+    "Instruments are inserted at the front of the chain",
+    "Plugin-internal libraries (e.g. Kontakt) cannot be selected; save an Instrument Rack instead"
+   ]
+  },
+  "device.set_parameters": {
+   "area": "devices",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Most parameters are normalized 0..1; use 'NN%' values"
+   ]
+  },
+  "browser.search": {
+   "area": "devices",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "requires": [
+    "browser"
+   ]
+  },
+  "clip.create_with_notes": {
+   "area": "midi",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Session View clips only; Arrangement clips are not created directly"
+   ]
+  },
+  "clip.set_properties": {
+   "area": "midi",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "locator.create_batch": {
+   "area": "arrangement",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations_by_version": {
+    "<12": [
+     "Locator names cannot be set through the API; Live numbers them"
+    ]
+   },
+   "limitations": [
+    "Playback is stopped while locators are placed"
+   ]
+  },
+  "track.delete": {
+   "area": "recovery",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Refuses unless the track has the expected name"
+   ]
+  },
+  "return.delete": {
+   "area": "recovery",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Refuses unless the return has the expected name"
+   ]
+  },
+  "scene.delete": {
+   "area": "recovery",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "clip.delete": {
+   "area": "recovery",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "device.delete": {
+   "area": "recovery",
+   "daw_versions": ">=11.0",
+   "verification": "documented"
+  },
+  "locator.delete_batch": {
+   "area": "recovery",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Playback is stopped while locators are removed"
+   ]
+  },
+  "session.overview": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Only the set's file name is reported, never its folder"
+   ]
+  },
+  "track.duplicate": {
+   "area": "session",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Refuses unless the track has the expected name"
+   ]
+  },
+  "clip.duplicate": {
+   "area": "midi",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Uses Live's own Duplicate: the copy goes to the next slot below"
+   ]
+  },
+  "notes.replace": {
+   "area": "midi",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Notes are modified by replacing the clip's whole note list",
+    "Probability, velocity deviation and release velocity need Live 11's extended note API; otherwise they are ignored and reported"
+   ]
+  },
+  "drums.fit_pads": {
+   "area": "midi",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "requires": [
+    "Remote Script 1.14 (get_drum_pads)"
+   ],
+   "limitations": [
+    "Voices are matched to pads by pad name; a voice no pad can play is left out and reported"
+   ]
+  },
+  "device.insert_native": {
+   "area": "devices",
+   "daw_versions": ">=12.3",
+   "verification": "documented",
+   "limitations": [
+    "Native devices only, by their name in Live's UI"
+   ],
+   "limitations_by_version": {
+    "<12.3": [
+     "Not available before Live 12.3: load native devices from the browser instead (device.load)"
+    ]
+   }
+  },
+  "clip.fire": {
+   "area": "playback",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Launching follows Live's launch quantization; playback state is read back, not the sound"
+   ]
+  },
+  "scene.fire": {
+   "area": "playback",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Launching follows Live's launch quantization"
+   ]
+  },
+  "playback.stop": {
+   "area": "playback",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": []
+  },
+  "envelope.set": {
+   "area": "automation",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Session clip envelopes only (no Arrangement track automation)",
+    "Ramps are written as small steps (1/16 to 1 beat)",
+    "Available only when api_probe reports clip envelopes on this Live"
+   ]
+  },
+  "envelope.clear": {
+   "area": "automation",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": []
+  },
+  "arrangement.place_clip": {
+   "area": "arrangement",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Copies Session clips with Track.duplicate_clip_to_arrangement; refuses to overlap existing Arrangement clips"
+   ]
+  },
+  "arrangement.delete_clip": {
+   "area": "arrangement",
+   "daw_versions": ">=11.0",
+   "verification": "documented",
+   "limitations": [
+    "Needs Track.delete_clip; without it, placed clips cannot be removed automatically"
+   ]
+  }
+ },
+ "not_available": {
+  "clip.create_midi_arrangement": "Not created directly by this bridge; duplicate a Session clip to the Arrangement instead",
+  "audio.render_pre_fx": "Only through the Extensions SDK (Live 12.4.5+ Suite), not implemented",
+  "project.save": "No API in Live for saving or exporting a set",
+  "group.create": "Live's API cannot create or fill group tracks; group them by hand (Cmd/Ctrl+G)",
+  "track.reorder": "Live's API cannot move tracks; reorder them by hand",
+  "clip.modify_selected_notes": "Individual note edits by id are not exposed by this bridge yet; use notes.replace",
+  "automation.arrangement": "Arrangement (track) automation is not exposed by Live's API; Session clip envelopes are (envelope.set)"
+ }
+}

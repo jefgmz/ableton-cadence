@@ -1,0 +1,22 @@
+{
+  "_doc": "Native-device floor (D10). Editions are taken from Ableton's product information and are NOT verified per edition by this project (ROADMAP open item); availability is always confirmed by a browser search at plan time.",
+  "instrument": [
+    {"name": "Drift", "since": "11.3", "editions": "all (unverified)", "audible": true},
+    {"name": "Operator", "since": "9", "editions": "Standard, Suite (unverified)", "audible": true},
+    {"name": "Simpler", "since": "9", "editions": "all (unverified)", "audible": false,
+     "note": "Simpler makes no sound until you drop a sample into it"}
+  ],
+  "drum_kit": [
+    {"name": "Drum Rack", "since": "9", "editions": "all (unverified)", "audible": false,
+     "note": "an empty Drum Rack makes no sound until you add samples or load a kit"}
+  ],
+  "audio_effect": {
+    "reverb": [{"name": "Reverb", "editions": "all (unverified)", "audible": true}],
+    "delay": [{"name": "Delay", "editions": "all (unverified)", "audible": true},
+              {"name": "Echo", "editions": "Suite (unverified)", "audible": true}],
+    "compressor": [{"name": "Compressor", "editions": "all (unverified)", "audible": true}],
+    "eq": [{"name": "EQ Eight", "editions": "all (unverified)", "audible": true}],
+    "filter": [{"name": "Auto Filter", "editions": "all (unverified)", "audible": true}],
+    "saturation": [{"name": "Saturator", "editions": "Standard, Suite (unverified)", "audible": true}]
+  }
+}

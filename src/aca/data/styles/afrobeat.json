@@ -1,0 +1,149 @@
+{
+ "id": "afrobeat",
+ "name": "Afrobeat",
+ "aliases": [
+  "afrobeats",
+  "afro pop",
+  "afro-pop",
+  "fela"
+ ],
+ "tempo": {
+  "range": [
+   95,
+   120
+  ],
+  "typical": 104
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "afro",
+  "snare": "clap_2_4",
+  "hats": "sixteenth",
+  "swing": 0.2,
+  "feel": [
+   "syncopated",
+   "polyrhythmic"
+  ],
+  "percussion": [
+   {
+    "voice": "shaker",
+    "hits": 11,
+    "rotation": 0
+   },
+   {
+    "voice": "conga_high",
+    "hits": 5,
+    "rotation": 3
+   },
+   {
+    "voice": "clave",
+    "hits": 3,
+    "rotation": 0
+   }
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Percussion Core Kit",
+    "808 Core Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Electric Basic Bass",
+    "Synth Pop Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_fifth",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Clean Chorus Guitar",
+    "Jazz Soft Guitar",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "dembow_chords"
+  },
+  "keys": {
+   "sound": [
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "broken"
+  },
+  "lead": {
+   "sound": [
+    "Basic Silk Horns",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "counter"
+  }
+ },
+ "harmony": {
+  "style": "modal_major",
+  "scales": [
+   "major",
+   "dorian",
+   "mixolydian"
+  ],
+  "extensions": "sevenths",
+  "bars_per_chord": 2
+ },
+ "arrangement": {
+  "form": "verse_hook",
+  "section_bars": 8
+ },
+ "production": [
+  "Interlocking percussion parts",
+  "Guitar ostinatos",
+  "Call-and-response horns"
+ ],
+ "subgenres": {
+  "afrobeats": {
+   "name": "Afrobeats (modern)",
+   "tempo": {
+    "typical": 106,
+    "range": [
+     98,
+     115
+    ]
+   },
+   "harmony": {
+    "style": "functional_major"
+   },
+   "production": [
+    "Log-drum style percussion, airy pads"
+   ]
+  },
+  "afrobeat_classic": {
+   "name": "Afrobeat (classic)",
+   "tempo": {
+    "typical": 112,
+    "range": [
+     105,
+     125
+    ]
+   },
+   "arrangement": {
+    "form": "loop",
+    "section_bars": 16
+   }
+  }
+ }
+}

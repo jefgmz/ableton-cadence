@@ -1,0 +1,109 @@
+{
+ "id": "experimental",
+ "name": "Experimental",
+ "aliases": [
+  "glitch",
+  "idm",
+  "avant-garde",
+  "leftfield"
+ ],
+ "tempo": {
+  "range": [
+   60,
+   180
+  ],
+  "typical": 110
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "breakbeat",
+  "snare": "backbeat",
+  "hats": "sixteenth",
+  "swing": 0.0,
+  "feel": [
+   "irregular"
+  ],
+  "percussion": [
+   {
+    "voice": "rim",
+    "hits": 7,
+    "rotation": 3
+   }
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Glas Kit",
+    "Quark Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Granite Shard",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "offbeat",
+   "octave": 1
+  },
+  "pad": {
+   "sound": [
+    "Spektrum",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "arp": {
+   "sound": [
+    "Glitch Sequence",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "arp_updown"
+  }
+ },
+ "harmony": {
+  "style": "cinematic",
+  "scales": [
+   "phrygian",
+   "locrian",
+   "minor"
+  ],
+  "extensions": "extended",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "through_composed",
+  "section_bars": 8
+ },
+ "production": [
+  "Rules are prompts, not limits: displace, mangle, resample",
+  "Odd meters welcome"
+ ],
+ "subgenres": {
+  "idm": {
+   "name": "IDM",
+   "tempo": {
+    "typical": 135
+   }
+  },
+  "glitch": {
+   "name": "Glitch",
+   "rhythm": {
+    "hats": "sixteenth"
+   }
+  }
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "assumptions": [
+  "No key given: the style's default key will be chosen",
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "Hybrid: afro_house keeps its groove, jazz colors harmony and instruments (weight 0.50)",
+  "Key D major chosen from the style's scales",
+  "Tempo 124 BPM from the style's range [118, 124]"
+ ],
+ "chords": [
+  "Em7",
+  "Gmaj7",
+  "A7",
+  "Dmaj7"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Afro House + Jazz: polyrhythmic, swung at 124 BPM in 4/4. Form: club.",
+   "topic": "style"
+  },
+  {
+   "text": "ii7 (E): predominant (movement), tension 0.6; IVmaj7 (G): predominant (movement), tension 0.5; V7 (A): dominant (tension that wants to resolve), tension 0.9; Imaj7 (D): tonic (rest), tension 0.1 — resolves the previous dominant",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick four_on_floor, snare none, hats sixteenth, swing 0.41.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (16 bars, energy 0.8)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "D major",
+ "production_notes": [
+  "Percussion is the arrangement",
+  "Organic textures, chants",
+  "Swing feel on ride and hats",
+  "Walking bass outlines chord tones",
+  "Comping leaves space for the soloist"
+ ],
+ "progression": [
+  "ii7",
+  "IVmaj7",
+  "V7",
+  "Imaj7"
+ ],
+ "sections": [
+  {
+   "bars": 16,
+   "energy": 0.8,
+   "name": "Loop",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "keys",
+    "pad",
+    "lead"
+   ]
+  }
+ ],
+ "style": "afro_house+jazz",
+ "tempo_bpm": 124.0,
+ "time_signature": "4/4",
+ "title": "afro house meets jazz loop",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "drums: kick four_on_floor, snare none, hats sixteenth, swing 57%",
+     "notes": 426
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Dry Session Kit",
+    "Drum Rack",
+    "Percussion Core Kit"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: offbeat over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 32
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Upright Bass",
+    "Upright Close Bass",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "chords: dembow_chords over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 144
+    }
+   },
+   "name": "Chords",
+   "role": "chords",
+   "sound": [
+    "Kalimba Big",
+    "Marimba Classic",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "keys: broken over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 104
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "Grand Piano",
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "pad: sustained over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 12
+    }
+   },
+   "name": "Pad",
+   "role": "pad",
+   "sound": [
+    "Warm Bubbly Pad",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "lead: counter over ii7 IVmaj7 V7 Imaj7, swing 57%",
+     "notes": 22
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Sax Lead",
+    "Basic Silk Horns",
+    "Drift"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [
+   {
+    "area": "harmony",
+    "detail": "ends on Imaj7 (T)",
+    "name": "loop turns around (ends away from the tonic)",
+    "status": "warn"
+   },
+   {
+    "area": "density",
+    "detail": "53.2 hits per bar",
+    "name": "drum density is playable",
+    "section": "Loop",
+    "status": "warn",
+    "track": "Drums"
+   }
+  ],
+  "passed": true,
+  "review_status": "draft",
+  "score": 0.984,
+  "warnings": 2
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "cinematic",
+ "name": "Cinematic",
+ "aliases": [
+  "film score",
+  "soundtrack",
+  "epic",
+  "trailer",
+  "orchestral"
+ ],
+ "tempo": {
+  "range": [
+   60,
+   140
+  ],
+  "typical": 90
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "sparse",
+  "snare": "none",
+  "hats": "none",
+  "swing": 0.0,
+  "feel": [
+   "free"
+  ],
+  "percussion": [
+   {
+    "voice": "tom_low",
+    "hits": 3,
+    "rotation": 0
+   }
+  ]
+ },
+ "roles": {
+  "pad": {
+   "sound": [
+    "Orchestral Sweep Pad",
+    "Strings Basis Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "keys": {
+   "sound": [
+    "Grand Piano",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "arp_up"
+  },
+  "bass": {
+   "sound": [
+    "Basic Sub Sine",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_whole",
+   "octave": 1
+  },
+  "lead": {
+   "sound": [
+    "Basic Silk Horns",
+    "Strings Detuned Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sparse"
+  },
+  "drums": {
+   "sound": [
+    "Percussion Core Kit",
+    "Drum Rack"
+   ]
+  }
+ },
+ "harmony": {
+  "style": "cinematic",
+  "scales": [
+   "minor",
+   "harmonic_minor"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 2
+ },
+ "arrangement": {
+  "form": "through_composed",
+  "section_bars": 8
+ },
+ "production": [
+  "Dynamics tell the story: build with layers",
+  "Low strings and brass for weight",
+  "Silence before the climax"
+ ],
+ "subgenres": {
+  "dark_cinematic": {
+   "name": "Dark cinematic",
+   "harmony": {
+    "style": "cinematic",
+    "scales": [
+     "phrygian",
+     "harmonic_minor"
+    ]
+   }
+  },
+  "epic_trailer": {
+   "name": "Epic trailer",
+   "tempo": {
+    "typical": 120
+   },
+   "rhythm": {
+    "kick": "half_time",
+    "snare": "half_time",
+    "snare_voice": "snare"
+   }
+  }
+ }
+}

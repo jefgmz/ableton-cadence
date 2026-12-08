@@ -1,0 +1,144 @@
+{
+ "assumptions": [
+  "No key given: the style's default key will be chosen",
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "No output type given: an 8-bar loop with the style's essential roles",
+  "Key E dorian chosen from the style's scales",
+  "Tempo 80 BPM from the style's range [70, 90]"
+ ],
+ "chords": [
+  "A7",
+  "B7",
+  "Em7",
+  "F#m7"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Lo-fi hip-hop: swung at 80 BPM in 4/4. Form: verse hook.",
+   "topic": "style"
+  },
+  {
+   "text": "IV7 (A): predominant (movement), tension 0.6; V7 (B): dominant (tension that wants to resolve), tension 0.9; i7 (E): tonic (rest), tension 0.2 — resolves the previous dominant; ii (F#): predominant (movement), tension 0.5",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick breakbeat, snare backbeat, hats eighth, swing 0.65.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (16 bars, energy 0.8)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "E dorian",
+ "production_notes": [
+  "Swing on hats, not quantized",
+  "Loud punchy snare",
+  "Leave space for the vocal",
+  "Vinyl noise, low-passed drums",
+  "Imperfect timing"
+ ],
+ "progression": [
+  "IV7",
+  "V7",
+  "i7",
+  "ii"
+ ],
+ "sections": [
+  {
+   "bars": 16,
+   "energy": 0.8,
+   "name": "Loop",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "lead"
+   ]
+  }
+ ],
+ "style": "hiphop/lofi",
+ "tempo_bpm": 80.0,
+ "time_signature": "4/4",
+ "title": "lofi hip hop beat with rhodes",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "drums: kick breakbeat, snare backbeat, hats eighth, swing 61%",
+     "notes": 107
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Boom Bap Kit",
+    "Street Mind Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: root_fifth over IV7 V7 i7 ii, swing 61%",
+     "notes": 18
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Hip-Hop Sub Bass",
+    "Upright Bass",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "keys: broken over IV7 V7 i7 ii, swing 61%",
+     "notes": 112
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow",
+    "Electric"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "lead: sparse over IV7 V7 i7 ii, swing 61%",
+     "notes": 8
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Synthetic Flute",
+    "Drift",
+    "Analog"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [],
+  "passed": true,
+  "review_status": "draft",
+  "score": 1.0,
+  "warnings": 0
+ }
+}

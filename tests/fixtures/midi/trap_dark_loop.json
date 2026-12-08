@@ -1,0 +1,152 @@
+{
+ "assumptions": [
+  "No key given: the style's default minor key will be chosen",
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "No output type given: an 8-bar loop with the style's essential roles",
+  "Key E minor chosen from the style's scales and the mood",
+  "Tempo 140 BPM from the style's range [130, 150]"
+ ],
+ "chords": [
+  "Em",
+  "Bm",
+  "Am",
+  "D"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Trap: half_time at 140 BPM in 4/4. Form: verse hook.",
+   "topic": "style"
+  },
+  {
+   "text": "i (E): tonic (rest), tension 0.1; v (B): dominant (tension that wants to resolve), tension 0.8; iv (A): predominant (movement), tension 0.5; VII (D): dominant (tension that wants to resolve), tension 0.8",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick half_time, snare half_time, hats sixteenth, swing 0.00.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (16 bars, energy 0.8)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "E minor",
+ "production_notes": [
+  "Swing on hats, not quantized",
+  "Loud punchy snare",
+  "Leave space for the vocal",
+  "Rolling hats, tuned 808 with glides"
+ ],
+ "progression": [
+  "i",
+  "v",
+  "iv",
+  "VII"
+ ],
+ "sections": [
+  {
+   "bars": 16,
+   "energy": 0.8,
+   "name": "Loop",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "lead"
+   ]
+  }
+ ],
+ "style": "hiphop/trap",
+ "tempo_bpm": 140.0,
+ "time_signature": "4/4",
+ "title": "dark trap beat",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "drums: kick half_time, snare half_time, hats sixteenth, swing 50%",
+     "notes": 154
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Boom Bap Kit",
+    "Street Mind Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: sub_808 over i v iv VII",
+     "notes": 18
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Sub 808 Pitch Boom",
+    "808 Pure",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "keys: arp_up over i v iv VII",
+     "notes": 128
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "Basic Bells",
+    "Dusty Bells",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "lead: sparse over i v iv VII",
+     "notes": 4
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Synthetic Flute",
+    "Drift",
+    "Analog"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [
+   {
+    "area": "phrase",
+    "detail": "100% steps",
+    "name": "mostly stepwise with some leaps",
+    "section": "Loop",
+    "status": "warn",
+    "track": "Lead"
+   }
+  ],
+  "passed": true,
+  "review_status": "draft",
+  "score": 0.988,
+  "warnings": 1
+ }
+}

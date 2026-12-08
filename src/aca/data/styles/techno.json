@@ -1,0 +1,175 @@
+{
+ "id": "techno",
+ "name": "Techno",
+ "aliases": [
+  "techno music"
+ ],
+ "tempo": {
+  "range": [
+   125,
+   145
+  ],
+  "typical": 130
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "four_on_floor",
+  "snare": "clap_2_4",
+  "hats": "sixteenth",
+  "open_hat_offbeat": true,
+  "swing": 0.0,
+  "feel": [
+   "straight",
+   "driving"
+  ],
+  "percussion": [
+   {
+    "voice": "rim",
+    "hits": 5,
+    "rotation": 2
+   }
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "909 Core Kit",
+    "AG Techno Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Basic Sub Sine",
+    "Sub Sine Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "offbeat",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Dub Techno Bass",
+    "Analog Soft Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "stabs"
+  },
+  "pad": {
+   "sound": [
+    "Dark Corner Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "lead": {
+   "sound": [
+    "Acid Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "counter"
+  }
+ },
+ "harmony": {
+  "style": "static",
+  "scales": [
+   "minor",
+   "phrygian"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 4
+ },
+ "arrangement": {
+  "form": "club",
+  "section_bars": 32
+ },
+ "production": [
+  "Hypnotic repetition, change one element every 8-16 bars",
+  "Rumble bass from reverb on the kick",
+  "Automation is the arrangement"
+ ],
+ "subgenres": {
+  "minimal_techno": {
+   "name": "Minimal techno",
+   "tempo": {
+    "typical": 126,
+    "range": [
+     122,
+     130
+    ]
+   },
+   "rhythm": {
+    "hats": "eighth"
+   },
+   "production": [
+    "Few elements, micro-variation"
+   ]
+  },
+  "melodic_techno": {
+   "name": "Melodic techno",
+   "harmony": {
+    "style": "modal_minor",
+    "bars_per_chord": 2
+   },
+   "roles": {
+    "arp": {
+     "sound": [
+      "Basic Pluck Arp",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ],
+     "style": "arp_updown"
+    }
+   }
+  },
+  "dub_techno": {
+   "name": "Dub techno",
+   "tempo": {
+    "typical": 122,
+    "range": [
+     118,
+     126
+    ]
+   },
+   "harmony": {
+    "style": "static",
+    "extensions": "sevenths"
+   },
+   "production": [
+    "Chord stabs drenched in delay and reverb",
+    "Filtered, hazy textures"
+   ]
+  },
+  "hard_techno": {
+   "name": "Hard/industrial techno",
+   "tempo": {
+    "typical": 145,
+    "range": [
+     138,
+     155
+    ]
+   },
+   "production": [
+    "Distorted kick",
+    "Sparse harmony"
+   ]
+  }
+ }
+}

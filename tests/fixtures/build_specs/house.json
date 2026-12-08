@@ -1,0 +1,191 @@
+{
+ "name": "House session",
+ "description": "Session started from the House guide",
+ "genre": "house",
+ "tempo": 124.0,
+ "time_signature": [
+  4,
+  4
+ ],
+ "key": "F",
+ "scale": "minor",
+ "progression": "i VI VII i",
+ "bars_per_chord": 1,
+ "humanize": 0.0,
+ "seed": 1,
+ "sections": [
+  {
+   "name": "GUIDE",
+   "bars": 4,
+   "guide": true
+  },
+  {
+   "name": "Intro",
+   "bars": 16
+  },
+  {
+   "name": "Build",
+   "bars": 16
+  },
+  {
+   "name": "Drop",
+   "bars": 32
+  },
+  {
+   "name": "Break",
+   "bars": 16
+  },
+  {
+   "name": "Drop 2",
+   "bars": 32
+  },
+  {
+   "name": "Outro",
+   "bars": 16
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "name": "Reverb",
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "candidates": [
+      "Echo",
+      "Delay"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "909 Core Kit"
+    ],
+    "category": [
+     "drums",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [
+    {
+     "name": "Drum Buss"
+    }
+   ],
+   "mixer": {
+    "volume": 0.82
+   },
+   "color_index": 69,
+   "part": {
+    "kind": "drums",
+    "pattern": "four_on_floor",
+    "clip_name": "GUIDE Drums: four_on_floor"
+   },
+   "sections": {
+    "Intro": null,
+    "Build": null,
+    "Drop": null,
+    "Break": null,
+    "Drop 2": null,
+    "Outro": null
+   }
+  },
+  {
+   "name": "Bass",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "House Bass",
+     "Housy Bass"
+    ],
+    "category": [
+     "sounds",
+     "instruments",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [],
+   "mixer": {
+    "volume": 0.8
+   },
+   "color_index": 13,
+   "part": {
+    "kind": "bass",
+    "style": "root_whole",
+    "octave": 1,
+    "clip_name": "GUIDE Bass: i-VI-VII-i"
+   },
+   "sections": {
+    "Intro": null,
+    "Build": null,
+    "Drop": null,
+    "Break": null,
+    "Drop 2": null,
+    "Outro": null
+   }
+  },
+  {
+   "name": "Chords",
+   "type": "midi",
+   "instrument": {
+    "candidates": [
+     "Organ House",
+     "Organ Dance"
+    ],
+    "category": [
+     "sounds",
+     "instruments",
+     "user_library",
+     "packs"
+    ]
+   },
+   "effects": [
+    {
+     "name": "Auto Filter"
+    }
+   ],
+   "mixer": {
+    "volume": 0.66,
+    "sends": {
+     "Reverb": 0.2,
+     "Delay": 0.2
+    }
+   },
+   "color_index": 26,
+   "part": {
+    "kind": "chords",
+    "style": "sustained",
+    "center": 62,
+    "clip_name": "GUIDE Chords: i-VI-VII-i"
+   },
+   "sections": {
+    "Intro": null,
+    "Build": null,
+    "Drop": null,
+    "Break": null,
+    "Drop 2": null,
+    "Outro": null
+   }
+  }
+ ],
+ "locators": true
+}

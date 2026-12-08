@@ -1,0 +1,280 @@
+{
+ "format": "aca.patterns",
+ "schema_version": 1,
+ "patterns": [
+  {
+   "id": "melody/call_response",
+   "role": "melody",
+   "name": "Call and response",
+   "description": "A two-bar question that rises and an answer that comes home to the tonic.",
+   "tags": [
+    "pop",
+    "rnb",
+    "songwriting",
+    "electronic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 2,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "sd": 3
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 4,
+       "len": 4,
+       "sd": 6
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "sd": 3
+      },
+      {
+       "at": 16,
+       "len": 2,
+       "sd": 3
+      },
+      {
+       "at": 18,
+       "len": 2,
+       "sd": 2
+      },
+      {
+       "at": 20,
+       "len": 4,
+       "sd": 1
+      },
+      {
+       "at": 26,
+       "len": 2,
+       "sd": 2
+      },
+      {
+       "at": 28,
+       "len": 4,
+       "sd": 1
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "sd": 5
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "sd": 6
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 8,
+       "len": 4,
+       "sd": 3
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "sd": 2
+      },
+      {
+       "at": 16,
+       "len": 2,
+       "sd": 3
+      },
+      {
+       "at": 18,
+       "len": 2,
+       "sd": 2
+      },
+      {
+       "at": 20,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 22,
+       "len": 6,
+       "sd": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "melody/hook",
+   "role": "melody",
+   "name": "Hook",
+   "description": "A short repeated motif with a varied ending: easy to sing back.",
+   "tags": [
+    "pop",
+    "house",
+    "electronic",
+    "reggae"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "sd": 3
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "sd": 6
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "sd": 5
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "sd": 3
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "sd": 6
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "sd": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "melody/sparse",
+   "role": "melody",
+   "name": "Sparse line",
+   "description": "Few, long notes that leave room for a vocal or for space.",
+   "tags": [
+    "ambient",
+    "cinematic",
+    "songwriting"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 2,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 12,
+       "sd": 5
+      },
+      {
+       "at": 16,
+       "len": 8,
+       "sd": 3
+      },
+      {
+       "at": 24,
+       "len": 8,
+       "sd": 2
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 8,
+       "sd": 1
+      },
+      {
+       "at": 8,
+       "len": 8,
+       "sd": 2
+      },
+      {
+       "at": 16,
+       "len": 16,
+       "sd": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

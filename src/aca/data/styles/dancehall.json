@@ -1,0 +1,87 @@
+{
+ "id": "dancehall",
+ "name": "Dancehall",
+ "aliases": [
+  "dancehall reggae",
+  "bashment"
+ ],
+ "tempo": {
+  "range": [
+   90,
+   110
+  ],
+  "typical": 100
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "dembow",
+  "snare": "dembow",
+  "hats": "eighth",
+  "swing": 0.1,
+  "feel": [
+   "syncopated"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Dancehall 80s Kit",
+    "Riddim Rager Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Sub 808 Bass",
+    "Talking 808 Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "dembow_bass",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Miami Pluck",
+    "Basic Pluck Keys",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "dembow_chords"
+  },
+  "lead": {
+   "sound": [
+    "Trinidad Plucks",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "hook"
+  }
+ },
+ "harmony": {
+  "style": "modal_minor",
+  "scales": [
+   "minor"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "verse_hook",
+  "section_bars": 8
+ },
+ "production": [
+  "Riddim-first: the beat is the identity",
+  "Sparse chords"
+ ],
+ "subgenres": {}
+}

@@ -1,0 +1,169 @@
+{
+ "id": "electronic",
+ "name": "Electronic",
+ "aliases": [
+  "electronica",
+  "edm",
+  "electro"
+ ],
+ "tempo": {
+  "range": [
+   100,
+   140
+  ],
+  "typical": 120
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "four_on_floor",
+  "snare": "clap_2_4",
+  "hats": "sixteenth",
+  "open_hat_offbeat": true,
+  "swing": 0.0,
+  "feel": [
+   "straight"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "909 Core Kit",
+    "808 Core Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Basic Analog Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "offbeat",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Analog Soft Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "stabs"
+  },
+  "pad": {
+   "sound": [
+    "Analog Soft Pad",
+    "Simple Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "lead": {
+   "sound": [
+    "Basic Retro Lead",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "hook"
+  },
+  "arp": {
+   "sound": [
+    "Basic Pluck Arp",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "arp_up"
+  }
+ },
+ "harmony": {
+  "style": "modal_minor",
+  "scales": [
+   "minor",
+   "dorian"
+  ],
+  "extensions": "triads",
+  "bars_per_chord": 2
+ },
+ "arrangement": {
+  "form": "club",
+  "section_bars": 16
+ },
+ "production": [
+  "Sidechain pads and bass to the kick",
+  "Automate filter cutoff across builds",
+  "Keep the low end mono"
+ ],
+ "subgenres": {
+  "synthwave": {
+   "name": "Synthwave",
+   "tempo": {
+    "range": [
+     80,
+     118
+    ],
+    "typical": 96
+   },
+   "rhythm": {
+    "kick": "backbeat",
+    "snare": "backbeat",
+    "hats": "eighth",
+    "open_hat_offbeat": false
+   },
+   "harmony": {
+    "style": "functional_minor",
+    "scales": [
+     "minor"
+    ],
+    "bars_per_chord": 2
+   },
+   "arrangement": {
+    "form": "pop_song",
+    "section_bars": 8
+   },
+   "production": [
+    "Gated reverb on the snare",
+    "Wide chorus on pads",
+    "Arpeggiated bass"
+   ]
+  },
+  "downtempo": {
+   "name": "Downtempo",
+   "tempo": {
+    "range": [
+     80,
+     105
+    ],
+    "typical": 92
+   },
+   "rhythm": {
+    "kick": "breakbeat",
+    "snare": "backbeat",
+    "hats": "eighth",
+    "swing": 0.3,
+    "open_hat_offbeat": false
+   },
+   "harmony": {
+    "style": "modal_minor",
+    "extensions": "sevenths",
+    "bars_per_chord": 2
+   },
+   "arrangement": {
+    "form": "loop",
+    "section_bars": 8
+   }
+  }
+ }
+}

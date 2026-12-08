@@ -1,0 +1,266 @@
+{
+  "name": "reggae_one_drop",
+  "genre": "reggae",
+  "description": "Roots reggae: one drop drums, round bass, skank on 2 and 4, organ bubble and a dub delay return.",
+  "tempo": 76,
+  "time_signature": [
+    4,
+    4
+  ],
+  "key": "A",
+  "scale": "minor",
+  "progression": "i iv i v",
+  "bars_per_chord": 1,
+  "humanize": 0.25,
+  "seed": 7,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": 4
+    },
+    {
+      "name": "Verse",
+      "bars": 8
+    },
+    {
+      "name": "Chorus",
+      "bars": 8
+    },
+    {
+      "name": "Dub",
+      "bars": 8
+    },
+    {
+      "name": "Outro",
+      "bars": 4
+    }
+  ],
+  "returns": [
+    {
+      "name": "Reverb",
+      "effects": [
+        {
+          "name": "Reverb",
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Delay",
+      "effects": [
+        {
+          "candidates": [
+            "Echo",
+            "Delay"
+          ],
+          "params": {
+            "Dry/Wet": "100%",
+            "Feedback": "55%",
+            "Reverb Level": "25%"
+          }
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Drums",
+      "color_index": 69,
+      "instrument": {
+        "category": [
+          "drums",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Selectah Kit",
+          "Riddim Rager Kit",
+          "Dancehall 80s Kit",
+          "Dry Session Kit"
+        ]
+      },
+      "effects": [
+        {
+          "candidates": [
+            "Glue Compressor",
+            "Compressor"
+          ],
+          "params": {
+            "Threshold": -12,
+            "Makeup": 2
+          }
+        }
+      ],
+      "mixer": {
+        "volume": 0.8,
+        "sends": {
+          "Reverb": 0.12
+        }
+      },
+      "part": {
+        "kind": "drums",
+        "pattern": "one_drop"
+      },
+      "sections": {
+        "Intro": "one_drop_sparse",
+        "Chorus": {
+          "pattern": "one_drop",
+          "fill": true
+        },
+        "Dub": "steppers",
+        "Outro": "one_drop_sparse"
+      }
+    },
+    {
+      "name": "Bass",
+      "color_index": 13,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Skanker Bass",
+          "Selekta Bass",
+          "Dub Wob Bass",
+          "Analog"
+        ]
+      },
+      "effects": [
+        {
+          "name": "EQ Eight"
+        },
+        {
+          "name": "Compressor"
+        }
+      ],
+      "mixer": {
+        "volume": 0.82
+      },
+      "part": {
+        "kind": "bass",
+        "style": "reggae",
+        "octave": 1
+      },
+      "sections": {
+        "Intro": null,
+        "Dub": {
+          "style": "steppers_bass"
+        }
+      }
+    },
+    {
+      "name": "Skank",
+      "color_index": 26,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Reggae Chords Guitar",
+          "Clean Basic Guitar",
+          "Electric"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Auto Filter"
+        }
+      ],
+      "mixer": {
+        "volume": 0.7,
+        "pan": -0.25,
+        "sends": {
+          "Reverb": 0.2,
+          "Delay": 0.15
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "skank",
+        "center": 64
+      },
+      "sections": {
+        "Dub": null
+      }
+    },
+    {
+      "name": "Organ",
+      "color_index": 32,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Organ Percussive",
+          "Organ Clicky",
+          "Organ Basic"
+        ]
+      },
+      "mixer": {
+        "volume": 0.6,
+        "pan": 0.25,
+        "sends": {
+          "Reverb": 0.15
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "double_skank",
+        "center": 57
+      },
+      "sections": {
+        "Intro": null,
+        "Dub": null,
+        "Outro": null
+      }
+    },
+    {
+      "name": "Melodica",
+      "color_index": 40,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Air Flute Magnus",
+          "Synthetic Flute",
+          "Accordion Unisono Pad",
+          "Drift"
+        ]
+      },
+      "mixer": {
+        "volume": 0.62,
+        "sends": {
+          "Reverb": 0.25,
+          "Delay": 0.3
+        }
+      },
+      "part": {
+        "kind": "lead",
+        "style": "hook",
+        "center": 72
+      },
+      "sections": {
+        "Intro": {
+          "style": "sparse"
+        },
+        "Verse": null,
+        "Outro": null
+      }
+    }
+  ]
+}

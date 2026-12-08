@@ -1,0 +1,156 @@
+{
+ "assumptions": [
+  "No key given: the style's default key will be chosen",
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "Key E minor chosen from the style's scales",
+  "Tempo 130 BPM from the style's range [110, 140]"
+ ],
+ "chords": [
+  "F#m7b5",
+  "B7",
+  "Cmaj7",
+  "Am7"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Bossa nova: syncopated at 130 BPM in 4/4. Form: head solos.",
+   "topic": "style"
+  },
+  {
+   "text": "ii° (F#): predominant (movement), tension 0.5; V7 (B): dominant (tension that wants to resolve), tension 0.9; VImaj7 (C): predominant (movement), tension 0.5; iv7 (A): predominant (movement), tension 0.6",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick afro, snare none, hats eighth, swing 0.00.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (16 bars, energy 0.8)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "E minor",
+ "production_notes": [
+  "Percussion layers define the style"
+ ],
+ "progression": [
+  "ii°",
+  "V7",
+  "VImaj7",
+  "iv7"
+ ],
+ "sections": [
+  {
+   "bars": 16,
+   "energy": 0.8,
+   "name": "Loop",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "lead"
+   ]
+  }
+ ],
+ "style": "latin/bossa_nova",
+ "tempo_bpm": 130.0,
+ "time_signature": "4/4",
+ "title": "bossa nova loop",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "drums: kick afro, snare none, hats eighth, swing 50%",
+     "notes": 131
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Dancehall 80s Kit",
+    "Percussion Core Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: root_fifth over ii° V7 VImaj7 iv7",
+     "notes": 18
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Upright Bass",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "chords: broken over ii° V7 VImaj7 iv7",
+     "notes": 96
+    }
+   },
+   "name": "Chords",
+   "role": "chords",
+   "sound": [
+    "Nylon Basic Guitar",
+    "E-Piano MKI Mellow",
+    "Electric"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "lead: hook over ii° V7 VImaj7 iv7",
+     "notes": 36
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Trinidad Plucks",
+    "Drift",
+    "Analog"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 1,
+  "issues": [
+   {
+    "area": "harmony",
+    "detail": "89%",
+    "name": "notes belong to the key or the current chord",
+    "section": "Loop",
+    "status": "fail",
+    "track": "Bass"
+   },
+   {
+    "area": "phrase",
+    "detail": "17% steps",
+    "name": "mostly stepwise with some leaps",
+    "section": "Loop",
+    "status": "warn",
+    "track": "Lead"
+   }
+  ],
+  "passed": false,
+  "review_status": "draft",
+  "score": 0.964,
+  "warnings": 1
+ }
+}

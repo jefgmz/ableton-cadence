@@ -1,0 +1,293 @@
+{
+ "format": "aca.patterns",
+ "schema_version": 1,
+ "patterns": [
+  {
+   "id": "motif/rising_three",
+   "role": "motif",
+   "name": "Rising three",
+   "description": "Three rising scale steps that resolve: an intro or riser motif.",
+   "tags": [
+    "cinematic",
+    "electronic",
+    "pop"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "sd": 1
+      },
+      {
+       "at": 4,
+       "len": 4,
+       "sd": 2
+      },
+      {
+       "at": 8,
+       "len": 8,
+       "sd": 3
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 4,
+       "sd": 3
+      },
+      {
+       "at": 4,
+       "len": 4,
+       "sd": 4
+      },
+      {
+       "at": 8,
+       "len": 8,
+       "sd": 5
+      }
+     ]
+    },
+    "C": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "sd": 6
+      },
+      {
+       "at": 4,
+       "len": 4,
+       "sd": 7
+      },
+      {
+       "at": 8,
+       "len": 8,
+       "sd": 8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "motif/pendulum",
+   "role": "motif",
+   "name": "Pendulum",
+   "description": "Two notes rocking back and forth: hypnotic in techno and ambient.",
+   "tags": [
+    "techno",
+    "ambient",
+    "electronic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "sd": 5
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "sd": 4
+      },
+      {
+       "at": 2,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "sd": 4
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "sd": 4
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "sd": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "motif/riff",
+   "role": "motif",
+   "name": "Riff",
+   "description": "A syncopated one-bar riff on scale degrees for guitar or synth.",
+   "tags": [
+    "rock",
+    "funk",
+    "pop"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "events": [
+      {
+       "at": 0,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "sd": 3
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "sd": 4
+      },
+      {
+       "at": 6,
+       "len": 2,
+       "sd": 3
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "sd": 1
+      },
+      {
+       "at": 12,
+       "len": 2,
+       "sd": 7,
+       "oct": -1
+      },
+      {
+       "at": 14,
+       "len": 2,
+       "sd": 1
+      }
+     ]
+    },
+    "B": {
+     "events": [
+      {
+       "at": 0,
+       "len": 3,
+       "sd": 1
+      },
+      {
+       "at": 3,
+       "len": 1,
+       "sd": 1
+      },
+      {
+       "at": 4,
+       "len": 2,
+       "sd": 3
+      },
+      {
+       "at": 8,
+       "len": 2,
+       "sd": 4
+      },
+      {
+       "at": 10,
+       "len": 2,
+       "sd": 5
+      },
+      {
+       "at": 12,
+       "len": 4,
+       "sd": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

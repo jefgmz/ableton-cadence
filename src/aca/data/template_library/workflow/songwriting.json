@@ -1,0 +1,235 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "songwriting",
+ "name": "Songwriting",
+ "version": "1.0.0",
+ "description": "Capture a song quickly: a chord instrument, a simple beat and bass, a guide melody and tracks for scratch vocals and voice memos.",
+ "category": "workflow",
+ "genre": null,
+ "mood": [
+  "open"
+ ],
+ "tempo": {
+  "bpm": 96,
+  "range": [
+   60,
+   160
+  ]
+ },
+ "key": {
+  "root": "G",
+  "scale": "major"
+ },
+ "progression": [
+  "I",
+  "vi",
+  "IV",
+  "V"
+ ],
+ "humanize": 0.1,
+ "seed": 91,
+ "tags": [
+  "songwriting",
+  "sketch"
+ ],
+ "groups": [
+  {
+   "name": "Song",
+   "color_index": 13
+  },
+  {
+   "name": "Ideas",
+   "color_index": 44
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  }
+ ],
+ "routing": [
+  {
+   "kind": "input",
+   "source": "Ext. In 1",
+   "target": "Scratch Vocal",
+   "tier": "minimal",
+   "notes": "your microphone input"
+  }
+ ],
+ "production_notes": [
+  "Write first, produce later: keep sounds simple.",
+  "Record every idea; you can choose later."
+ ],
+ "dependencies": {
+  "min_live_version": "11.0"
+ },
+ "tracks": [
+  {
+   "name": "Chords",
+   "role": "keys",
+   "group": "Song",
+   "priority": 1,
+   "instrument": {
+    "kind": "instrument",
+    "function": "keys",
+    "preferred": [
+     "Grand Piano"
+    ],
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.7,
+    "sends": {
+     "Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "chords/pop_quarters"
+   },
+   "notes": "Play or edit the chords here; everything else follows the progression."
+  },
+  {
+   "name": "Beat",
+   "role": "drums",
+   "group": "Song",
+   "priority": 3,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Kit-Core Pop"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6
+   },
+   "clip": {
+    "pattern": "drums/pop_backbeat",
+    "guide": true
+   },
+   "notes": "A deactivated guide beat: switch it on to write against a groove."
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "Song",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.65
+   },
+   "clip": {
+    "pattern": "bass/root_eighths"
+   }
+  },
+  {
+   "name": "Melody Idea",
+   "role": "lead",
+   "group": "Song",
+   "instrument": {
+    "kind": "instrument",
+    "function": "keys",
+    "character": [
+     "simple"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6
+   },
+   "clip": {
+    "pattern": "melody/call_response",
+    "guide": true
+   },
+   "notes": "A guide melody to react to: sing over it, then replace it with yours."
+  },
+  {
+   "name": "Scratch Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Ideas",
+   "priority": 2,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Reverb": 0.15
+    }
+   },
+   "arm": true,
+   "notes": "Sing ideas here. Arm the track when ready to record."
+  },
+  {
+   "name": "Voice Memos",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Ideas",
+   "tier": "standard",
+   "notes": "Drop phone recordings and voice memos here."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Verse",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.5,
+   "notes": "Tell the story."
+  },
+  {
+   "name": "Chorus",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.8,
+   "notes": "The main idea, said simply."
+  },
+  {
+   "name": "Bridge",
+   "kind": "bridge",
+   "bars": 8,
+   "energy": 0.5,
+   "tier": "standard",
+   "notes": "Something new before the last chorus."
+  },
+  {
+   "name": "Pre-Chorus",
+   "kind": "build",
+   "bars": 4,
+   "energy": 0.65,
+   "tier": "advanced"
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0"
+}

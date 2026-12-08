@@ -1,0 +1,405 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "rock",
+ "name": "Rock",
+ "version": "1.0.0",
+ "description": "A band layout: drums, bass, rhythm and lead guitar parts, organ and vocals, with a solo section.",
+ "category": "genre",
+ "genre": "rock",
+ "mood": [
+  "energetic",
+  "raw"
+ ],
+ "tempo": {
+  "bpm": 120,
+  "range": [
+   90,
+   160
+  ]
+ },
+ "key": {
+  "root": "E",
+  "scale": "major"
+ },
+ "progression": [
+  "I",
+  "bVII",
+  "IV",
+  "I"
+ ],
+ "humanize": 0.15,
+ "seed": 61,
+ "tags": [
+  "rock",
+  "band"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69
+  },
+  {
+   "name": "Guitars",
+   "color_index": 9
+  },
+  {
+   "name": "Keys",
+   "color_index": 17,
+   "tier": "advanced"
+  },
+  {
+   "name": "Vocals",
+   "color_index": 44
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "production_notes": [
+  "Rock is played: humanize generously or record real parts over these guides.",
+  "The bVII chord gives the classic rock (mixolydian) sound."
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Rock Kit",
+     "Kit-Core Acoustic"
+    ],
+    "character": [
+     "acoustic"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "bus_compressor",
+     "preferred": [
+      "Glue Compressor"
+     ],
+     "character": [
+      "glue"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/rock_beat"
+   },
+   "clips": {
+    "Chorus": {
+     "pattern": "drums/rock_beat",
+     "variation": "B",
+     "fill": true
+    },
+    "Solo": {
+     "pattern": "drums/rock_beat",
+     "variation": "C"
+    }
+   }
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "Guitars",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "preferred": [
+     "Electric Bass"
+    ],
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.75
+   },
+   "clip": {
+    "pattern": "bass/root_eighths"
+   }
+  },
+  {
+   "name": "Rhythm Guitar",
+   "role": "chords",
+   "group": "Guitars",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "guitar",
+    "preferred": [
+     "Electric Guitar"
+    ],
+    "character": [
+     "string"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "amp",
+     "preferred": [
+      "Amp"
+     ],
+     "character": [
+      "guitar"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "amp",
+     "preferred": [
+      "Cabinet"
+     ],
+     "character": [
+      "speaker"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.7,
+    "pan": -0.3
+   },
+   "clip": {
+    "pattern": "chords/power"
+   },
+   "notes": "Power chords as MIDI; replace with a recorded guitar if you play."
+  },
+  {
+   "name": "Lead Guitar",
+   "role": "lead",
+   "group": "Guitars",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "guitar",
+    "preferred": [
+     "Electric Guitar"
+    ],
+    "character": [
+     "string"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "distortion",
+     "preferred": [
+      "Overdrive",
+      "Pedal"
+     ],
+     "character": [
+      "pedal"
+     ]
+    }
+   ],
+   "mixer": {
+    "volume": 0.65,
+    "pan": 0.3,
+    "sends": {
+     "Delay": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "motif/riff"
+   }
+  },
+  {
+   "name": "Guitar DI",
+   "role": "guitar",
+   "type": "audio",
+   "group": "Guitars",
+   "tier": "standard",
+   "notes": "Record a real guitar here."
+  },
+  {
+   "name": "Organ",
+   "role": "keys",
+   "group": "Keys",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "organ",
+    "preferred": [
+     "Organ"
+    ],
+    "character": [
+     "vintage"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "chords/sustained"
+   }
+  },
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "priority": 4,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ]
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Reverb": 0.2
+    }
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 4,
+   "energy": 0.5,
+   "tracks": [
+    "Drums",
+    "Rhythm Guitar"
+   ]
+  },
+  {
+   "name": "Verse",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.6,
+   "tracks": [
+    "Drums",
+    "Bass",
+    "Rhythm Guitar"
+   ]
+  },
+  {
+   "name": "Chorus",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.9
+  },
+  {
+   "name": "Verse 2",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.65,
+   "tracks": [
+    "Drums",
+    "Bass",
+    "Rhythm Guitar",
+    "Organ"
+   ]
+  },
+  {
+   "name": "Chorus 2",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.95
+  },
+  {
+   "name": "Solo",
+   "kind": "solo",
+   "bars": 8,
+   "energy": 0.85,
+   "tier": "standard",
+   "tracks": [
+    "Drums",
+    "Bass",
+    "Rhythm Guitar",
+    "Lead Guitar"
+   ]
+  },
+  {
+   "name": "Chorus 3",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 1.0,
+   "tier": "advanced"
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 4,
+   "energy": 0.6,
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

@@ -1,0 +1,195 @@
+{
+  "name": "reggaeton",
+  "genre": "reggaeton",
+  "description": "Reggaeton: dembow drums, short 808 bass on the kick, 3-3-2 synth chords and a lead.",
+  "tempo": 92,
+  "time_signature": [
+    4,
+    4
+  ],
+  "key": "G",
+  "scale": "minor",
+  "progression": "i VI III VII",
+  "bars_per_chord": 1,
+  "humanize": 0.1,
+  "seed": 9,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": 4
+    },
+    {
+      "name": "Verse",
+      "bars": 8
+    },
+    {
+      "name": "Pre-Coro",
+      "bars": 4
+    },
+    {
+      "name": "Coro",
+      "bars": 8
+    },
+    {
+      "name": "Outro",
+      "bars": 4
+    }
+  ],
+  "returns": [
+    {
+      "name": "Reverb",
+      "effects": [
+        {
+          "name": "Reverb",
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Delay",
+      "effects": [
+        {
+          "candidates": [
+            "Echo",
+            "Delay"
+          ],
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Dembow",
+      "color_index": 69,
+      "instrument": {
+        "category": [
+          "drums",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Dancehall 80s Kit",
+          "808 Core Kit"
+        ]
+      },
+      "mixer": {
+        "volume": 0.82
+      },
+      "part": {
+        "kind": "drums",
+        "pattern": "dembow"
+      },
+      "sections": {
+        "Intro": null,
+        "Pre-Coro": {
+          "pattern": "dembow",
+          "fill": true
+        }
+      }
+    },
+    {
+      "name": "808",
+      "color_index": 13,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Sub 808 Bass",
+          "Talking 808 Bass",
+          "Operator"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Saturator"
+        }
+      ],
+      "mixer": {
+        "volume": 0.8
+      },
+      "part": {
+        "kind": "bass",
+        "style": "dembow_bass",
+        "octave": 1
+      },
+      "sections": {
+        "Intro": null
+      }
+    },
+    {
+      "name": "Synth",
+      "color_index": 26,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Miami Pluck",
+          "Basic Pluck Keys",
+          "Wavetable"
+        ]
+      },
+      "mixer": {
+        "volume": 0.62,
+        "sends": {
+          "Reverb": 0.2
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "dembow_chords"
+      },
+      "sections": {
+        "Intro": {
+          "style": "sustained"
+        }
+      }
+    },
+    {
+      "name": "Lead",
+      "color_index": 5,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Trinidad Plucks",
+          "Sweet Lead",
+          "Drift"
+        ]
+      },
+      "mixer": {
+        "volume": 0.6,
+        "sends": {
+          "Delay": 0.25
+        }
+      },
+      "part": {
+        "kind": "lead",
+        "style": "hook"
+      },
+      "sections": {
+        "Intro": null,
+        "Verse": null,
+        "Outro": {
+          "style": "sparse"
+        }
+      }
+    }
+  ]
+}

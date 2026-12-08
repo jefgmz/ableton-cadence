@@ -1,0 +1,78 @@
+{
+ "format": "aca.patterns",
+ "schema_version": 1,
+ "patterns": [
+  {
+   "id": "arp/up_16ths",
+   "role": "arp",
+   "name": "Up 16ths",
+   "description": "Chord tones climbing in 16ths over two octaves.",
+   "tags": [
+    "electronic",
+    "trance",
+    "pop",
+    "cinematic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "mode": "arp",
+     "order": "up",
+     "rate": 0.25,
+     "octaves": 2,
+     "gate": 0.7
+    },
+    "B": {
+     "mode": "arp",
+     "order": "updown",
+     "rate": 0.25,
+     "octaves": 2,
+     "gate": 0.6
+    }
+   }
+  },
+  {
+   "id": "arp/broken_8ths",
+   "role": "arp",
+   "name": "Broken 8ths",
+   "description": "A broken chord figure in 8ths: piano and pluck accompaniment.",
+   "tags": [
+    "pop",
+    "songwriting",
+    "ambient",
+    "cinematic"
+   ],
+   "meters": [
+    [
+     4,
+     4
+    ]
+   ],
+   "bars": 1,
+   "steps_per_beat": 4,
+   "variations": {
+    "A": {
+     "mode": "arp",
+     "order": "broken",
+     "rate": 0.5,
+     "octaves": 1,
+     "gate": 0.9
+    },
+    "B": {
+     "mode": "arp",
+     "order": "down",
+     "rate": 0.5,
+     "octaves": 2,
+     "gate": 0.9
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Creative Assistant</title>
+  <link rel="stylesheet" href="/static/css/tokens.css">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body data-level="beginner">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <header class="strip" role="banner">
+      <span class="brand">Creative Assistant</span>
+      <div class="conn" aria-live="polite">
+        <span id="conn-led" class="led busy" aria-hidden="true"></span>
+        <div class="readout"><span class="label">Live</span><span class="value" id="conn-text">Checking…</span></div>
+      </div>
+      <div class="readout hide-sm"><span class="label">Project</span><span class="value" id="project-name">–</span></div>
+      <div class="readout tempo"><span class="label">Tempo</span><span class="value" id="project-tempo">–</span></div>
+      <div class="readout hide-sm"><span class="label">Mode</span><span class="value" id="mode">–</span></div>
+      <span class="spacer"></span>
+      <div class="segmented" role="group" aria-label="Interface detail">
+        <button type="button" data-view-level="beginner" aria-pressed="true" title="Guided view (V)">Guided</button>
+        <button type="button" data-view-level="advanced" aria-pressed="false" title="Full control (V)">Full control</button>
+      </div>
+    </header>
+    <nav class="rail" aria-label="Sections">
+      <a href="#/home" data-route="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6 8 6v8h-5v-5H9v5H4z"/></svg>Home<kbd>1</kbd></a>
+      <a href="#/create" data-route="create"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Create<kbd>2</kbd></a>
+      <a href="#/templates" data-route="templates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v4H4zM4 11h7v8H4zM13 11h7v8h-7z"/></svg>Templates<kbd>3</kbd></a>
+      <a href="#/studio" data-route="studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16M12 4v16M18 4v16"/><path d="M4 8h4M10 14h4M16 10h4"/></svg>Studio<kbd>4</kbd></a>
+      <a href="#/settings" data-route="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Settings<kbd>5</kbd></a>
+    </nav>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

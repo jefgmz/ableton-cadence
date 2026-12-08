@@ -1,0 +1,434 @@
+{
+ "assumptions": [
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "Tempo 110 BPM from the style's range [90, 128]"
+ ],
+ "chords": [
+  "G",
+  "C",
+  "Am",
+  "F#dim"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Pop: straight at 110 BPM in 4/4. Form: pop song.",
+   "topic": "style"
+  },
+  {
+   "text": "I (G): tonic (rest), tension 0.1; IV (C): predominant (movement), tension 0.5; ii (A): predominant (movement), tension 0.5; vii° (F#): dominant (tension that wants to resolve), tension 0.8",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick backbeat, snare backbeat, hats eighth, swing 0.00.",
+   "topic": "groove"
+  },
+  {
+   "text": "Intro (4 bars, energy 0.3) → Verse (8 bars, energy 0.5) → Pre Chorus (4 bars, energy 0.7) → Chorus (8 bars, energy 0.8) → Verse 2 (8 bars, energy 0.6) → Pre Chorus 2 (4 bars, energy 0.7) → Chorus 2 (8 bars, energy 0.9) → Bridge (8 bars, energy 0.5) → Chorus 3 (8 bars, energy 1.0) → Outro (4 bars, energy 0.3)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "G major",
+ "production_notes": [
+  "Chorus bigger than verse: add layers, widen",
+  "Leave 1-4 kHz for the vocal",
+  "Same kit throughout; change energy by subtraction"
+ ],
+ "progression": [
+  "I",
+  "IV",
+  "ii",
+  "vii°"
+ ],
+ "sections": [
+  {
+   "bars": 4,
+   "energy": 0.35,
+   "name": "Intro",
+   "roles": [
+    "drums",
+    "pad"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.5,
+   "name": "Verse",
+   "roles": [
+    "drums",
+    "bass",
+    "keys"
+   ]
+  },
+  {
+   "bars": 4,
+   "energy": 0.65,
+   "name": "Pre Chorus",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "pad"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.85,
+   "name": "Chorus",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "pad",
+    "lead"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.55,
+   "name": "Verse 2",
+   "roles": [
+    "drums",
+    "bass",
+    "keys"
+   ]
+  },
+  {
+   "bars": 4,
+   "energy": 0.7,
+   "name": "Pre Chorus 2",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "pad"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.9,
+   "name": "Chorus 2",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "pad",
+    "lead"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 0.5,
+   "name": "Bridge",
+   "roles": [
+    "bass",
+    "keys",
+    "pad",
+    "lead"
+   ]
+  },
+  {
+   "bars": 8,
+   "energy": 1.0,
+   "name": "Chorus 3",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "pad",
+    "lead"
+   ]
+  },
+  {
+   "bars": 4,
+   "energy": 0.35,
+   "name": "Outro",
+   "roles": [
+    "drums",
+    "bass",
+    "pad"
+   ]
+  }
+ ],
+ "style": "pop",
+ "tempo_bpm": 110.0,
+ "time_signature": "4/4",
+ "title": "happy pop song in G major",
+ "tracks": [
+  {
+   "clips": {
+    "Chorus": {
+     "bars": 8,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 107
+    },
+    "Chorus 2": {
+     "bars": 8,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 107
+    },
+    "Chorus 3": {
+     "bars": 8,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 107
+    },
+    "Intro": {
+     "bars": 4,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 53
+    },
+    "Outro": {
+     "bars": 4,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 53
+    },
+    "Pre Chorus": {
+     "bars": 4,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 52
+    },
+    "Pre Chorus 2": {
+     "bars": 4,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 54
+    },
+    "Verse": {
+     "bars": 8,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 109
+    },
+    "Verse 2": {
+     "bars": 8,
+     "description": "drums: kick backbeat, snare backbeat, hats eighth, swing 50%",
+     "notes": 109
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Crisp Kit",
+    "808 Core Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Bridge": {
+     "bars": 8,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 64
+    },
+    "Chorus": {
+     "bars": 8,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 64
+    },
+    "Chorus 2": {
+     "bars": 8,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 64
+    },
+    "Chorus 3": {
+     "bars": 8,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 64
+    },
+    "Outro": {
+     "bars": 4,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 32
+    },
+    "Pre Chorus": {
+     "bars": 4,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 32
+    },
+    "Pre Chorus 2": {
+     "bars": 4,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 32
+    },
+    "Verse": {
+     "bars": 8,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 64
+    },
+    "Verse 2": {
+     "bars": 8,
+     "description": "bass: root_eighths over I IV ii vii°",
+     "notes": 64
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Synth Pop Bass",
+    "Basic Analog Bass",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Bridge": {
+     "bars": 8,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 192
+    },
+    "Chorus": {
+     "bars": 8,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 192
+    },
+    "Chorus 2": {
+     "bars": 8,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 192
+    },
+    "Chorus 3": {
+     "bars": 8,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 192
+    },
+    "Pre Chorus": {
+     "bars": 4,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 96
+    },
+    "Pre Chorus 2": {
+     "bars": 4,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 96
+    },
+    "Verse": {
+     "bars": 8,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 192
+    },
+    "Verse 2": {
+     "bars": 8,
+     "description": "keys: pop_pulse over I IV ii vii°",
+     "notes": 192
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "Grand Piano",
+    "E-Piano MKI Mellow",
+    "Electric"
+   ]
+  },
+  {
+   "clips": {
+    "Bridge": {
+     "bars": 8,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 24
+    },
+    "Chorus": {
+     "bars": 8,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 24
+    },
+    "Chorus 2": {
+     "bars": 8,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 24
+    },
+    "Chorus 3": {
+     "bars": 8,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 24
+    },
+    "Intro": {
+     "bars": 4,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 12
+    },
+    "Outro": {
+     "bars": 4,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 12
+    },
+    "Pre Chorus": {
+     "bars": 4,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 12
+    },
+    "Pre Chorus 2": {
+     "bars": 4,
+     "description": "pad: sustained over I IV ii vii°",
+     "notes": 12
+    }
+   },
+   "name": "Pad",
+   "role": "pad",
+   "sound": [
+    "Analog Soft Pad",
+    "Simple Pad",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Bridge": {
+     "bars": 8,
+     "description": "lead: hook over I IV ii vii°",
+     "notes": 36
+    },
+    "Chorus": {
+     "bars": 8,
+     "description": "lead: hook over I IV ii vii°",
+     "notes": 36
+    },
+    "Chorus 2": {
+     "bars": 8,
+     "description": "lead: hook over I IV ii vii°",
+     "notes": 36
+    },
+    "Chorus 3": {
+     "bars": 8,
+     "description": "lead: hook over I IV ii vii°",
+     "notes": 36
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Sweet Lead",
+    "Sparkle Lead",
+    "Drift"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [
+   {
+    "area": "phrase",
+    "detail": "14% steps",
+    "name": "mostly stepwise with some leaps",
+    "section": "Chorus",
+    "status": "warn",
+    "track": "Lead"
+   },
+   {
+    "area": "phrase",
+    "detail": "14% steps",
+    "name": "mostly stepwise with some leaps",
+    "section": "Bridge",
+    "status": "warn",
+    "track": "Lead"
+   }
+  ],
+  "passed": true,
+  "review_status": "draft",
+  "score": 0.995,
+  "warnings": 2
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "id": "house",
+ "name": "House",
+ "aliases": [
+  "house music",
+  "classic house",
+  "garage house"
+ ],
+ "tempo": {
+  "range": [
+   118,
+   128
+  ],
+  "typical": 124
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "four_on_floor",
+  "snare": "clap_2_4",
+  "hats": "sixteenth",
+  "open_hat_offbeat": true,
+  "swing": 0.15,
+  "feel": [
+   "straight",
+   "shuffle"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "909 Core Kit",
+    "Garage Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "House Bass",
+    "Basic FM House Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "offbeat",
+   "octave": 1
+  },
+  "chords": {
+   "sound": [
+    "Organ House",
+    "House Stab",
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "stabs"
+  },
+  "pad": {
+   "sound": [
+    "Warm Bubbly Pad",
+    "Classic Ensemble Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "lead": {
+   "sound": [
+    "Sweet Lead",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "counter"
+  },
+  "percussion": {
+   "sound": [
+    "Percussion Core Kit",
+    "Drum Rack"
+   ],
+   "pattern": [
+    {
+     "voice": "shaker",
+     "hits": 7,
+     "rotation": 1
+    }
+   ]
+  }
+ },
+ "harmony": {
+  "style": "modal_minor",
+  "scales": [
+   "minor",
+   "dorian"
+  ],
+  "extensions": "sevenths",
+  "bars_per_chord": 2
+ },
+ "arrangement": {
+  "form": "club",
+  "section_bars": 16
+ },
+ "production": [
+  "DJ-friendly 16/32-bar blocks, drums-only intro and outro",
+  "Sidechain bass and pads to the kick",
+  "Filter sweeps into the drop"
+ ],
+ "subgenres": {
+  "deep_house": {
+   "name": "Deep house",
+   "tempo": {
+    "range": [
+     118,
+     124
+    ],
+    "typical": 121
+   },
+   "harmony": {
+    "style": "jazz_minor",
+    "extensions": "extended"
+   },
+   "roles": {
+    "chords": {
+     "sound": [
+      "E-Piano Rhodish",
+      "E-Piano MKI Mellow",
+      "E-Piano MKI Mellow",
+      "Electric",
+      "Grand Piano"
+     ],
+     "style": "broken"
+    }
+   },
+   "production": [
+    "Warm, low-passed chords",
+    "Soft kick, rolling bass"
+   ]
+  },
+  "tech_house": {
+   "name": "Tech house",
+   "tempo": {
+    "range": [
+     124,
+     128
+    ],
+    "typical": 126
+   },
+   "harmony": {
+    "style": "static"
+   },
+   "roles": {
+    "bass": {
+     "style": "octave"
+    },
+    "chords": {
+     "style": "stabs"
+    }
+   },
+   "production": [
+    "Groove over harmony: minimal chords, busy percussion"
+   ]
+  },
+  "progressive_house": {
+   "name": "Progressive house",
+   "tempo": {
+    "range": [
+     120,
+     128
+    ],
+    "typical": 124
+   },
+   "harmony": {
+    "style": "functional_minor",
+    "bars_per_chord": 2
+   },
+   "roles": {
+    "arp": {
+     "sound": [
+      "Basic Pluck Arp",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ],
+     "style": "arp_updown"
+    }
+   },
+   "production": [
+    "Long builds, evolving arpeggios",
+    "Big breakdown before the last drop"
+   ]
+  },
+  "melodic_house": {
+   "name": "Melodic house",
+   "tempo": {
+    "range": [
+     118,
+     124
+    ],
+    "typical": 122
+   },
+   "harmony": {
+    "style": "functional_minor",
+    "extensions": "sevenths",
+    "bars_per_chord": 2
+   },
+   "roles": {
+    "arp": {
+     "sound": [
+      "Basic Pluck Arp",
+      "Lightest Night Arp",
+      "Drift",
+      "Analog",
+      "Wavetable",
+      "Operator"
+     ],
+     "style": "arp_updown"
+    },
+    "lead": {
+     "style": "sparse"
+    }
+   },
+   "production": [
+    "Atmospheric intros with pads and arps",
+    "Emotional breakdown without drums",
+    "Plucky arps through delay"
+   ]
+  }
+ }
+}

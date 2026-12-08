@@ -1,0 +1,35 @@
+{
+ "_doc": "Operations run successfully against real Live and read back. Keys: live-<version>/<os>. Update only from real runs.",
+ "live-11.3.22/macos": {
+  "date": "2026-11-12",
+  "operations": [
+   "arrangement.delete_clip",
+   "arrangement.place_clip",
+   "browser.search",
+   "clip.create_with_notes",
+   "clip.duplicate",
+   "clip.fire",
+   "clip.set_properties",
+   "device.delete",
+   "device.load",
+   "device.set_parameters",
+   "envelope.clear",
+   "envelope.set",
+   "inspect",
+   "locator.create_batch",
+   "locator.delete_batch",
+   "notes.replace",
+   "playback.stop",
+   "scene.create",
+   "scene.set_properties",
+   "session.overview",
+   "session.read",
+   "song.set_properties",
+   "track.create_midi",
+   "track.delete",
+   "track.duplicate",
+   "track.set_properties"
+  ],
+  "suite": "tests/live/test_live_integration.py: 10/10 passed, set left identical; tests/live 19/19 with Remote Script 1.12 (audition, in-place variation, clip envelopes, Arrangement placement and their undo)"
+ }
+}

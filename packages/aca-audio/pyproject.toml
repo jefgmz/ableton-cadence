@@ -1,0 +1,18 @@
+[project]
+name = "aca-audio"
+version = "0.1.0"
+description = "Optional audio analysis for Cadence: loudness (ITU-R BS.1770 / EBU R128) and spectrum of exported WAV files"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24"]
+
+[project.entry-points."aca.audio_analyzers"]
+aca_audio = "aca_audio:analyzers"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

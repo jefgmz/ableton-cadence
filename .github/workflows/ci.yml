@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-latest]
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tests
+        run: uv run --with pytest --with numpy pytest -q
+      - name: Types (pyright strict)
+        if: matrix.os == 'ubuntu-latest'
+        run: uvx pyright
+      - name: Layer rules
+        if: matrix.os == 'ubuntu-latest'
+        run: uv run --with import-linter lint-imports
+      - name: Remote Script stays Python 3.7 compatible
+        if: matrix.os == 'ubuntu-latest'
+        run: python -c "import ast; ast.parse(open('bridges/remote_script/AbletonCreativeAssistant/__init__.py').read(), feature_version=(3, 7))"
+      - name: Build the package
+        if: matrix.os == 'ubuntu-latest'
+        run: uv build

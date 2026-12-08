@@ -1,0 +1,452 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "mixing_preparation",
+ "name": "Mixing Preparation",
+ "version": "1.0.0",
+ "description": "A tidy session for mixing stems: named and colored audio tracks by family, gain staging on every track, buses and a reference track.",
+ "category": "workflow",
+ "mood": [
+  "neutral"
+ ],
+ "tempo": {
+  "bpm": 120,
+  "range": [
+   40,
+   220
+  ]
+ },
+ "seed": 141,
+ "tags": [
+  "mixing",
+  "stems",
+  "organization"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69
+  },
+  {
+   "name": "Bass",
+   "color_index": 26
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  },
+  {
+   "name": "Vocals",
+   "color_index": 44
+  },
+  {
+   "name": "Reference",
+   "color_index": 59
+  }
+ ],
+ "returns": [
+  {
+   "name": "Room Verb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "name": "Plate",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Hybrid Reverb",
+      "Reverb"
+     ],
+     "character": [
+      "lush"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "advanced"
+  }
+ ],
+ "routing": [
+  {
+   "kind": "output",
+   "source": "Reference",
+   "target": "Master",
+   "tier": "advanced",
+   "notes": "or route it to a spare output so it never reaches the mix bus"
+  }
+ ],
+ "production_notes": [
+  "Gain stage first: use Utility so every track peaks well below 0 dB before any processing.",
+  "Group families, then add a Glue Compressor on each group as a bus."
+ ],
+ "notes_by_level": {
+  "advanced": [
+   "Commit the group buses: once grouped, add Glue Compressor and EQ on each group track."
+  ]
+ },
+ "tracks": [
+  {
+   "name": "Kick",
+   "role": "drums",
+   "type": "audio",
+   "group": "Drums",
+   "priority": 1,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "advanced"
+    }
+   ]
+  },
+  {
+   "name": "Snare",
+   "role": "drums",
+   "type": "audio",
+   "group": "Drums",
+   "priority": 2,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "advanced"
+    }
+   ]
+  },
+  {
+   "name": "Drums Top",
+   "role": "drums",
+   "type": "audio",
+   "group": "Drums",
+   "priority": 3,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ]
+  },
+  {
+   "name": "Room",
+   "role": "drums",
+   "type": "audio",
+   "group": "Drums",
+   "tier": "advanced",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "advanced"
+    }
+   ]
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "type": "audio",
+   "group": "Bass",
+   "priority": 4,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    }
+   ]
+  },
+  {
+   "name": "Keys",
+   "role": "keys",
+   "type": "audio",
+   "group": "Music",
+   "priority": 5,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ]
+  },
+  {
+   "name": "Guitars",
+   "role": "guitar",
+   "type": "audio",
+   "group": "Music",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ]
+  },
+  {
+   "name": "Pads",
+   "role": "pad",
+   "type": "audio",
+   "group": "Music",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Plate": 0.1
+    }
+   }
+  },
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "priority": 6,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Plate": 0.15
+    }
+   }
+  },
+  {
+   "name": "Backing Vocals",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Plate": 0.25
+    }
+   }
+  },
+  {
+   "name": "Reference",
+   "role": "reference",
+   "type": "audio",
+   "group": "Reference",
+   "priority": 7,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "utility",
+     "preferred": [
+      "Utility"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "analyzer",
+     "preferred": [
+      "Spectrum"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.6
+   },
+   "notes": "Drop a commercial track you like here to compare; keep it out of your mix (deactivate or solo-switch)."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Mix",
+   "kind": "mix",
+   "bars": 8,
+   "energy": 0.7,
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

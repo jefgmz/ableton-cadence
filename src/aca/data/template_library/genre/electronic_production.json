@@ -1,0 +1,426 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "electronic_production",
+ "name": "Electronic Production",
+ "version": "1.0.0",
+ "description": "A flexible electronic production layout: kick, drums and percussion, bass, chords, lead and arp, with a build, drop and breakdown.",
+ "category": "genre",
+ "genre": "electronic",
+ "mood": [
+  "driving",
+  "modern"
+ ],
+ "tempo": {
+  "bpm": 124,
+  "range": [
+   110,
+   140
+  ]
+ },
+ "time_signature": [
+  4,
+  4
+ ],
+ "key": {
+  "root": "A",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "VI",
+  "III",
+  "VII"
+ ],
+ "bars_per_chord": 1,
+ "humanize": 0.1,
+ "seed": 11,
+ "tags": [
+  "electronic",
+  "edm",
+  "starter"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69,
+   "notes": "Rhythm section: the kick has its own track so it can be mixed and sidechained."
+  },
+  {
+   "name": "Bass",
+   "color_index": 26
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  },
+  {
+   "name": "FX",
+   "color_index": 52,
+   "tier": "advanced"
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "routing": [
+  {
+   "kind": "sidechain",
+   "source": "Kick",
+   "target": "Bass",
+   "tier": "advanced",
+   "notes": "add a Compressor on Bass and choose Kick as its sidechain for the pumping effect"
+  }
+ ],
+ "production_notes": [
+  "Keep the kick and bass in mono and leave the low end to them.",
+  "Contrast is what makes a drop: thin the arrangement before it."
+ ],
+ "notes_by_level": {
+  "beginner": [
+   "Start by playing the Drop scene, then try each scene in order to hear the structure."
+  ],
+  "advanced": [
+   "Sidechain the bass and chords to the kick, and automate the filter through the build."
+  ]
+ },
+ "tracks": [
+  {
+   "name": "Kick",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Kit-Core 808",
+     "808 Core Kit"
+    ],
+    "character": [
+     "punchy"
+    ]
+   },
+   "mixer": {
+    "volume": 0.85
+   },
+   "clip": {
+    "pattern": "drums/four_on_floor",
+    "voices": [
+     "kick"
+    ]
+   },
+   "notes": "Four on the floor: the kick on every beat drives the track."
+  },
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 2,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "909 Core Kit",
+     "Kit-Core 909"
+    ],
+    "character": [
+     "electronic"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.75,
+    "sends": {
+     "Reverb": 0.1
+    }
+   },
+   "clip": {
+    "pattern": "drums/four_on_floor",
+    "voices": [
+     "clap",
+     "hat_closed",
+     "hat_open"
+    ]
+   },
+   "notes": "Clap on 2 and 4 with off-beat hats."
+  },
+  {
+   "name": "Percussion",
+   "role": "percussion",
+   "group": "Drums",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit"
+    ],
+    "character": [
+     "percussion"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Reverb": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "percussion/shaker_16ths"
+   }
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "Bass",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "analog",
+     "warm"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "saturation",
+     "preferred": [
+      "Saturator"
+     ],
+     "character": [
+      "warm"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "bass/offbeat_house"
+   },
+   "notes": "Bass on the off-beats leaves room for the kick."
+  },
+  {
+   "name": "Chords",
+   "role": "chords",
+   "group": "Music",
+   "priority": 4,
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "wide"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "filter",
+     "preferred": [
+      "Auto Filter"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.65,
+    "sends": {
+     "Reverb": 0.25,
+     "Delay": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "chords/offbeat_stabs"
+   }
+  },
+  {
+   "name": "Lead",
+   "role": "lead",
+   "group": "Music",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "lead",
+    "character": [
+     "bright"
+    ]
+   },
+   "mixer": {
+    "volume": 0.65,
+    "sends": {
+     "Reverb": 0.2,
+     "Delay": 0.25
+    }
+   },
+   "clip": {
+    "pattern": "melody/hook"
+   }
+  },
+  {
+   "name": "Arp",
+   "role": "arp",
+   "group": "Music",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "arp",
+    "character": [
+     "modern"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Delay": 0.3
+    }
+   },
+   "clip": {
+    "pattern": "arp/up_16ths"
+   }
+  },
+  {
+   "name": "Risers",
+   "role": "fx",
+   "group": "FX",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "texture",
+    "character": [
+     "evolving"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Reverb": 0.4
+    }
+   },
+   "clip": {
+    "pattern": "motif/rising_three"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 8,
+   "energy": 0.3,
+   "tracks": [
+    "Kick",
+    "Drums",
+    "Percussion",
+    "Chords"
+   ]
+  },
+  {
+   "name": "Build",
+   "kind": "build",
+   "bars": 8,
+   "energy": 0.6,
+   "tracks": [
+    "Kick",
+    "Drums",
+    "Percussion",
+    "Bass",
+    "Chords",
+    "Risers"
+   ],
+   "notes": "Energy rises toward the drop."
+  },
+  {
+   "name": "Drop",
+   "kind": "drop",
+   "bars": 16,
+   "energy": 0.95,
+   "notes": "Everything plays: the peak of the track."
+  },
+  {
+   "name": "Breakdown",
+   "kind": "breakdown",
+   "bars": 8,
+   "energy": 0.35,
+   "tier": "standard",
+   "tracks": [
+    "Chords",
+    "Lead",
+    "Arp",
+    "Risers"
+   ]
+  },
+  {
+   "name": "Drop 2",
+   "kind": "drop",
+   "bars": 16,
+   "energy": 1.0,
+   "tier": "advanced"
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 8,
+   "energy": 0.3,
+   "tracks": [
+    "Kick",
+    "Drums",
+    "Percussion"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

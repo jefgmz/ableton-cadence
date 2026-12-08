@@ -1,0 +1,37 @@
+{
+  "include": [
+    "src/aca"
+  ],
+  "exclude": [
+    "src/aca/integrations/ableton_remote_script/bundled"
+  ],
+  "pythonVersion": "3.10",
+  "venvPath": ".",
+  "venv": ".venv",
+  "typeCheckingMode": "standard",
+  "strict": [
+    "src/aca/analysis",
+    "src/aca/arrange",
+    "src/aca/capabilities",
+    "src/aca/coach",
+    "src/aca/companion",
+    "src/aca/compose",
+    "src/aca/contracts",
+    "src/aca/devices",
+    "src/aca/integrations",
+    "src/aca/intent",
+    "src/aca/mcp",
+    "src/aca/midi",
+    "src/aca/operations",
+    "src/aca/paths.py",
+    "src/aca/patterns",
+    "src/aca/planner",
+    "src/aca/profile",
+    "src/aca/rhythm",
+    "src/aca/styles",
+    "src/aca/templates/builder.py",
+    "src/aca/templates/library.py",
+    "src/aca/theory",
+    "src/aca/validation"
+  ]
+}

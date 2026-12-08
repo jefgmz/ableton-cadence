@@ -1,0 +1,214 @@
+{
+ "_doc": "Drum Rack pad layouts read from Live with the Remote Script's get_drum_pads (note, pad name). Only kits read on a real Live are listed, with where they were read. Cadence maps drum voices to these pads by name (aca.devices.drum_map).",
+ "format": "aca.kit_layouts",
+ "schema_version": 1,
+ "kits": {
+  "Percussion Core Kit": {
+   "verified": "Live 11.3.22 Suite, macOS, 13 Nov 2026",
+   "pads": [
+    {
+     "note": 36,
+     "name": "Conga Low"
+    },
+    {
+     "note": 37,
+     "name": "Clave"
+    },
+    {
+     "note": 38,
+     "name": "Conga High"
+    },
+    {
+     "note": 39,
+     "name": "Cowbell"
+    },
+    {
+     "note": 40,
+     "name": "Conga Mute"
+    },
+    {
+     "note": 41,
+     "name": "Egg Shaker"
+    },
+    {
+     "note": 42,
+     "name": "Cabasa"
+    },
+    {
+     "note": 43,
+     "name": "Bongo Low"
+    },
+    {
+     "note": 44,
+     "name": "Triangle Mute"
+    },
+    {
+     "note": 45,
+     "name": "Bongo High"
+    },
+    {
+     "note": 46,
+     "name": "Triangle Open"
+    },
+    {
+     "note": 47,
+     "name": "Wood Block"
+    },
+    {
+     "note": 48,
+     "name": "Tamb Open"
+    },
+    {
+     "note": 49,
+     "name": "Tamb Shake"
+    },
+    {
+     "note": 50,
+     "name": "Vibra Slap"
+    },
+    {
+     "note": 51,
+     "name": "Chimes"
+    }
+   ]
+  },
+  "808 Core Kit": {
+   "verified": "Live 11.3.22 Suite, macOS, 13 Nov 2026",
+   "pads": [
+    {
+     "note": 36,
+     "name": "Bass Drum"
+    },
+    {
+     "note": 37,
+     "name": "Rim Shot"
+    },
+    {
+     "note": 38,
+     "name": "Snare Drum"
+    },
+    {
+     "note": 39,
+     "name": "Hand Clap"
+    },
+    {
+     "note": 40,
+     "name": "Low Conga"
+    },
+    {
+     "note": 41,
+     "name": "Mid Conga"
+    },
+    {
+     "note": 42,
+     "name": "Closed Hi Hat"
+    },
+    {
+     "note": 43,
+     "name": "Hi Conga"
+    },
+    {
+     "note": 44,
+     "name": "Low Tom"
+    },
+    {
+     "note": 45,
+     "name": "Mid Tom"
+    },
+    {
+     "note": 46,
+     "name": "Open Hi Hat"
+    },
+    {
+     "note": 47,
+     "name": "Hi Tom"
+    },
+    {
+     "note": 48,
+     "name": "Maracas"
+    },
+    {
+     "note": 49,
+     "name": "Cymbal"
+    },
+    {
+     "note": 50,
+     "name": "Cow Bell"
+    },
+    {
+     "note": 51,
+     "name": "Claves"
+    }
+   ]
+  },
+  "Selectah Kit": {
+   "verified": "Live 11.3.22 Suite, macOS, 8 Dec 2026",
+   "pads": [
+    {
+     "note": 36,
+     "name": "Kick"
+    },
+    {
+     "note": 37,
+     "name": "Perc"
+    },
+    {
+     "note": 38,
+     "name": "Snare"
+    },
+    {
+     "note": 39,
+     "name": "Clap"
+    },
+    {
+     "note": 40,
+     "name": "Snare Jazz"
+    },
+    {
+     "note": 41,
+     "name": "Kick Burned"
+    },
+    {
+     "note": 42,
+     "name": "Hihat Closed Clean"
+    },
+    {
+     "note": 43,
+     "name": "Tom Mid Delay"
+    },
+    {
+     "note": 44,
+     "name": "Crash Chop Yolo"
+    },
+    {
+     "note": 45,
+     "name": "Tom Mid Delay"
+    },
+    {
+     "note": 46,
+     "name": "Hihat Open Chopped"
+    },
+    {
+     "note": 47,
+     "name": "Tom Mid Delay"
+    },
+    {
+     "note": 48,
+     "name": "Blip Water"
+    },
+    {
+     "note": 49,
+     "name": "Crash Terrified"
+    },
+    {
+     "note": 50,
+     "name": "Blip Dropped"
+    },
+    {
+     "note": 51,
+     "name": "Ride Neutral"
+    }
+   ]
+  }
+ }
+}

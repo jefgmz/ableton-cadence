@@ -1,0 +1,182 @@
+{
+ "assumptions": [
+  "No key given: the style's default key will be chosen",
+  "Key E minor chosen from the style's scales"
+ ],
+ "chords": [
+  "Em",
+  "Bm",
+  "Am",
+  "D"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Melodic techno: straight, driving at 128 BPM in 4/4. Form: club.",
+   "topic": "style"
+  },
+  {
+   "text": "i (E): tonic (rest), tension 0.1; v (B): dominant (tension that wants to resolve), tension 0.8; iv (A): predominant (movement), tension 0.5; VII (D): dominant (tension that wants to resolve), tension 0.8",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick four_on_floor, snare clap_2_4, hats sixteenth, swing 0.00.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (16 bars, energy 0.8)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "E minor",
+ "production_notes": [
+  "Hypnotic repetition, change one element every 8-16 bars",
+  "Rumble bass from reverb on the kick",
+  "Automation is the arrangement"
+ ],
+ "progression": [
+  "i",
+  "v",
+  "iv",
+  "VII"
+ ],
+ "sections": [
+  {
+   "bars": 16,
+   "energy": 0.8,
+   "name": "Loop",
+   "roles": [
+    "drums",
+    "bass",
+    "chords",
+    "pad",
+    "lead",
+    "arp"
+   ]
+  }
+ ],
+ "style": "techno/melodic_techno",
+ "tempo_bpm": 128.0,
+ "time_signature": "4/4",
+ "title": "melodic techno loop at 128 bpm",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "drums: kick four_on_floor, snare clap_2_4, hats sixteenth, swing 50%",
+     "notes": 250
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "909 Core Kit",
+    "AG Techno Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: offbeat over i v iv VII",
+     "notes": 32
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Basic Sub Sine",
+    "Sub Sine Bass",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "chords: stabs over i v iv VII",
+     "notes": 96
+    }
+   },
+   "name": "Chords",
+   "role": "chords",
+   "sound": [
+    "Dub Techno Bass",
+    "Analog Soft Pad",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "pad: sustained over i v iv VII",
+     "notes": 12
+    }
+   },
+   "name": "Pad",
+   "role": "pad",
+   "sound": [
+    "Dark Corner Pad",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "lead: counter over i v iv VII",
+     "notes": 22
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Acid Bass",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "arp: arp_updown over i v iv VII",
+     "notes": 64
+    }
+   },
+   "name": "Arp",
+   "role": "arp",
+   "sound": [
+    "Basic Pluck Arp",
+    "Drift",
+    "Analog"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [
+   {
+    "area": "phrase",
+    "detail": "longest run 6",
+    "name": "no long repeated-note runs",
+    "section": "Loop",
+    "status": "warn",
+    "track": "Lead"
+   }
+  ],
+  "passed": true,
+  "review_status": "draft",
+  "score": 0.992,
+  "warnings": 1
+ }
+}

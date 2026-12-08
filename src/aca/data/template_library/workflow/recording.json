@@ -1,0 +1,232 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "recording",
+ "name": "Recording",
+ "version": "1.0.0",
+ "description": "A recording setup: mic, instrument and stereo inputs on armed-ready audio tracks, a tuner, and a guide keys track to play along to.",
+ "category": "workflow",
+ "mood": [
+  "live"
+ ],
+ "tempo": {
+  "bpm": 100,
+  "range": [
+   40,
+   220
+  ]
+ },
+ "key": {
+  "root": "C",
+  "scale": "major"
+ },
+ "progression": [
+  "I",
+  "IV",
+  "V",
+  "I"
+ ],
+ "seed": 151,
+ "tags": [
+  "recording",
+  "tracking"
+ ],
+ "groups": [
+  {
+   "name": "Inputs",
+   "color_index": 9
+  },
+  {
+   "name": "Guides",
+   "color_index": 59
+  }
+ ],
+ "returns": [
+  {
+   "name": "Monitor Verb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard",
+   "notes": "a little reverb in the headphones helps singers"
+  }
+ ],
+ "routing": [
+  {
+   "kind": "input",
+   "source": "Ext. In 1",
+   "target": "Vocal Mic",
+   "tier": "minimal"
+  },
+  {
+   "kind": "input",
+   "source": "Ext. In 2",
+   "target": "Instrument",
+   "tier": "minimal"
+  },
+  {
+   "kind": "input",
+   "source": "Ext. In 3/4",
+   "target": "Stereo",
+   "tier": "standard"
+  }
+ ],
+ "production_notes": [
+  "Record a little lower than you think: peaks around -10 dBFS leave room.",
+  "Turn on the metronome and count-in in Live's transport."
+ ],
+ "tracks": [
+  {
+   "name": "Vocal Mic",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Inputs",
+   "priority": 1,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "arm": true,
+   "notes": "Your microphone; set its input to the right interface channel."
+  },
+  {
+   "name": "Instrument",
+   "role": "guitar",
+   "type": "audio",
+   "group": "Inputs",
+   "priority": 2,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "tuner",
+     "preferred": [
+      "Tuner"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "amp",
+     "preferred": [
+      "Amp"
+     ],
+     "character": [
+      "guitar"
+     ],
+     "tier": "advanced"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "amp",
+     "preferred": [
+      "Cabinet"
+     ],
+     "character": [
+      "speaker"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "arm": true,
+   "notes": "Guitar, bass or any line input; the tuner is first."
+  },
+  {
+   "name": "Stereo",
+   "role": "keys",
+   "type": "audio",
+   "group": "Inputs",
+   "tier": "standard",
+   "notes": "A stereo input pair, for keyboards or a room pair."
+  },
+  {
+   "name": "Guide Keys",
+   "role": "keys",
+   "group": "Guides",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "keys",
+    "preferred": [
+     "Grand Piano"
+    ],
+    "character": [
+     "warm"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5
+   },
+   "clip": {
+    "pattern": "chords/pop_quarters",
+    "guide": true
+   },
+   "notes": "A deactivated guide: switch it on to hear the chords while you record."
+  },
+  {
+   "name": "Guide Beat",
+   "role": "drums",
+   "group": "Guides",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Kit-Core Pop"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5
+   },
+   "clip": {
+    "pattern": "drums/pop_backbeat",
+    "guide": true
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Take 1",
+   "kind": "take",
+   "bars": 8,
+   "energy": 0.6,
+   "vary": false
+  },
+  {
+   "name": "Take 2",
+   "kind": "take",
+   "bars": 8,
+   "energy": 0.6,
+   "vary": false
+  },
+  {
+   "name": "Take 3",
+   "kind": "take",
+   "bars": 8,
+   "energy": 0.6,
+   "tier": "standard",
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

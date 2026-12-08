@@ -1,0 +1,140 @@
+{
+ "assumptions": [
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "No output type given: an 8-bar loop with the style's essential roles",
+  "Tempo 65 BPM from the style's range [60, 90]"
+ ],
+ "chords": [
+  "Dmaj7",
+  "E7",
+  "F#m7",
+  "E7"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Ambient: free at 65 BPM in 4/4. Form: through composed.",
+   "topic": "style"
+  },
+  {
+   "text": "I (D): tonic (rest), tension 0.1; II (E): predominant (movement), tension 0.5; iii (F#): tonic (rest), tension 0.1; II (E): predominant (movement), tension 0.5",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick none, snare none, hats quarter, swing 0.00.",
+   "topic": "groove"
+  },
+  {
+   "text": "Loop (16 bars, energy 0.7)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "D lydian",
+ "production_notes": [
+  "Long reverbs and slow attacks",
+  "Evolving textures over beats",
+  "Few events, much space"
+ ],
+ "progression": [
+  "I",
+  "II",
+  "iii",
+  "II"
+ ],
+ "sections": [
+  {
+   "bars": 16,
+   "energy": 0.65,
+   "name": "Loop",
+   "roles": [
+    "bass",
+    "keys",
+    "pad",
+    "lead"
+   ]
+  }
+ ],
+ "style": "ambient",
+ "tempo_bpm": 65.0,
+ "time_signature": "4/4",
+ "title": "ambient textures in D lydian",
+ "tracks": [
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "bass: root_whole over I II iii II",
+     "notes": 2
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Basic Sub Sine",
+    "Drift",
+    "Analog"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "keys: arp_updown over I II iii II",
+     "notes": 64
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "Grand Piano",
+    "Celesta Sustained",
+    "E-Piano MKI Mellow"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "pad: sustained over I II iii II",
+     "notes": 8
+    }
+   },
+   "name": "Pad",
+   "role": "pad",
+   "sound": [
+    "Rising Fog Pad",
+    "Seashore Pad",
+    "Simple Pad"
+   ]
+  },
+  {
+   "clips": {
+    "Loop": {
+     "bars": 8,
+     "description": "lead: sparse over I II iii II",
+     "notes": 2
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Air Flute Magnus",
+    "Drift",
+    "Analog"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [],
+  "passed": true,
+  "review_status": "draft",
+  "score": 1.0,
+  "warnings": 0
+ }
+}

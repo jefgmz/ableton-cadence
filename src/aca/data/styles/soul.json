@@ -1,0 +1,84 @@
+{
+ "id": "soul",
+ "name": "Soul",
+ "aliases": [
+  "motown",
+  "classic soul"
+ ],
+ "tempo": {
+  "range": [
+   70,
+   110
+  ],
+  "typical": 92
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "backbeat",
+  "snare": "backbeat",
+  "hats": "eighth",
+  "swing": 0.25,
+  "feel": [
+   "swung"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Dry Session Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Electric Basic Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_fifth",
+   "octave": 1
+  },
+  "keys": {
+   "sound": [
+    "Grand Piano",
+    "Organ Basic",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "pop_pulse"
+  },
+  "lead": {
+   "sound": [
+    "Basic Silk Horns",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "counter"
+  }
+ },
+ "harmony": {
+  "style": "functional_major",
+  "scales": [
+   "major"
+  ],
+  "extensions": "sevenths",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "pop_song",
+  "section_bars": 8
+ },
+ "production": [
+  "Live rhythm section feel",
+  "Horn stabs answer the vocal"
+ ],
+ "subgenres": {}
+}

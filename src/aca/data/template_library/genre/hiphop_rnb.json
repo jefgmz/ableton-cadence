@@ -1,0 +1,346 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "hiphop_rnb",
+ "name": "Hip-Hop / R&B",
+ "version": "1.0.0",
+ "description": "A beat for rap or R&B vocals: boom bap or trap drums, a long 808, soulful keys and space for vocals.",
+ "category": "genre",
+ "genre": "hiphop",
+ "subgenre": "rnb",
+ "mood": [
+  "soulful",
+  "laid-back"
+ ],
+ "tempo": {
+  "bpm": 88,
+  "range": [
+   68,
+   100
+  ]
+ },
+ "key": {
+  "root": "D",
+  "scale": "minor"
+ },
+ "progression": [
+  "i7",
+  "iv7",
+  "VII",
+  "III"
+ ],
+ "swing": 0.35,
+ "humanize": 0.2,
+ "seed": 41,
+ "tags": [
+  "hiphop",
+  "rnb",
+  "beat"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  },
+  {
+   "name": "Vocals",
+   "color_index": 44
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "production_notes": [
+  "Swing the hats: hip-hop lives slightly behind the beat.",
+  "Leave the midrange clear where the vocal sits."
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Boom Bap Kit",
+     "Kit-Core 808"
+    ],
+    "character": [
+     "dusty"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    },
+    {
+     "kind": "audio_effect",
+     "function": "drum_bus",
+     "preferred": [
+      "Drum Buss"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/boom_bap"
+   },
+   "clips": {
+    "Hook": {
+     "pattern": "drums/boom_bap",
+     "variation": "B",
+     "fill": true
+    }
+   }
+  },
+  {
+   "name": "808",
+   "role": "bass",
+   "group": "Music",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "sub_bass",
+    "preferred": [
+     "808 Bass"
+    ],
+    "character": [
+     "sub"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "bass/sub_long"
+   },
+   "notes": "One long note per chord: the 808 carries the low end."
+  },
+  {
+   "name": "Keys",
+   "role": "keys",
+   "group": "Music",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "electric_piano",
+    "character": [
+     "electric piano"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "chorus",
+     "preferred": [
+      "Chorus-Ensemble"
+     ],
+     "tier": "advanced"
+    }
+   ],
+   "mixer": {
+    "volume": 0.65,
+    "sends": {
+     "Reverb": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "chords/rnb_comp"
+   }
+  },
+  {
+   "name": "Melody",
+   "role": "lead",
+   "group": "Music",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "bells",
+    "character": [
+     "bright"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Reverb": 0.25,
+     "Delay": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "melody/call_response",
+    "guide": false
+   }
+  },
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "priority": 5,
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ]
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Reverb": 0.15,
+     "Delay": 0.1
+    }
+   },
+   "notes": "Record or drop your vocal here."
+  },
+  {
+   "name": "Backing Vocals",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Reverb": 0.3
+    }
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 4,
+   "energy": 0.3,
+   "tracks": [
+    "Keys",
+    "Melody"
+   ]
+  },
+  {
+   "name": "Verse",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.6,
+   "tracks": [
+    "Drums",
+    "808",
+    "Keys"
+   ]
+  },
+  {
+   "name": "Hook",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.85
+  },
+  {
+   "name": "Verse 2",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.65,
+   "tier": "standard",
+   "tracks": [
+    "Drums",
+    "808",
+    "Keys",
+    "Melody"
+   ]
+  },
+  {
+   "name": "Bridge",
+   "kind": "bridge",
+   "bars": 8,
+   "energy": 0.45,
+   "tier": "advanced",
+   "tracks": [
+    "Keys",
+    "Melody"
+   ]
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 4,
+   "energy": 0.3,
+   "tracks": [
+    "Keys"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

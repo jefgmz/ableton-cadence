@@ -1,0 +1,365 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "reggae_fusion",
+ "name": "Reggae / Reggae Fusion",
+ "version": "1.0.0",
+ "description": "Roots-to-fusion reggae: one drop or steppers drums, a melodic bass, skank on 2 and 4, organ bubble and dub delay.",
+ "category": "genre",
+ "genre": "reggae",
+ "subgenre": "reggae_fusion",
+ "mood": [
+  "warm",
+  "uplifting"
+ ],
+ "tempo": {
+  "bpm": 82,
+  "range": [
+   66,
+   100
+  ]
+ },
+ "key": {
+  "root": "A",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "iv",
+  "VII",
+  "III"
+ ],
+ "swing": 0.2,
+ "humanize": 0.2,
+ "seed": 71,
+ "tags": [
+  "reggae",
+  "fusion",
+  "dub"
+ ],
+ "groups": [
+  {
+   "name": "Riddim",
+   "color_index": 69,
+   "notes": "The riddim: drums and bass are the heart of reggae."
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  },
+  {
+   "name": "Vocals",
+   "color_index": 44,
+   "tier": "standard"
+  }
+ ],
+ "returns": [
+  {
+   "name": "Spring",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Dub Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Echo",
+      "Delay"
+     ],
+     "character": [
+      "dub",
+      "tape"
+     ],
+     "params": {
+      "Dry/Wet": "100%",
+      "Feedback": "55%"
+     }
+    }
+   ]
+  }
+ ],
+ "production_notes": [
+  "Reggae fusion blends the riddim with pop, R&B or hip-hop: try the hiphop_rnb Keys over this riddim.",
+  "Send short skank hits to the Dub Delay and ride the feedback."
+ ],
+ "tracks": [
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "Riddim",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Selectah Kit",
+     "Riddim Rager Kit"
+    ],
+    "character": [
+     "vintage"
+    ]
+   },
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ],
+     "tier": "standard"
+    }
+   ],
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/one_drop"
+   },
+   "clips": {
+    "Chorus": {
+     "pattern": "drums/steppers"
+    },
+    "Dub": {
+     "pattern": "drums/one_drop",
+     "variation": "B",
+     "fill": true
+    }
+   },
+   "notes": "One drop: kick and rim together on beat 3."
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "Riddim",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "preferred": [
+     "Skanker Bass"
+    ],
+    "character": [
+     "warm",
+     "round"
+    ]
+   },
+   "mixer": {
+    "volume": 0.85
+   },
+   "clip": {
+    "pattern": "bass/one_drop"
+   },
+   "notes": "The bass is the lead instrument in reggae: round and melodic."
+  },
+  {
+   "name": "Skank",
+   "role": "chords",
+   "group": "Music",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "guitar",
+    "preferred": [
+     "Reggae Chords Guitar"
+    ],
+    "character": [
+     "string"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Dub Delay": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "chords/skank"
+   }
+  },
+  {
+   "name": "Organ Bubble",
+   "role": "keys",
+   "group": "Music",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "organ",
+    "preferred": [
+     "Organ Soft",
+     "Organ Basic",
+     "Organ"
+    ],
+    "character": [
+     "vintage"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Spring": 0.15
+    }
+   },
+   "clip": {
+    "pattern": "chords/organ_bubble"
+   }
+  },
+  {
+   "name": "Percussion",
+   "role": "percussion",
+   "group": "Riddim",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5
+   },
+   "clip": {
+    "pattern": "percussion/shaker_16ths",
+    "variation": "B"
+   }
+  },
+  {
+   "name": "Melodica",
+   "role": "lead",
+   "group": "Music",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "lead",
+    "preferred": [
+     "Melodica"
+    ],
+    "character": [
+     "vintage"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55,
+    "sends": {
+     "Dub Delay": 0.35,
+     "Spring": 0.2
+    }
+   },
+   "clip": {
+    "pattern": "melody/hook"
+   }
+  },
+  {
+   "name": "Lead Vocal",
+   "role": "vocal",
+   "type": "audio",
+   "group": "Vocals",
+   "tier": "standard",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "eq",
+     "preferred": [
+      "EQ Eight"
+     ]
+    },
+    {
+     "kind": "audio_effect",
+     "function": "compressor",
+     "preferred": [
+      "Compressor"
+     ]
+    }
+   ],
+   "mixer": {
+    "sends": {
+     "Dub Delay": 0.2
+    }
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 4,
+   "energy": 0.4,
+   "tracks": [
+    "Drums",
+    "Skank",
+    "Melodica"
+   ]
+  },
+  {
+   "name": "Verse",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.6
+  },
+  {
+   "name": "Chorus",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.8
+  },
+  {
+   "name": "Dub",
+   "kind": "breakdown",
+   "bars": 8,
+   "energy": 0.5,
+   "tier": "standard",
+   "tracks": [
+    "Drums",
+    "Bass",
+    "Percussion"
+   ],
+   "notes": "Strip it to drums and bass and throw the skank into the delay."
+  },
+  {
+   "name": "Verse 2",
+   "kind": "verse",
+   "bars": 8,
+   "energy": 0.65,
+   "tier": "advanced"
+  },
+  {
+   "name": "Chorus 2",
+   "kind": "chorus",
+   "bars": 8,
+   "energy": 0.85,
+   "tier": "standard"
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 4,
+   "energy": 0.4,
+   "tracks": [
+    "Drums",
+    "Bass"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

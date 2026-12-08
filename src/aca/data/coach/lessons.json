@@ -1,0 +1,739 @@
+{
+ "format": "aca.lessons",
+ "schema_version": 1,
+ "lessons": [
+  {
+   "id": "ableton_basics",
+   "level": "beginner",
+   "title": "Ableton Live in five minutes",
+   "summary": "Live has two views. Session View is a grid of clips you can launch in any order: good for trying ideas. Arrangement View is a timeline from left to right: where the finished song lives. Press Tab to switch between them.",
+   "steps": [
+    "Press Tab to see both views.",
+    "In Session View, click a clip's play button to launch it; each row across is a scene you can launch all at once.",
+    "When an idea works, record the scenes into the Arrangement with the Arrangement Record button."
+   ],
+   "example": "Make a 4-bar drum loop in Session View, then launch it together with a bass clip in the same scene.",
+   "see_also": [
+    "midi_audio",
+    "clips_tracks"
+   ],
+   "words": [
+    "session",
+    "arrangement",
+    "view",
+    "basics",
+    "start",
+    "fundamentals",
+    "ableton"
+   ],
+   "try_in_live": {
+    "tool": "build_template",
+    "args": {
+     "name": "songwriting",
+     "options": {
+      "level": "beginner"
+     }
+    },
+    "note": "a small set to explore"
+   },
+   "recap": "Session = clips to launch; Arrangement = the timeline."
+  },
+  {
+   "id": "midi_audio",
+   "level": "beginner",
+   "title": "MIDI and audio",
+   "summary": "Audio is recorded sound, like a voice or a sample. MIDI is a list of notes: which note, when, how long and how hard. MIDI makes no sound on its own; an instrument on the track turns the notes into sound. That is why you can change a MIDI part's sound or its notes at any time.",
+   "steps": [
+    "A MIDI track needs an instrument (Drift, a Drum Rack, a plugin).",
+    "An audio track plays recordings and samples.",
+    "Double-click a MIDI clip to see its notes in the piano roll."
+   ],
+   "example": "Load Drift on a MIDI track, draw four notes, then swap Drift for Operator: same notes, new sound.",
+   "see_also": [
+    "clips_tracks",
+    "instruments_effects"
+   ],
+   "words": [
+    "midi",
+    "audio",
+    "notes",
+    "recording",
+    "difference"
+   ],
+   "try_in_live": {
+    "tool": "generate_bassline",
+    "args": {
+     "progression": "i VI III VII",
+     "key": "A",
+     "scale": "minor"
+    }
+   },
+   "recap": "MIDI = notes; audio = sound."
+  },
+  {
+   "id": "clips_tracks",
+   "level": "beginner",
+   "title": "Clips and tracks",
+   "summary": "A track is a lane for one part: drums, bass, keys, vocals. A clip is a piece of material on that track: a loop of notes or a recording. In Session View each track holds many clips, but only one plays at a time on each track.",
+   "steps": [
+    "Give every track a name that says its job.",
+    "Use one track per part so you can mix them separately.",
+    "Color tracks by family: drums one color, music another, vocals another."
+   ],
+   "example": "Name your tracks Kick, Bass, Keys and Lead and color them by family.",
+   "see_also": [
+    "ableton_basics"
+   ],
+   "words": [
+    "clip",
+    "clips",
+    "track",
+    "tracks",
+    "lane",
+    "organize",
+    "names"
+   ],
+   "try_in_live": {
+    "tool": "diagnose_project",
+    "args": {
+     "areas": [
+      "organization"
+     ]
+    },
+    "note": "see what to tidy in your set"
+   }
+  },
+  {
+   "id": "instruments_effects",
+   "level": "beginner",
+   "title": "Instruments and effects",
+   "summary": "Instruments make sound from MIDI: synths like Drift, samplers like Simpler, drum kits like a Drum Rack. Effects change sound that already exists: EQ shapes tone, compression evens out loud and soft, reverb adds space, delay adds echoes. The order matters: sound flows from left to right through the device chain.",
+   "steps": [
+    "Put the instrument first on a MIDI track.",
+    "Add EQ to remove what you don't need, then other effects.",
+    "Use return tracks for reverb and delay so many tracks can share one."
+   ],
+   "example": "Add Reverb to a return track and send a little of your keys to it instead of putting Reverb on the keys track.",
+   "see_also": [
+    "mixing_basics"
+   ],
+   "words": [
+    "instrument",
+    "effect",
+    "effects",
+    "device",
+    "chain",
+    "synth",
+    "plugin",
+    "reverb",
+    "delay",
+    "eq"
+   ]
+  },
+  {
+   "id": "drum_programming",
+   "level": "beginner",
+   "title": "Programming drums",
+   "summary": "Most grooves start with three sounds: kick, snare (or clap) and hi-hats. The kick and snare are the skeleton, the hats keep time between them. Where you place them sets the style: kick on every beat is house; kick on 1 and snare on 3 at a slow tempo is half-time.",
+   "steps": [
+    "Start with kick and snare only.",
+    "Add hats in 8th notes, then try 16ths.",
+    "Make some hits softer (lower velocity) so the groove breathes."
+   ],
+   "example": "Build a pop beat: kick on 1 and the 'and' of 3, snare on 2 and 4, 8th-note hats.",
+   "see_also": [
+    "groove_development"
+   ],
+   "words": [
+    "drum",
+    "drums",
+    "beat",
+    "kick",
+    "snare",
+    "hat",
+    "hats",
+    "rhythm",
+    "programming",
+    "groove"
+   ],
+   "try_in_live": {
+    "tool": "render_midi_pattern",
+    "args": {
+     "pattern": "drums/pop_backbeat",
+     "bars": 2
+    },
+    "note": "pass write_to to put it in a clip"
+   }
+  },
+  {
+   "id": "music_theory_basics",
+   "level": "beginner",
+   "title": "Music theory you actually need",
+   "summary": "A key is a family of seven notes that sound good together, like C major (all white keys). Chords are three or more notes from the key played together. Most songs stay in one key, so if you keep your notes in the key, parts fit together.",
+   "steps": [
+    "Pick a key and turn on Live's Scale setting to see its notes.",
+    "Build a chord by stacking every other note of the key.",
+    "A major chord sounds bright, a minor chord sounds darker."
+   ],
+   "example": "In C major, play C-E-G (C major), then A-C-E (A minor). Hear the change of mood.",
+   "see_also": [
+    "chord_progressions"
+   ],
+   "words": [
+    "theory",
+    "key",
+    "scale",
+    "notes",
+    "major",
+    "minor",
+    "chord"
+   ],
+   "try_in_live": {
+    "tool": "explain_progression",
+    "args": {
+     "progression": "I vi IV V",
+     "key": "C",
+     "scale": "major"
+    }
+   }
+  },
+  {
+   "id": "chord_progressions",
+   "level": "beginner",
+   "title": "Chord progressions",
+   "summary": "A progression is a short loop of chords. Each chord has a job: the home chord (I) feels at rest, the IV chord moves away, and the V chord pulls back home. Four chords repeating, like I V vi IV, is the backbone of countless songs.",
+   "steps": [
+    "Write four chords, one per bar, and loop them.",
+    "End the loop on a chord that wants to go home (IV or V).",
+    "Change the progression for the chorus to make it stand out."
+   ],
+   "example": "Try I V vi IV in C major: C, G, Am, F.",
+   "see_also": [
+    "music_theory_basics",
+    "harmonic_development"
+   ],
+   "words": [
+    "progression",
+    "progressions",
+    "chords",
+    "harmony",
+    "loop"
+   ],
+   "try_in_live": {
+    "tool": "explain_progression",
+    "args": {
+     "progression": "I V vi IV",
+     "key": "C",
+     "scale": "major",
+     "create_in_live": true
+    }
+   }
+  },
+  {
+   "id": "song_structure",
+   "level": "beginner",
+   "title": "Song structure",
+   "summary": "Songs are made of sections that repeat and contrast: intro, verse, chorus, bridge, outro in a song; intro, build, drop, breakdown in dance music. Sections are usually 4, 8 or 16 bars. Contrast between sections, more or fewer parts, is what keeps a listener interested.",
+   "steps": [
+    "Make one scene per section and name it.",
+    "Keep sections 4, 8 or 16 bars long.",
+    "Make the chorus or drop the fullest section, and give something before it less."
+   ],
+   "example": "Arrange Intro (4 bars), Verse (8), Chorus (8), Verse (8), Chorus (8), Outro (4).",
+   "see_also": [
+    "arrangement_transitions"
+   ],
+   "words": [
+    "structure",
+    "form",
+    "section",
+    "sections",
+    "verse",
+    "chorus",
+    "intro",
+    "outro",
+    "song"
+   ],
+   "try_in_live": {
+    "tool": "create_song_structure",
+    "args": {}
+   }
+  },
+  {
+   "id": "mixing_basics",
+   "level": "beginner",
+   "title": "Mixing basics",
+   "summary": "Mixing is making every part audible and the whole song balanced. Start with volume faders: the most important part (often the vocal or the kick and bass) sets the level, the rest fits around it. Then pan parts left and right to give them space, and use EQ to remove sounds that crowd each other.",
+   "steps": [
+    "Balance with faders first, with nothing soloed.",
+    "Keep the kick and bass in the center.",
+    "Turn the volume down to judge balance; loud makes everything sound better."
+   ],
+   "example": "Lower every fader, then bring them up one by one, starting with drums and bass.",
+   "see_also": [
+    "mixing_techniques",
+    "instruments_effects"
+   ],
+   "words": [
+    "mix",
+    "mixing",
+    "balance",
+    "volume",
+    "fader",
+    "pan",
+    "level",
+    "loud"
+   ]
+  },
+  {
+   "id": "groove_development",
+   "level": "intermediate",
+   "title": "Developing a groove",
+   "summary": "Groove comes from timing and dynamics more than from the notes. Accents on strong beats, quieter ghost notes in between, a little swing on the off-beats and parts that lock with the kick make a pattern feel played. Change one of these at a time and listen.",
+   "steps": [
+    "Shape velocity: strong beats louder, off-beats softer, a few ghost notes.",
+    "Add swing to 16ths (Live's Groove Pool or a small delay of the off-beats).",
+    "Lock the bass to the kick, or deliberately play around it.",
+    "Vary the last bar of every 4 or 8 bars with a fill."
+   ],
+   "example": "Take your hat clip, add accents on the beats and ghost notes on the 16th off-beats.",
+   "see_also": [
+    "bass_drum_interaction",
+    "drum_programming"
+   ],
+   "words": [
+    "groove",
+    "swing",
+    "feel",
+    "stiff",
+    "robotic",
+    "ghost",
+    "accent",
+    "velocity"
+   ],
+   "try_in_live": {
+    "tool": "improve_groove",
+    "args": {
+     "focus": "accents"
+    },
+    "note": "on one of your clips"
+   },
+   "recap": "Groove = accents, ghost notes, swing and lock with the kick."
+  },
+  {
+   "id": "harmonic_development",
+   "level": "intermediate",
+   "title": "Harmonic development",
+   "summary": "Holding one progression through a whole song gets static. Sections become distinct when the harmony moves: a new progression in the chorus, a different bass note under the same chords (an inversion), a borrowed chord from the parallel key, or a chord held longer before the drop.",
+   "steps": [
+    "Give the chorus its own progression, starting on a different chord.",
+    "Try a borrowed chord: bVII or iv in a major key.",
+    "Put the 3rd or 5th in the bass for movement without changing chords.",
+    "Hold the last chord before a big section for tension."
+   ],
+   "example": "Turn I V vi IV in the verse into vi IV I V in the chorus.",
+   "see_also": [
+    "chord_progressions"
+   ],
+   "words": [
+    "harmonic",
+    "harmony",
+    "progression",
+    "chords",
+    "borrowed",
+    "inversion",
+    "modulation"
+   ],
+   "try_in_live": {
+    "tool": "explain_progression",
+    "args": {
+     "progression": "vi IV I V",
+     "key": "C",
+     "scale": "major",
+     "create_in_live": true
+    }
+   }
+  },
+  {
+   "id": "bass_drum_interaction",
+   "level": "intermediate",
+   "title": "Bass and drums together",
+   "summary": "The kick and the bass share the low end and the rhythm. Either they hit together (punch, weight) or they take turns (bounce): house bass sits off the kick, funk bass plays around it, trap 808s follow it. Collisions of long bass notes on every kick are a common cause of a low end that blurs.",
+   "steps": [
+    "Look at kick and bass notes in the same bars: together, or in turns?",
+    "Shorten bass notes that ring over the next kick.",
+    "Use sidechain compression from the kick to the bass when they must overlap.",
+    "Tune the kick or 808 to the song's key."
+   ],
+   "example": "Move your bass to the off-beats under a four-on-the-floor kick and compare.",
+   "see_also": [
+    "groove_development",
+    "mixing_techniques"
+   ],
+   "words": [
+    "bass",
+    "kick",
+    "low end",
+    "808",
+    "sidechain",
+    "lock",
+    "pocket"
+   ],
+   "try_in_live": {
+    "tool": "render_midi_pattern",
+    "args": {
+     "pattern": "bass/offbeat_house"
+    }
+   }
+  },
+  {
+   "id": "sound_selection",
+   "level": "intermediate",
+   "title": "Choosing sounds",
+   "summary": "A good arrangement is half sound choice. Each part needs its own place: a register (low, mid, high), a texture (soft, bright, gritty) and a role. Choosing sounds that already fit saves hours of EQ. Pick by listening in context, never soloed.",
+   "steps": [
+    "Give each part its own register: bass low, chords mid, lead high.",
+    "Prefer one strong sound over three layered weak ones.",
+    "Audition sounds while the whole loop plays.",
+    "Change the sound before reaching for EQ."
+   ],
+   "example": "Audition three different pads under your drums and bass and keep the one that leaves the most space.",
+   "see_also": [
+    "mixing_techniques"
+   ],
+   "words": [
+    "sound",
+    "sounds",
+    "selection",
+    "preset",
+    "choose",
+    "timbre",
+    "layer"
+   ]
+  },
+  {
+   "id": "arrangement_transitions",
+   "level": "intermediate",
+   "title": "Transitions between sections",
+   "summary": "A transition tells the listener something is about to change. The tools are simple: a drum fill, removing the kick for a bar, a riser or noise sweep, a filter opening up, a reverse cymbal, or a moment of silence before the downbeat. The bigger the next section, the bigger the build.",
+   "steps": [
+    "End sections with a fill or a drop-out in the last bar.",
+    "Use a 4-8 bar build before a drop: rising snare density, a riser, a filter opening.",
+    "Leave a short gap before the big downbeat.",
+    "Bring the new section in on the downbeat with a crash or impact."
+   ],
+   "example": "Add a one-bar drum fill at the end of your verse and a riser into the chorus.",
+   "see_also": [
+    "automation"
+   ],
+   "words": [
+    "transition",
+    "transitions",
+    "build",
+    "fill",
+    "riser",
+    "drop",
+    "breakdown"
+   ],
+   "try_in_live": {
+    "tool": "teach_transition",
+    "args": {
+     "kind": "build",
+     "create_in_live": true
+    }
+   }
+  },
+  {
+   "id": "automation",
+   "level": "intermediate",
+   "title": "Automation",
+   "summary": "Automation is a parameter that moves over time: volume, a filter cutoff, a send amount, reverb size. It turns a static loop into a performance. In Live, show automation with A in the Arrangement and draw or record moves.",
+   "steps": [
+    "Automate a filter opening over a build.",
+    "Automate sends for echo throws on the last word of a phrase.",
+    "Automate volume for small rides instead of compressing harder."
+   ],
+   "example": "Draw a filter cutoff rising over the 8 bars before your chorus.",
+   "see_also": [
+    "complex_automation",
+    "arrangement_transitions"
+   ],
+   "words": [
+    "automation",
+    "automate",
+    "envelope",
+    "movement",
+    "filter sweep"
+   ]
+  },
+  {
+   "id": "effects_chains",
+   "level": "intermediate",
+   "title": "Effects chains",
+   "summary": "A chain is a sequence of effects with an order and a purpose. A typical track chain is clean-up EQ, compression, character (saturation), then tone EQ; space goes on returns. Each device should change something you can hear; if bypassing it changes nothing, remove it.",
+   "steps": [
+    "Clean-up EQ first (cut rumble and mud).",
+    "Compression to control dynamics.",
+    "Saturation for character.",
+    "Reverb and delay on returns."
+   ],
+   "example": "Build a vocal chain: EQ Eight, Compressor, Saturator; send to a reverb return.",
+   "see_also": [
+    "parallel_processing"
+   ],
+   "words": [
+    "chain",
+    "chains",
+    "effects",
+    "order",
+    "compressor",
+    "saturation",
+    "processing"
+   ],
+   "try_in_live": {
+    "tool": "create_device_chain",
+    "args": {}
+   }
+  },
+  {
+   "id": "mixing_techniques",
+   "level": "intermediate",
+   "title": "Mixing techniques",
+   "summary": "Beyond balance: subtractive EQ to give parts room, a high-pass on everything that has no useful low end, compression for consistency, and sends for a shared space. Check the mix in mono, at low volume and against a reference track.",
+   "steps": [
+    "High-pass parts that don't need lows (keys, vocals, hats).",
+    "Cut where parts crowd each other before boosting.",
+    "Compare with a reference track at matched loudness.",
+    "Check mono: the low end should survive."
+   ],
+   "example": "Put a high-pass on your keys around 120-200 Hz and listen to the bass get clearer.",
+   "see_also": [
+    "mixing_basics",
+    "parallel_processing"
+   ],
+   "words": [
+    "mixing",
+    "eq",
+    "compression",
+    "high-pass",
+    "reference",
+    "mono",
+    "mud",
+    "clarity"
+   ]
+  },
+  {
+   "id": "advanced_routing",
+   "level": "advanced",
+   "title": "Advanced routing",
+   "summary": "Routing decides where audio goes. Group tracks as buses for shared processing, route several tracks to one audio track to print them, use sidechain inputs so one sound controls another, and use MIDI routing to play several instruments from one clip. Routing is set in each track's I/O section (this integration cannot set it, so it gives you the steps).",
+   "steps": [
+    "Use groups as buses: drums bus, music bus, vocal bus.",
+    "Sidechain bass and pads from the kick, or from a ghost kick on a muted track.",
+    "Route a MIDI track to several instruments for layered parts.",
+    "Use a return with a gate keyed from the drums for rhythmic effects."
+   ],
+   "example": "Make a muted 'Ghost Kick' track and use it as the sidechain source for the bass, so the pump stays when the kick drops out.",
+   "see_also": [
+    "resampling",
+    "parallel_processing"
+   ],
+   "words": [
+    "routing",
+    "route",
+    "bus",
+    "sidechain",
+    "i/o",
+    "input",
+    "output",
+    "send"
+   ]
+  },
+  {
+   "id": "resampling",
+   "level": "advanced",
+   "title": "Resampling",
+   "summary": "Resampling records Live's own output to an audio track (input: Resampling). You commit a sound, then cut, reverse, stretch, pitch and process it as audio. It frees CPU and creates sounds you could not get from the synth alone.",
+   "steps": [
+    "Create an audio track, set its input to Resampling and arm it.",
+    "Record a few bars of a synth or a whole loop.",
+    "Chop, reverse, warp and re-pitch the recording.",
+    "Load the result into Simpler and play it as a new instrument."
+   ],
+   "example": "Resample your chords, reverse the audio and use it as a riser into the chorus.",
+   "see_also": [
+    "sound_design"
+   ],
+   "words": [
+    "resample",
+    "resampling",
+    "bounce",
+    "print",
+    "freeze",
+    "commit"
+   ],
+   "try_in_live": {
+    "tool": "build_template",
+    "args": {
+     "name": "sound_design",
+     "options": {
+      "only_tracks": [
+       "Resample"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sound_design",
+   "level": "advanced",
+   "title": "Sound design",
+   "summary": "Design starts from a goal (a plucky bass, an evolving pad) and works through the signal path: oscillator or sample, filter, envelopes, modulation, effects. Change one thing at a time. Modulation (LFOs and envelopes on the filter, pitch or wavetable position) makes sounds move.",
+   "steps": [
+    "Start from an init patch.",
+    "Shape with the amplitude envelope first (attack, decay, sustain, release).",
+    "Route an envelope or LFO to the filter for movement.",
+    "Add character with saturation, then space."
+   ],
+   "example": "Make a pluck in Drift: short decay, no sustain, filter envelope down, a little reverb.",
+   "see_also": [
+    "resampling"
+   ],
+   "words": [
+    "design",
+    "synthesis",
+    "synth",
+    "oscillator",
+    "envelope",
+    "lfo",
+    "modulation",
+    "patch"
+   ],
+   "try_in_live": {
+    "tool": "build_template",
+    "args": {
+     "name": "sound_design",
+     "options": {
+      "level": "advanced"
+     }
+    }
+   }
+  },
+  {
+   "id": "parallel_processing",
+   "level": "advanced",
+   "title": "Parallel processing",
+   "summary": "Parallel processing blends a processed copy with the dry signal: heavy compression on a drum bus mixed under the original keeps the punch and adds weight; parallel saturation adds grit without losing clarity. In Live, use a return track or an Audio Effect Rack with a dry chain and a wet chain.",
+   "steps": [
+    "Make a return with a heavily compressed or saturated chain.",
+    "Send the drums to it and blend it in low.",
+    "Or build an Audio Effect Rack with two chains and balance them.",
+    "High-pass the parallel chain so the low end stays clean."
+   ],
+   "example": "Parallel compress your drums on a return: fast attack, high ratio, blend at 20-30%.",
+   "see_also": [
+    "effects_chains",
+    "advanced_routing"
+   ],
+   "words": [
+    "parallel",
+    "new york",
+    "blend",
+    "rack",
+    "chains",
+    "wet",
+    "dry"
+   ]
+  },
+  {
+   "id": "complex_automation",
+   "level": "advanced",
+   "title": "Complex automation",
+   "summary": "Beyond single moves: macro knobs that move several parameters at once, automation curves shaped to the music, clip envelopes that loop with a clip, and automation that is different every time a section returns so repeats evolve.",
+   "steps": [
+    "Map several parameters to one Rack macro and automate the macro.",
+    "Use clip envelopes for movement tied to a loop.",
+    "Automate in the Arrangement for one-time events, in clips for repeating ones.",
+    "Vary automation each time a section repeats."
+   ],
+   "example": "Map filter cutoff, reverb send and distortion drive to one macro and ride it through a build.",
+   "see_also": [
+    "automation",
+    "dynamic_arrangements"
+   ],
+   "words": [
+    "macro",
+    "envelope",
+    "clip envelope",
+    "automation",
+    "modulation",
+    "curves"
+   ]
+  },
+  {
+   "id": "dynamic_arrangements",
+   "level": "advanced",
+   "title": "Dynamic arrangements",
+   "summary": "A dynamic arrangement plans energy across the whole track: when parts enter and leave, where the peaks are, how each repeat differs from the last. Map the energy first (a curve over the sections), then make each section serve it with density, register, harmony and automation.",
+   "steps": [
+    "Sketch an energy curve for your sections.",
+    "Introduce a new element or remove one every 8 bars.",
+    "Make every repeat of a section different in at least one detail.",
+    "Save your biggest moment for late in the track."
+   ],
+   "example": "Write down the energy (1-10) of each section, then remove parts where the curve should dip.",
+   "see_also": [
+    "arrangement_transitions",
+    "complex_automation"
+   ],
+   "words": [
+    "dynamic",
+    "energy",
+    "arrangement",
+    "development",
+    "evolve",
+    "repetitive",
+    "boring"
+   ],
+   "try_in_live": {
+    "tool": "diagnose_project",
+    "args": {
+     "areas": [
+      "arrangement"
+     ]
+    }
+   }
+  },
+  {
+   "id": "production_workflows",
+   "level": "advanced",
+   "title": "Production workflows",
+   "summary": "Fast producers separate stages: sketch, arrange, sound design, mix, master, and don't polish too early. Templates, saved racks and presets remove setup time; committing (freezing, resampling) removes decisions you have already made; references keep you honest.",
+   "steps": [
+    "Start from a template you trust.",
+    "Sketch the whole song roughly before polishing one section.",
+    "Commit sounds by freezing or resampling once they work.",
+    "Mix against a reference at matched loudness."
+   ],
+   "example": "Save your current set's layout as a template and start your next song from it.",
+   "see_also": [
+    "resampling"
+   ],
+   "words": [
+    "workflow",
+    "workflows",
+    "template",
+    "speed",
+    "finish",
+    "process",
+    "organize"
+   ],
+   "try_in_live": {
+    "tool": "create_template",
+    "args": {
+     "from_session": true
+    }
+   }
+  }
+ ]
+}

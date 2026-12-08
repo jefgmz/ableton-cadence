@@ -1,0 +1,333 @@
+{
+ "format": "aca.template",
+ "schema_version": 2,
+ "id": "live_performance",
+ "name": "Live Performance",
+ "version": "1.0.0",
+ "description": "A Session View set for playing live: song parts as scenes with variations, instruments grouped for quick mixing, and effect returns to perform with.",
+ "category": "workflow",
+ "genre": "electronic",
+ "mood": [
+  "energetic"
+ ],
+ "tempo": {
+  "bpm": 122,
+  "range": [
+   70,
+   175
+  ]
+ },
+ "key": {
+  "root": "C",
+  "scale": "minor"
+ },
+ "progression": [
+  "i",
+  "VII",
+  "VI",
+  "VII"
+ ],
+ "seed": 121,
+ "tags": [
+  "live",
+  "performance",
+  "session"
+ ],
+ "groups": [
+  {
+   "name": "Drums",
+   "color_index": 69
+  },
+  {
+   "name": "Bass",
+   "color_index": 26
+  },
+  {
+   "name": "Music",
+   "color_index": 13
+  },
+  {
+   "name": "FX",
+   "color_index": 52,
+   "tier": "standard"
+  }
+ ],
+ "returns": [
+  {
+   "name": "Reverb",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "reverb",
+     "preferred": [
+      "Reverb"
+     ],
+     "character": [
+      "room"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delay",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "delay",
+     "preferred": [
+      "Echo",
+      "Delay"
+     ],
+     "character": [
+      "tempo-synced"
+     ],
+     "params": {
+      "Dry/Wet": "100%"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Filter",
+   "effects": [
+    {
+     "kind": "audio_effect",
+     "function": "filter",
+     "preferred": [
+      "Auto Filter"
+     ],
+     "character": [
+      "sweep"
+     ]
+    }
+   ],
+   "tier": "advanced",
+   "notes": "map the filter cutoff to a knob"
+  }
+ ],
+ "production_notes": [
+  "Launch scenes top to bottom, or mix clips across scenes to improvise.",
+  "MIDI-map scene launch, track volumes and the return sends before you play; this integration does not set MIDI mappings or follow actions."
+ ],
+ "notes_by_level": {
+  "advanced": [
+   "Variation scenes (A B, A C) give you alternate patterns to switch to without stopping."
+  ]
+ },
+ "tracks": [
+  {
+   "name": "Drums",
+   "role": "drums",
+   "group": "Drums",
+   "priority": 1,
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "909 Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "drums/four_on_floor"
+   },
+   "clips": {
+    "Break": {
+     "pattern": "drums/sparse_pulse"
+    }
+   }
+  },
+  {
+   "name": "Percussion",
+   "role": "percussion",
+   "group": "Drums",
+   "tier": "standard",
+   "instrument": {
+    "kind": "drum_kit",
+    "function": "drum_kit",
+    "preferred": [
+     "Percussion Core Kit"
+    ]
+   },
+   "mixer": {
+    "volume": 0.55
+   },
+   "clip": {
+    "pattern": "percussion/conga_groove"
+   }
+  },
+  {
+   "name": "Bass",
+   "role": "bass",
+   "group": "Bass",
+   "priority": 2,
+   "instrument": {
+    "kind": "instrument",
+    "function": "synth_bass",
+    "character": [
+     "analog"
+    ]
+   },
+   "mixer": {
+    "volume": 0.8
+   },
+   "clip": {
+    "pattern": "bass/offbeat_house"
+   }
+  },
+  {
+   "name": "Chords",
+   "role": "chords",
+   "group": "Music",
+   "priority": 3,
+   "instrument": {
+    "kind": "instrument",
+    "function": "pad",
+    "character": [
+     "wide"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Reverb": 0.2,
+     "Delay": 0.1
+    }
+   },
+   "clip": {
+    "pattern": "chords/offbeat_stabs"
+   }
+  },
+  {
+   "name": "Lead",
+   "role": "lead",
+   "group": "Music",
+   "instrument": {
+    "kind": "instrument",
+    "function": "lead",
+    "character": [
+     "bright"
+    ]
+   },
+   "mixer": {
+    "volume": 0.6,
+    "sends": {
+     "Delay": 0.25
+    }
+   },
+   "clip": {
+    "pattern": "melody/hook"
+   }
+  },
+  {
+   "name": "Arp",
+   "role": "arp",
+   "group": "Music",
+   "tier": "advanced",
+   "instrument": {
+    "kind": "instrument",
+    "function": "arp",
+    "character": [
+     "modern"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Delay": 0.3
+    }
+   },
+   "clip": {
+    "pattern": "arp/up_16ths",
+    "variation": "B"
+   }
+  },
+  {
+   "name": "Risers",
+   "role": "fx",
+   "group": "FX",
+   "tier": "standard",
+   "instrument": {
+    "kind": "instrument",
+    "function": "texture",
+    "character": [
+     "evolving"
+    ]
+   },
+   "mixer": {
+    "volume": 0.5,
+    "sends": {
+     "Reverb": 0.5
+    }
+   },
+   "clip": {
+    "pattern": "motif/rising_three"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "Intro",
+   "kind": "intro",
+   "bars": 8,
+   "energy": 0.3,
+   "tracks": [
+    "Drums",
+    "Chords"
+   ]
+  },
+  {
+   "name": "A",
+   "kind": "verse",
+   "bars": 16,
+   "energy": 0.65
+  },
+  {
+   "name": "B",
+   "kind": "chorus",
+   "bars": 16,
+   "energy": 0.85
+  },
+  {
+   "name": "Break",
+   "kind": "breakdown",
+   "bars": 8,
+   "energy": 0.35,
+   "tracks": [
+    "Drums",
+    "Chords",
+    "Lead",
+    "Arp",
+    "Risers"
+   ]
+  },
+  {
+   "name": "C",
+   "kind": "drop",
+   "bars": 16,
+   "energy": 0.95,
+   "tier": "standard"
+  },
+  {
+   "name": "Outro",
+   "kind": "outro",
+   "bars": 8,
+   "energy": 0.3,
+   "tracks": [
+    "Drums",
+    "Bass"
+   ],
+   "vary": false
+  }
+ ],
+ "author": "Ableton Creative Assistant",
+ "license": "CC0-1.0",
+ "dependencies": {
+  "min_live_version": "11.0"
+ }
+}

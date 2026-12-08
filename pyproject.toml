@@ -1,0 +1,184 @@
+[project]
+name = "ableton-cadence"
+version = "0.1.0"
+description = "Cadence: a music production assistant for Ableton Live, over MCP"
+readme = "README.md"
+requires-python = ">=3.10"
+# Forked from ahujasid/ableton-mcp (MIT); upstream copyright is kept in LICENSE.
+authors = [
+    {name = "Jeferson Gomez (jefgmz)"},
+    {name = "Siddharth Ahuja (upstream ableton-mcp)"},
+]
+license = {text = "MIT"}
+keywords = ["ableton", "ableton-live", "mcp", "music-production", "midi", "claude"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Multimedia :: Sound/Audio :: MIDI",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+]
+dependencies = [
+    "mcp[cli]>=1.29.0,<2.0.0",
+    # The companion app serves these directly; floors are the first releases without known advisories.
+    "starlette>=1.3.1",
+    "uvicorn>=0.34.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/jefgmz/ableton-cadence"
+Documentation = "https://github.com/jefgmz/ableton-cadence/tree/main/docs/guide"
+Issues = "https://github.com/jefgmz/ableton-cadence/issues"
+Changelog = "https://github.com/jefgmz/ableton-cadence/blob/main/CHANGELOG.md"
+
+[project.scripts]
+cadence = "aca.mcp.server:main"
+cadence-install = "aca.integrations.ableton_remote_script.install:main"
+cadence-companion = "aca.companion.__main__:main"
+# Names from before 0.1, kept so existing configurations keep working
+ableton-creative-assistant = "aca.mcp.server:main"
+aca-install-remote-script = "aca.integrations.ableton_remote_script.install:main"
+aca-companion = "aca.companion.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"aca.integrations.ableton_remote_script.bundled" = ["remote_script_init.py"]
+"aca" = ["data/capabilities/*.json", "data/devices/*.json", "data/explanations.json", "data/styles/*.json", "data/patterns/*.json", "data/template_library/*/*.json", "data/coach/*.json"]
+"aca.companion" = ["static/*", "static/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Layer rules from docs/architecture/SYSTEM_ARCHITECTURE.md §5, checked by `lint-imports`.
+[tool.importlinter]
+root_package = "aca"
+
+[[tool.importlinter.contracts]]
+name = "Music theory is pure: it imports no other aca layer"
+type = "forbidden"
+source_modules = ["aca.theory"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.integrations"]
+
+[[tool.importlinter.contracts]]
+name = "Rhythm engine depends only on theory"
+type = "forbidden"
+source_modules = ["aca.rhythm"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.integrations", "aca.styles", "aca.operations"]
+
+[[tool.importlinter.contracts]]
+name = "Genre knowledge depends only on theory and rhythm"
+type = "forbidden"
+source_modules = ["aca.styles"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.integrations", "aca.operations"]
+
+[[tool.importlinter.contracts]]
+name = "Intent interpreter reads words, never the DAW"
+type = "forbidden"
+source_modules = ["aca.intent"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.integrations", "aca.operations"]
+
+[[tool.importlinter.contracts]]
+name = "Creative engine modules never see Live, the MCP layer or the operation engine"
+type = "forbidden"
+source_modules = ["aca.compose", "aca.arrange", "aca.validation", "aca.planner"]
+forbidden_modules = ["aca.mcp", "aca.integrations", "aca.operations", "aca.templates", "aca.devices", "aca.capabilities"]
+
+[[tool.importlinter.contracts]]
+name = "Arrangement depends only on contracts"
+type = "forbidden"
+source_modules = ["aca.arrange"]
+forbidden_modules = ["aca.compose", "aca.validation", "aca.planner", "aca.styles", "aca.intent", "aca.midi", "aca.rhythm"]
+
+[[tool.importlinter.contracts]]
+name = "Generation and validation do not depend on planning"
+type = "forbidden"
+source_modules = ["aca.compose", "aca.validation", "aca.styles", "aca.rhythm", "aca.theory", "aca.intent"]
+forbidden_modules = ["aca.planner"]
+
+[[tool.importlinter.contracts]]
+name = "MIDI pattern library depends only on theory"
+type = "forbidden"
+source_modules = ["aca.patterns"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.integrations", "aca.operations", "aca.devices", "aca.styles", "aca.compose", "aca.planner"]
+
+[[tool.importlinter.contracts]]
+name = "Template builder plans; it never talks to Live or the operation engine"
+type = "forbidden"
+source_modules = ["aca.templates"]
+forbidden_modules = ["aca.operations", "aca.capabilities", "aca.profile"]
+
+[[tool.importlinter.contracts]]
+name = "Coach and Project Doctor read context; they never change Live"
+type = "forbidden"
+source_modules = ["aca.coach", "aca.analysis"]
+forbidden_modules = ["aca.mcp", "aca.integrations", "aca.operations", "aca.templates", "aca.planner", "aca.profile"]
+
+[[tool.importlinter.contracts]]
+name = "Companion app is independent of the MCP transport"
+type = "forbidden"
+source_modules = ["aca.companion"]
+forbidden_modules = ["aca.mcp.server", "aca.mcp.tools", "aca.mcp.prompts", "aca.mcp.resources"]
+
+[[tool.importlinter.contracts]]
+name = "MIDI engine depends only on theory"
+type = "forbidden"
+source_modules = ["aca.midi"]
+forbidden_modules = ["aca.mcp", "aca.templates", "aca.integrations"]
+
+[[tool.importlinter.contracts]]
+name = "Musical code never sees Live or the MCP layer"
+type = "forbidden"
+source_modules = ["aca.templates"]
+forbidden_modules = ["aca.mcp", "aca.integrations"]
+
+[[tool.importlinter.contracts]]
+name = "Contracts are leaves: they import no other aca layer"
+type = "forbidden"
+source_modules = ["aca.contracts"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.theory", "aca.integrations"]
+
+[[tool.importlinter.contracts]]
+name = "Capability registry depends only on contracts"
+type = "forbidden"
+source_modules = ["aca.capabilities"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.theory", "aca.integrations"]
+
+[[tool.importlinter.contracts]]
+name = "Device registry depends only on contracts (adapters are injected)"
+type = "forbidden"
+source_modules = ["aca.devices"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.theory", "aca.integrations"]
+
+[[tool.importlinter.contracts]]
+name = "Operation engine makes no musical decisions and knows no MCP"
+type = "forbidden"
+source_modules = ["aca.operations"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.theory"]
+
+[[tool.importlinter.contracts]]
+name = "Analysis rules are pure: no Live, no MCP"
+type = "forbidden"
+source_modules = ["aca.analysis"]
+forbidden_modules = ["aca.mcp", "aca.integrations", "aca.operations"]
+
+[[tool.importlinter.contracts]]
+name = "Producer profile depends on nothing but paths"
+type = "forbidden"
+source_modules = ["aca.profile"]
+forbidden_modules = ["aca.mcp", "aca.integrations", "aca.operations", "aca.templates", "aca.midi", "aca.theory"]
+
+[[tool.importlinter.contracts]]
+name = "Integrations know nothing about music or MCP"
+type = "forbidden"
+source_modules = ["aca.integrations"]
+forbidden_modules = ["aca.mcp", "aca.midi", "aca.templates", "aca.theory"]

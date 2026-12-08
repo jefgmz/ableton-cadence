@@ -1,0 +1,154 @@
+{
+ "assumptions": [
+  "No tempo given: the style's typical tempo, adjusted for energy",
+  "No output type given: an 8-bar loop with the style's essential roles",
+  "Tempo 140 BPM from the style's range [60, 220]"
+ ],
+ "chords": [
+  "Gm7",
+  "Bbmaj7",
+  "C7",
+  "Fmaj7"
+ ],
+ "constraints": [
+  "Session View: one scene per section, one clip per track and section",
+  "Clips longer than 8 bars loop inside their section",
+  "Generated material is a draft until reviewed by ear"
+ ],
+ "explanations": [
+  {
+   "text": "Jazz: swung at 140 BPM in 4/4. Form: head solos.",
+   "topic": "style"
+  },
+  {
+   "text": "ii7 (G): predominant (movement), tension 0.6; IVmaj7 (A#): predominant (movement), tension 0.5; V7 (C): dominant (tension that wants to resolve), tension 0.9; Imaj7 (F): tonic (rest), tension 0.1 — resolves the previous dominant",
+   "topic": "harmony"
+  },
+  {
+   "text": "Kick sparse, snare none, hats quarter, swing 0.66.",
+   "topic": "groove"
+  },
+  {
+   "text": "Head (16 bars, energy 0.7)",
+   "topic": "arrangement"
+  }
+ ],
+ "key": "F major",
+ "production_notes": [
+  "Swing feel on ride and hats",
+  "Walking bass outlines chord tones",
+  "Comping leaves space for the soloist"
+ ],
+ "progression": [
+  "ii7",
+  "IVmaj7",
+  "V7",
+  "Imaj7"
+ ],
+ "sections": [
+  {
+   "bars": 16,
+   "energy": 0.7,
+   "name": "Head",
+   "roles": [
+    "drums",
+    "bass",
+    "keys",
+    "lead"
+   ]
+  }
+ ],
+ "style": "jazz",
+ "tempo_bpm": 140.0,
+ "time_signature": "4/4",
+ "title": "jazz head in F",
+ "tracks": [
+  {
+   "clips": {
+    "Head": {
+     "bars": 8,
+     "description": "drums: kick sparse, snare none, hats quarter, swing 61%",
+     "notes": 76
+    }
+   },
+   "name": "Drums",
+   "role": "drums",
+   "sound": [
+    "Dry Session Kit",
+    "Drum Rack"
+   ]
+  },
+  {
+   "clips": {
+    "Head": {
+     "bars": 8,
+     "description": "bass: walking over ii7 IVmaj7 V7 Imaj7, swing 61%",
+     "notes": 32
+    }
+   },
+   "name": "Bass",
+   "role": "bass",
+   "sound": [
+    "Upright Bass",
+    "Upright Close Bass",
+    "Drift"
+   ]
+  },
+  {
+   "clips": {
+    "Head": {
+     "bars": 8,
+     "description": "keys: broken over ii7 IVmaj7 V7 Imaj7, swing 61%",
+     "notes": 104
+    }
+   },
+   "name": "Keys",
+   "role": "keys",
+   "sound": [
+    "Grand Piano",
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow"
+   ]
+  },
+  {
+   "clips": {
+    "Head": {
+     "bars": 8,
+     "description": "lead: counter over ii7 IVmaj7 V7 Imaj7, swing 61%",
+     "notes": 19
+    }
+   },
+   "name": "Lead",
+   "role": "lead",
+   "sound": [
+    "Sax Lead",
+    "Basic Silk Horns",
+    "Drift"
+   ]
+  }
+ ],
+ "validation": {
+  "disclaimer": "Rule checks are necessary, not sufficient: they catch mistakes and convention breaks, they cannot hear. Treat the result as a draft until you have listened.",
+  "failures": 0,
+  "issues": [
+   {
+    "area": "harmony",
+    "detail": "ends on Imaj7 (T)",
+    "name": "loop turns around (ends away from the tonic)",
+    "status": "warn"
+   },
+   {
+    "area": "phrase",
+    "detail": "longest run 5",
+    "name": "no long repeated-note runs",
+    "section": "Head",
+    "status": "warn",
+    "track": "Lead"
+   }
+  ],
+  "passed": true,
+  "review_status": "draft",
+  "score": 0.976,
+  "warnings": 2
+ }
+}

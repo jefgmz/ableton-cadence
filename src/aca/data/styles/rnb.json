@@ -1,0 +1,118 @@
+{
+ "id": "rnb",
+ "name": "R&B",
+ "aliases": [
+  "r&b",
+  "rnb",
+  "rhythm and blues",
+  "neo soul"
+ ],
+ "tempo": {
+  "range": [
+   65,
+   100
+  ],
+  "typical": 82
+ },
+ "meter": [
+  4,
+  4
+ ],
+ "rhythm": {
+  "kick": "half_time",
+  "snare": "backbeat",
+  "hats": "sixteenth",
+  "swing": 0.25,
+  "feel": [
+   "swung",
+   "laid_back"
+  ]
+ },
+ "roles": {
+  "drums": {
+   "sound": [
+    "Late Nite Kit",
+    "808 Core Kit",
+    "Drum Rack"
+   ]
+  },
+  "bass": {
+   "sound": [
+    "Electric Basic Bass",
+    "Synth Pop Bass",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "root_fifth",
+   "octave": 1
+  },
+  "keys": {
+   "sound": [
+    "E-Piano Rhodish",
+    "E-Piano MKI Mellow",
+    "E-Piano MKI Mellow",
+    "Electric",
+    "Grand Piano"
+   ],
+   "style": "broken"
+  },
+  "pad": {
+   "sound": [
+    "Analog Soft Pad",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sustained"
+  },
+  "lead": {
+   "sound": [
+    "Sweet Lead",
+    "Drift",
+    "Analog",
+    "Wavetable",
+    "Operator"
+   ],
+   "style": "sparse"
+  }
+ },
+ "harmony": {
+  "style": "jazz",
+  "scales": [
+   "major",
+   "dorian"
+  ],
+  "extensions": "extended",
+  "bars_per_chord": 1
+ },
+ "arrangement": {
+  "form": "pop_song",
+  "section_bars": 8
+ },
+ "production": [
+  "Rich extended chords (9ths, 11ths)",
+  "Laid-back drums behind the beat",
+  "Vocal-first mix"
+ ],
+ "subgenres": {
+  "neo_soul": {
+   "name": "Neo-soul",
+   "tempo": {
+    "typical": 78,
+    "range": [
+     70,
+     90
+    ]
+   },
+   "rhythm": {
+    "swing": 0.4
+   },
+   "production": [
+    "Live-feel drums, Rhodes, upright or electric bass"
+   ]
+  }
+ }
+}

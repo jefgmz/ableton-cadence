@@ -1,0 +1,156 @@
+{
+  "name": "hiphop_boom_bap",
+  "genre": "hiphop",
+  "description": "Boom bap: swung drums, deep sustained bass, jazzy minor-seventh keys.",
+  "tempo": 90,
+  "time_signature": [
+    4,
+    4
+  ],
+  "key": "D",
+  "scale": "dorian",
+  "progression": "i7 IV7 i7 v7",
+  "bars_per_chord": 1,
+  "humanize": 0.3,
+  "seed": 5,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": 4
+    },
+    {
+      "name": "Verse",
+      "bars": 16
+    },
+    {
+      "name": "Hook",
+      "bars": 8
+    },
+    {
+      "name": "Verse 2",
+      "bars": 16
+    },
+    {
+      "name": "Hook 2",
+      "bars": 8
+    }
+  ],
+  "returns": [
+    {
+      "name": "Reverb",
+      "effects": [
+        {
+          "name": "Reverb",
+          "params": {
+            "Dry/Wet": "100%"
+          }
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Drums",
+      "color_index": 69,
+      "instrument": {
+        "category": [
+          "drums",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Boom Bap Kit",
+          "Street Mind Kit"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Drum Buss"
+        },
+        {
+          "candidates": [
+            "Vinyl Distortion",
+            "Saturator"
+          ]
+        }
+      ],
+      "mixer": {
+        "volume": 0.82
+      },
+      "part": {
+        "kind": "drums",
+        "pattern": "boom_bap"
+      },
+      "sections": {
+        "Intro": null,
+        "Hook": {
+          "pattern": "boom_bap",
+          "fill": true
+        }
+      }
+    },
+    {
+      "name": "Bass",
+      "color_index": 13,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "Hip-Hop Sub Bass",
+          "Upright Bass",
+          "Operator"
+        ]
+      },
+      "mixer": {
+        "volume": 0.8
+      },
+      "part": {
+        "kind": "bass",
+        "style": "root_fifth"
+      },
+      "sections": {
+        "Intro": null
+      }
+    },
+    {
+      "name": "Keys",
+      "color_index": 26,
+      "instrument": {
+        "category": [
+          "sounds",
+          "instruments",
+          "user_library",
+          "packs"
+        ],
+        "candidates": [
+          "E-Piano Rhodish",
+          "E-Piano MKI Mellow",
+          "Electric"
+        ]
+      },
+      "effects": [
+        {
+          "candidates": [
+            "Vinyl Distortion",
+            "Redux"
+          ]
+        }
+      ],
+      "mixer": {
+        "volume": 0.66,
+        "sends": {
+          "Reverb": 0.2
+        }
+      },
+      "part": {
+        "kind": "chords",
+        "style": "broken",
+        "center": 60
+      }
+    }
+  ]
+}
