@@ -47,7 +47,9 @@ Read [CLAUDE.md](CLAUDE.md) (it is the contributor guide for people and for codi
 
 ## Pull requests
 
-Keep them focused, explain *why* in the description, add tests for behaviour, and update the docs a change
+`main` is protected: a pull request merges only when CI passes on macOS, Windows and Linux (tests, pyright
+strict, layer rules, the Remote Script's Python 3.7 check). Dependabot opens weekly update PRs and CodeQL scans
+every change for security issues. Keep pull requests focused, explain *why* in the description, add tests for behaviour, and update the docs a change
 touches. By contributing you agree your work is released under the [MIT License](LICENSE).
 
 ## Conduct

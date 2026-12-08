@@ -1,0 +1,23 @@
+# Weekly update pull requests for Python dependencies (pyproject.toml + uv.lock) and GitHub Actions.
+# Security updates arrive as soon as an advisory is published. CI runs on every pull request.
+version: 2
+updates:
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      python-dependencies:
+        patterns: ["*"]
+  - package-ecosystem: "pip"            # the optional audio package has a pyproject.toml but no lock file
+    directory: "/packages/aca-audio"
+    schedule:
+      interval: "monthly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions:
+        patterns: ["*"]
