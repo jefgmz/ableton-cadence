@@ -7,6 +7,11 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # MCP SDK 2.x changes the server API: the migration is planned work (ROADMAP phase 1c, client
+      # matrix on Claude Desktop and Claude Code), not an automatic bump. Minor and patch updates still come.
+      - dependency-name: "mcp"
+        update-types: ["version-update:semver-major"]
     groups:
       python-dependencies:
         patterns: ["*"]
