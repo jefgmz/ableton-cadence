@@ -10,8 +10,9 @@ updates:
     ignore:
       # MCP SDK 2.x changes the server API: the migration is planned work (ROADMAP phase 1c, client
       # matrix on Claude Desktop and Claude Code), not an automatic bump. Minor and patch updates still come.
+      # A version range, not an update type: widening "<2.0" to "<3.0" is not seen as a major bump.
       - dependency-name: "mcp*"            # matches mcp and mcp[cli]
-        update-types: ["version-update:semver-major"]
+        versions: [">=2.0.0"]
     groups:
       python-dependencies:
         patterns: ["*"]
