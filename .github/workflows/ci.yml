@@ -23,6 +23,10 @@ jobs:
       matrix:
         os: [macos-latest, windows-latest, ubuntu-latest]
         python: ["3.10", "3.13"]
+        exclude:
+          # macOS runners queue for a long time on the free tier; Python 3.10 is still tested on Linux and Windows.
+          - os: macos-latest
+            python: "3.10"
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
