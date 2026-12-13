@@ -497,3 +497,12 @@ def test_every_style_with_a_drum_kit_track_asks_first_for_a_kit_that_has_a_kick(
                 pads = drum_map.layout(first)
                 if pads is not None:
                     assert "kick" not in drum_map.fit(pads, ["kick"]).missing, (text, first)
+
+
+def test_two_subgenres_of_one_family_make_a_hybrid_but_a_family_word_does_not():
+    plan, prof, _ = plan_from_text("un loop hibrido entre cumbia y vallenato", seed=1)
+    assert plan.genre_profile == "latin/cumbia+latin/vallenato"
+    voices = {p["voice"] for p in prof["rhythm"]["percussion"]}
+    assert {"guiro_short", "conga_open", "guiro_long", "bongo_high"} <= voices      # both styles' percussion
+    plan, _, _ = plan_from_text("lofi hip hop beat with rhodes", seed=1)
+    assert "+" not in plan.genre_profile

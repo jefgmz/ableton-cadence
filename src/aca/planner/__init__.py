@@ -105,7 +105,7 @@ def resolve_profile(intent: CreativeIntent, styles: StyleLibrary) -> Tuple[Profi
         text = (intent.text or "").lower()
         if intent.subgenre and "fusion" in intent.subgenre:
             text = text.replace("fusion", "")              # "reggae fusion" names the subgenre, it doesn't ask for a 50/50 blend
-        weight = 0.5 if re.search(r"meets|fusion|x |\+|con |with", text) else 0.35
+        weight = 0.5 if re.search(r"meets|fusion|hybrid|h[ií]brid|mezcla|mix|x |\+|con |with", text) else 0.35
         profile = blend(profile, other, weight)
         notes.append("Hybrid: %s keeps its groove, %s colors harmony and instruments (weight %.2f)" % (
             profile["hybrid_of"][0], other["id"], weight))

@@ -532,6 +532,107 @@
     "Requinto (lead guitar) arpeggios carry the song; the bass anticipates every change",
     "The güira never stops; the bongó switches to the bell in the mambo (the hook)"
    ]
+  },
+  "vallenato": {
+   "name": "Vallenato",
+   "aliases": [
+    "vallenato paseo",
+    "paseo vallenato",
+    "paseo"
+   ],
+   "tempo": {
+    "typical": 100,
+    "range": [
+     85,
+     120
+    ]
+   },
+   "rhythm": {
+    "kick": "half_note",
+    "snare": "none",
+    "hats": "none",
+    "swing": 0.05,
+    "feel": [
+     "lilting",
+     "in two"
+    ],
+    "percussion": [
+     {
+      "voice": "guiro_long",
+      "steps": "x...x...x...x..."
+     },
+     {
+      "voice": "guiro_short",
+      "steps": "..xx..xx..xx..xx"
+     },
+     {
+      "voice": "bongo_high",
+      "steps": "x..x..x.x..x..x."
+     },
+     {
+      "voice": "bongo_low",
+      "steps": "....x.......x..."
+     }
+    ]
+   },
+   "harmony": {
+    "style": "three_chord",
+    "scales": [
+     "major",
+     "minor"
+    ],
+    "extensions": "triads"
+   },
+   "roles": {
+    "drums": {
+     "sound": [
+      "808 Core Kit",
+      "909 Core Kit",
+      "Drum Rack"
+     ]
+    },
+    "percussion": {
+     "sound": [
+      "Percussion Core Kit",
+      "Drum Rack"
+     ]
+    },
+    "bass": {
+     "style": "anticipated",
+     "sound": [
+      "Upright Bass",
+      "Drift",
+      "Analog",
+      "Operator"
+     ]
+    },
+    "chords": {
+     "style": "broken",
+     "sound": [
+      "Nylon Basic Guitar",
+      "Clean Basic Guitar",
+      "Grand Piano"
+     ]
+    },
+    "lead": {
+     "style": "hook",
+     "sound": [
+      "Accordion",
+      "Basic Silk Horns",
+      "Drift",
+      "Analog"
+     ]
+    }
+   },
+   "arrangement": {
+    "form": "verse_hook",
+    "section_bars": 8
+   },
+   "production": [
+    "The accordion leads: it states the melody and answers the voice between phrases",
+    "Caja and guacharaca carry the paseo: long scrape on the beat, short ones between, felt in two",
+    "The bass anticipates the changes; keep it round and under the accordion"
+   ]
   }
  }
 }

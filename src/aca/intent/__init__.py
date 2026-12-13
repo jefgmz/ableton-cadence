@@ -192,7 +192,8 @@ def interpret(text: str, styles: Optional[StyleLibrary] = None, seed: Optional[i
         if same and intent.subgenre is None:
             intent.subgenre = same[1]
             rest = [h for h in rest if h != same]
-        rest = [h for h in rest if h[0] != intent.genre]            # "lofi hip hop": the family is implied
+        # "lofi hip hop": the family is implied. Two subgenres of one family ("cumbia y vallenato") are a hybrid.
+        rest = [h for h in rest if h[0] != intent.genre or (h[1] and intent.subgenre and h[1] != intent.subgenre)]
         result.inferred["genre"] = "/".join(x for x in (intent.genre, intent.subgenre) if x)
         intent.secondary_genres = [("%s/%s" % h) if h[1] else h[0] for h in rest]
     m = re.search(r"(?:genre|genero|style|estilo)\s*[:=]\s*([a-z][a-z \-]+)", t)
