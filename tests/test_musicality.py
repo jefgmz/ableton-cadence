@@ -485,3 +485,15 @@ def test_a_kit_without_a_rim_still_plays_the_one_drop_on_its_snare():
     m = drum_map.fit(drum_map.layout("Selectah Kit") or [], ["hat_closed", "rim", "kick", "snare"])
     assert not m.missing and m.pads["kick"] == "Kick"
     assert "snare" in m.pads["rim"].lower() and m.notes["rim"] != m.notes["snare"]
+
+
+def test_every_style_with_a_drum_kit_track_asks_first_for_a_kit_that_has_a_kick():
+    """The cumbia style once asked for the Percussion Core Kit, which has no kick: the bombo vanished."""
+    for text in NEW_STYLES + ["roots reggae song", "deep house loop", "pop song"]:
+        plan, _, _ = plan_from_text(text, seed=1)
+        for t in plan.tracks:
+            if t.role == "drums":
+                first = t.instrument.preferred[0]
+                pads = drum_map.layout(first)
+                if pads is not None:
+                    assert "kick" not in drum_map.fit(pads, ["kick"]).missing, (text, first)
