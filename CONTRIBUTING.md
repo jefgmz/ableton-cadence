@@ -53,6 +53,15 @@ opens weekly update PRs and CodeQL scans every change for security issues. Keep 
 *why* in the description, add tests for behaviour, and update the docs a change touches. By contributing you
 agree your work is released under the [MIT License](LICENSE).
 
+## Releasing (maintainers)
+
+1. Update the version in `pyproject.toml` and in both places in `server.json`, and add the release to
+   `CHANGELOG.md`.
+2. Run `./scripts/check.sh`, commit, then tag and push: `git tag v0.1.1 && git push origin v0.1.1`.
+3. The Release workflow tests and builds the package, publishes it to PyPI (Trusted Publishing, no stored
+   token) and then publishes `server.json` to the official MCP Registry with GitHub OIDC. A published version
+   cannot be changed: fix mistakes with a new version.
+
 ## Conduct
 
 Be kind and constructive. Harassment or discrimination of any kind is not welcome; maintainers may remove

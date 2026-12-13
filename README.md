@@ -1,9 +1,12 @@
 # Cadence — a music production assistant for Ableton Live
 
+<!-- mcp-name: io.github.jefgmz/ableton-cadence -->
+
 [![CI](https://github.com/jefgmz/ableton-cadence/actions/workflows/ci.yml/badge.svg)](https://github.com/jefgmz/ableton-cadence/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/ableton-cadence)](https://pypi.org/project/ableton-cadence/)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.13-blue)
 ![Ableton Live](https://img.shields.io/badge/Ableton%20Live-11.3%20verified-black)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jefgmz/ableton-cadence/blob/main/LICENSE)
 
 Describe what you want in plain words, in English or Spanish. Cadence plans it, shows you the plan, and builds it
 in Ableton Live after you approve. Every step is read back from Live, and every change can be undone.
@@ -18,9 +21,9 @@ in Ableton Live after you approve. Every step is read back from Live, and every 
 Cadence is an [MCP](https://modelcontextprotocol.io) server for Claude (Claude Desktop or Claude Code). It comes
 with a small Remote Script that runs inside Live.
 
-**Guides:** English: [Install](docs/guide/en/INSTALL.md) · [Use](docs/guide/en/USAGE.md) ·
-[Configure](docs/guide/en/CONFIGURATION.md) &nbsp;|&nbsp; Español: [Instalación](docs/guide/es/INSTALACION.md) ·
-[Uso](docs/guide/es/USO.md) · [Configuración](docs/guide/es/CONFIGURACION.md)
+**Guides:** English: [Install](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/en/INSTALL.md) · [Use](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/en/USAGE.md) ·
+[Configure](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/en/CONFIGURATION.md) &nbsp;|&nbsp; Español: [Instalación](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/es/INSTALACION.md) ·
+[Uso](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/es/USO.md) · [Configuración](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/es/CONFIGURACION.md)
 
 > **Status: public beta (0.1).** Verified on **Ableton Live 11.3.22 Suite, macOS**. Live 12, Windows and the
 > Intro/Standard editions are expected to work but are not verified yet; reports are welcome. Generated music is
@@ -69,7 +72,7 @@ flowchart LR
 You need Ableton Live 11 or 12, Claude Desktop or Claude Code, and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-uvx --from git+https://github.com/jefgmz/ableton-cadence cadence-install     # copies the Remote Script into Live
+uvx --from ableton-cadence cadence-install     # copies the Remote Script into Live
 ```
 
 Then:
@@ -78,14 +81,14 @@ Then:
 3. Connect Claude:
 
 ```bash
-claude mcp add cadence -- uvx --from git+https://github.com/jefgmz/ableton-cadence cadence --profile standard
+claude mcp add cadence -- uvx --from ableton-cadence cadence --profile standard
 ```
 
-For Claude Desktop, updating, configuration and troubleshooting, see the [install guide](docs/guide/en/INSTALL.md)
-([en español](docs/guide/es/INSTALACION.md)). Check everything with:
+For Claude Desktop, updating, configuration and troubleshooting, see the [install guide](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/en/INSTALL.md)
+([en español](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/es/INSTALACION.md)). Check everything with:
 
 ```bash
-uvx --from git+https://github.com/jefgmz/ableton-cadence cadence --check
+uvx --from ableton-cadence cadence --check
 ```
 
 ## Try it
@@ -96,7 +99,7 @@ uvx --from git+https://github.com/jefgmz/ableton-cadence cadence --check
 - *"Write an organ bubble on a new track for all my scenes."*
 - *"Review my project."*
 
-More in the [usage guide](docs/guide/en/USAGE.md) ([en español](docs/guide/es/USO.md)).
+More in the [usage guide](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/en/USAGE.md) ([en español](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/es/USO.md)).
 
 ## Engineering
 
@@ -104,11 +107,11 @@ What makes it reliable, for the curious:
 
 - **Typed, layered architecture.** Pydantic v2 contracts and pyright in strict mode. 20 import-linter contracts
   keep layers apart: music theory never imports Live, and the operation engine makes no musical decisions.
-  See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/architecture/](docs/architecture/SYSTEM_ARCHITECTURE.md).
+  See [docs/ARCHITECTURE.md](https://github.com/jefgmz/ableton-cadence/blob/main/docs/ARCHITECTURE.md) and [docs/architecture/](https://github.com/jefgmz/ableton-cadence/blob/main/docs/architecture/SYSTEM_ARCHITECTURE.md).
 - **Operation engine.** Plans with approval tokens and modes (guided, copilot, autopilot), read-back verification
   of every step, compensating rollback, undo, and a 30-day local journal.
 - **Capability detection.** The Remote Script reports Live's version and which APIs exist, and tools adapt to it.
-  Nothing claims support that hasn't been verified on that target ([LIVE_API_NOTES](docs/LIVE_API_NOTES.md)).
+  Nothing claims support that hasn't been verified on that target ([LIVE_API_NOTES](https://github.com/jefgmz/ableton-cadence/blob/main/docs/LIVE_API_NOTES.md)).
 - **Musical engine.** Functional-harmony grammars, whole-progression voice leading (dynamic programming),
   swing as a time warp, euclidean and written percussion, and drum voices fitted to real kits. Rule-based
   validation is labelled *necessary, not sufficient*.
@@ -116,7 +119,7 @@ What makes it reliable, for the curious:
   Byte-for-byte MIDI fixtures and a live suite for a dedicated test set. CI runs on macOS, Windows and Linux.
 - **Remote Script** stays Python 3.7-compatible (Live 11 embeds 3.7), is token-authenticated, and listens on
   loopback only.
-- **Decisions are written down:** [docs/DECISIONS.md](docs/DECISIONS.md) records 30 decisions, each with what was
+- **Decisions are written down:** [docs/DECISIONS.md](https://github.com/jefgmz/ableton-cadence/blob/main/docs/DECISIONS.md) records 30 decisions, each with what was
   observed in Live and why.
 
 ## Privacy and security
@@ -124,13 +127,13 @@ What makes it reliable, for the curious:
 No telemetry, no analytics, and no network calls of its own. The Remote Script listens on 127.0.0.1 only and
 refuses any request without the bridge token the installer writes. The companion app also binds to 127.0.0.1 and
 needs a per-launch key. Your MCP client may send tool results to its model provider; that part is governed by the
-client. To report a vulnerability, see [SECURITY.md](SECURITY.md).
+client. To report a vulnerability, see [SECURITY.md](https://github.com/jefgmz/ableton-cadence/blob/main/SECURITY.md).
 
 ## Contributing
 
 Testing on Live 12, Windows or other editions, listening to the generated parts, adding styles, patterns and kit
-layouts, and improving the docs are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed
-in [CHANGELOG.md](CHANGELOG.md).
+layouts, and improving the docs are all welcome. Start with [CONTRIBUTING.md](https://github.com/jefgmz/ableton-cadence/blob/main/CONTRIBUTING.md). Changes are listed
+in [CHANGELOG.md](https://github.com/jefgmz/ableton-cadence/blob/main/CHANGELOG.md).
 
 ```bash
 git clone https://github.com/jefgmz/ableton-cadence.git && cd ableton-cadence
@@ -143,5 +146,5 @@ uv sync
 Created and maintained by [Jeferson Gomez (@jefgmz)](https://github.com/jefgmz).
 
 It started from [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) by Siddharth Ahuja (MIT), whose
-Remote Script bridge was the starting point. MIT licensed: see [LICENSE](LICENSE). Not affiliated with or endorsed
+Remote Script bridge was the starting point. MIT licensed: see [LICENSE](https://github.com/jefgmz/ableton-cadence/blob/main/LICENSE). Not affiliated with or endorsed
 by Ableton. "Ableton" and "Live" are trademarks of Ableton AG.

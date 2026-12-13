@@ -1,0 +1,88 @@
+# Release: push a tag like v0.1.0 whose number matches pyproject.toml and server.json.
+# 1. builds and tests the package, 2. publishes it to PyPI with Trusted Publishing (no API token stored),
+# 3. publishes server.json to the official MCP Registry, authenticated with GitHub OIDC.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+env:
+  MCP_PUBLISHER_VERSION: v1.8.1   # pinned on purpose; bump deliberately (registry docs, github-actions guide)
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+      - name: Tag, pyproject and server.json agree on the version
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          py=$(uv run --no-project python -c "import tomllib;print(tomllib.load(open('pyproject.toml','rb'))['project']['version'])")
+          sj=$(python3 -c "import json;d=json.load(open('server.json'));print(d['version'], d['packages'][0]['version'])")
+          echo "tag=$tag pyproject=$py server.json=$sj"
+          [ "$tag" = "$py" ] && [ "$sj" = "$tag $tag" ]
+      - name: README carries the registry ownership marker
+        run: |
+          grep -q "mcp-name: io.github.jefgmz/ableton-cadence" README.md
+      - name: Tests
+        run: uv run --with pytest --with numpy pytest -q
+      - name: Build
+        run: uv build
+      - name: Check the distribution
+        run: uvx twine check dist/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  pypi:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/ableton-cadence/
+    permissions:
+      id-token: write          # Trusted Publishing: PyPI trusts this workflow, no password or token
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  mcp-registry:
+    needs: pypi
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write          # GitHub OIDC login to the MCP Registry for io.github.jefgmz/*
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          os=$(uname -s | tr '[:upper:]' '[:lower:]')
+          arch=$(uname -m); [ "$arch" = "x86_64" ] && arch=amd64; [ "$arch" = "aarch64" ] && arch=arm64
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error -o "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error -o "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+      - name: Log in to the MCP Registry
+        run: ./mcp-publisher login github-oidc
+      - name: Publish server.json
+        run: ./mcp-publisher publish

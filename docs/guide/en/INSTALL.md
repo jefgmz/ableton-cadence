@@ -26,15 +26,17 @@ your edition has and tells you when it has to substitute a sound.
 ## 1. Check that it runs
 
 ```bash
-uvx --from git+https://github.com/jefgmz/ableton-cadence cadence --version
+uvx --from ableton-cadence cadence --version
 ```
 
-The first run downloads the code into uv's cache, which can take a minute.
+The first run downloads Cadence from PyPI into uv's cache, which can take a minute. To try the latest unreleased
+code instead, replace `--from ableton-cadence` with `--from git+https://github.com/jefgmz/ableton-cadence` in
+every command on this page.
 
 ## 2. Put the Remote Script into Live
 
 ```bash
-uvx --from git+https://github.com/jefgmz/ableton-cadence cadence-install
+uvx --from ableton-cadence cadence-install
 ```
 
 This copies the script into your User Library's `Remote Scripts` folder, found from Live's
@@ -60,8 +62,7 @@ Open the configuration from **Claude → Settings → Developer → Edit Config*
   "mcpServers": {
     "Cadence": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/jefgmz/ableton-cadence",
-               "cadence", "--profile", "standard"]
+      "args": ["--from", "ableton-cadence", "cadence", "--profile", "standard"]
     }
   }
 }
@@ -76,7 +77,7 @@ Open the configuration from **Claude → Settings → Developer → Edit Config*
 ### Claude Code
 
 ```bash
-claude mcp add cadence -- uvx --from git+https://github.com/jefgmz/ableton-cadence cadence --profile standard
+claude mcp add cadence -- uvx --from ableton-cadence cadence --profile standard
 ```
 
 The Code tab of the Claude desktop app uses the servers configured in Claude Desktop.
@@ -84,7 +85,7 @@ The Code tab of the Claude desktop app uses the servers configured in Claude Des
 ## 4. Verify
 
 ```bash
-uvx --from git+https://github.com/jefgmz/ableton-cadence cadence --check
+uvx --from ableton-cadence cadence --check
 ```
 
 The output shows:
@@ -116,7 +117,7 @@ sounds, folders, environment variables) is in [CONFIGURATION.md](CONFIGURATION.m
   `--with "aca-audio @ git+https://github.com/jefgmz/ableton-cadence#subdirectory=packages/aca-audio"`
   after `uvx`. Without it, Cadence says plainly that it can't analyse audio.
 - **Companion app (beta)**: a local window for setup, templates and your studio profile.
-  Start it with `uvx --from git+https://github.com/jefgmz/ableton-cadence cadence-companion`.
+  Start it with `uvx --from ableton-cadence cadence-companion`.
 
 ## From a clone (for development)
 
@@ -135,7 +136,7 @@ In Claude Desktop, use `"command": "uv"` and
 ## Updating
 
 ```bash
-uvx --refresh --from git+https://github.com/jefgmz/ableton-cadence cadence-install
+uvx --refresh --from ableton-cadence cadence-install
 ```
 
 Then restart Live, and restart Claude Desktop (Cmd+Q). If `--check` or `get_session_status` says

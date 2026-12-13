@@ -1,0 +1,48 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jefgmz/ableton-cadence",
+  "title": "Cadence for Ableton Live",
+  "description": "Describe a track in words; get a verified, undoable Ableton Live session with voice-led parts.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/jefgmz/ableton-cadence",
+  "repository": {
+    "url": "https://github.com/jefgmz/ableton-cadence",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "ableton-cadence",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--profile",
+          "description": "Which tools to offer: essentials (18), standard (33, recommended) or full (49)",
+          "choices": ["essentials", "standard", "full"],
+          "default": "standard",
+          "isRequired": false
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "ACA_LIVE_HOST",
+          "description": "Where Ableton Live runs (the Remote Script listens on 127.0.0.1 by default)",
+          "default": "127.0.0.1",
+          "isRequired": false
+        },
+        {
+          "name": "ACA_DATA_DIR",
+          "description": "Folder for your profile, templates and journal (defaults to the OS's app data folder)",
+          "format": "filepath",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

@@ -91,7 +91,7 @@ Ejemplo de entrada en Claude Desktop con menos herramientas:
 ```json
 "Cadence": {
   "command": "uvx",
-  "args": ["--from", "git+https://github.com/jefgmz/ableton-cadence", "cadence"],
+  "args": ["--from", "ableton-cadence", "cadence"],
   "env": {"ACA_TOOL_PROFILE": "essentials"}
 }
 ```

@@ -86,7 +86,7 @@ can't hear. Everything generated is marked as a draft: listen, keep what works, 
 ## Companion app (beta)
 
 ```bash
-uvx --from git+https://github.com/jefgmz/ableton-cadence cadence-companion
+uvx --from ableton-cadence cadence-companion
 ```
 
 It opens in your browser and offers:

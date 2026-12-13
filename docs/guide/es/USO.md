@@ -89,7 +89,7 @@ que funciona y cambia lo demás.
 ## App companion (beta)
 
 ```bash
-uvx --from git+https://github.com/jefgmz/ableton-cadence cadence-companion
+uvx --from ableton-cadence cadence-companion
 ```
 
 Se abre en tu navegador y ofrece:

@@ -4,6 +4,8 @@
 
 Verified on Ableton Live 11.3.22 Suite, macOS, with Claude Desktop and Claude Code.
 
+- **Install from PyPI**: `uvx --from ableton-cadence cadence`; listed in the official MCP Registry as
+  `io.github.jefgmz/ableton-cadence`.
 - **Names**: the package is `ableton-cadence` and the commands are `cadence`, `cadence-install` and
   `cadence-companion`. The earlier names (`ableton-creative-assistant`, `aca-install-remote-script`,
   `aca-companion`) still work. The Live control surface keeps its name, AbletonCreativeAssistant.
