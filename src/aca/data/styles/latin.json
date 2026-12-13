@@ -494,7 +494,8 @@
    "roles": {
     "drums": {
      "sound": [
-      "Percussion Core Kit",
+      "808 Core Kit",
+      "909 Core Kit",
       "Drum Rack"
      ]
     },
