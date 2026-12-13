@@ -7,6 +7,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.13-blue)
 ![Ableton Live](https://img.shields.io/badge/Ableton%20Live-11.3%20verified-black)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jefgmz/ableton-cadence/blob/main/LICENSE)
+[![jefgmz/ableton-cadence MCP server](https://glama.ai/mcp/servers/jefgmz/ableton-cadence/badges/score.svg)](https://glama.ai/mcp/servers/jefgmz/ableton-cadence)
 
 Describe what you want in plain words, in English or Spanish. Cadence plans it, shows you the plan, and builds it
 in Ableton Live after you approve. Every step is read back from Live, and every change can be undone.
@@ -104,6 +105,12 @@ uvx --from ableton-cadence cadence --check
 - *"Review my project."*
 
 More in the [usage guide](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/en/USAGE.md) ([en español](https://github.com/jefgmz/ableton-cadence/blob/main/docs/guide/es/USO.md)).
+
+## Try the tools online
+
+Cadence is listed on [Glama](https://glama.ai/mcp/servers/jefgmz/ableton-cadence), where you can browse its tools
+and their quality score, and inspect them with the [MCP Inspector](https://glama.ai/mcp/inspector) before
+installing. Building in Live still needs Live and the Remote Script on your own machine.
 
 ## Engineering
 
