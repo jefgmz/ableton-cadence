@@ -54,7 +54,8 @@ WORD_STYLES: Dict[str, Dict[str, str]] = {
 WORD_ALIASES = {"organo": "organ", "guitarra": "guitar", "vientos": "horns", "metales": "brass", "flauta": "flute",
                 "teclado": "keys", "e-piano": "rhodes", "epiano": "rhodes"}
 WORD_NAMES = {"organo": "Organ", "guitarra": "Guitar", "epiano": "E-Piano", "e-piano": "E-Piano", "808": "808"}
-NATIVE_FLOOR = {"drums": ["Drum Rack"], "percussion": ["Drum Rack"], "bass": ["Operator", "Analog"],
+NATIVE_FLOOR = {"drums": ["808 Core Kit", "909 Core Kit", "Drum Rack"],
+                "percussion": ["Percussion Core Kit", "Drum Rack"], "bass": ["Operator", "Analog"],
                 "chords": ["Electric", "Analog"], "keys": ["Electric", "Grand Piano"], "pad": ["Wavetable", "Analog"],
                 "lead": ["Analog", "Wavetable"], "arp": ["Wavetable", "Operator"], "fx": ["Wavetable"]}
 ROLE_EFFECTS: Dict[str, List[Tuple[str, List[str]]]] = {
@@ -129,7 +130,25 @@ def choose_roles(profile: Profile, intent: CreativeIntent) -> List[str]:
         if len(harmony) > 1:
             kept.remove(harmony[1])
         roles = kept or roles
+    if intent.percussion == "rich" and "percussion" not in roles and intent.output in (None, "loop", "song", "section", "drums"):
+        roles.append("percussion")
+    if intent.percussion == "minimal":
+        roles = [r for r in roles if r != "percussion"]
+    asked_lead = any(w in INSTRUMENTS["lead"] for w in intent.instrumentation)
+    if "bass" in intent.emphasis and not asked_lead and intent.output != "melody":
+        roles = [r for r in roles if r != "lead"]      # the bass carries the melody: no second lead competing
     return sorted(dict.fromkeys(roles), key=ROLE_ORDER.index)
+
+
+# Extra layers when more percussion is asked for and the style has none of its own: a hand-drum pulse, a repeater
+# answering it, a shaker and a tambourine on the backbeat (written in the spirit of nyabinghi and roots percussion).
+RICH_PERCUSSION: List[Dict[str, Any]] = [
+    {"voice": "conga_low", "steps": "x.......x......."},
+    {"voice": "bongo_high", "steps": "..x...x.x.x...x."},
+    {"voice": "conga_open", "steps": "......x.......x."},
+    {"voice": "shaker", "steps": "xoxoxoxoxoxoxoxo"},
+    {"voice": "tambourine", "steps": "....x.......x..."},
+]
 
 
 def _family(profile: Profile) -> str:
@@ -178,6 +197,9 @@ def _device(role: str, profile: Profile, intent: CreativeIntent, word: Optional[
     preferred += [s for s in spec.get("sound", []) if s not in preferred]
     preferred += [s for s in NATIVE_FLOOR.get(role, []) if s not in preferred]
     kind = "drum_kit" if role in ("drums", "percussion") else "instrument"
+    if kind == "drum_kit" and "Drum Rack" in preferred:
+        # An empty Drum Rack makes no sound: it is the last resort, after every kit that has sounds in it.
+        preferred = [p for p in preferred if p != "Drum Rack"] + ["Drum Rack"]
     return DeviceRequirement(role=role, kind=kind, character=list(intent.mood), preferred=preferred)
 
 
@@ -215,7 +237,13 @@ def plan_from_intent(intent: CreativeIntent, styles: Optional[StyleLibrary] = No
     if intent.extensions:                                  # the producer's words win over the style's default
         ctx = replace(ctx, extensions=intent.extensions)
     roles = choose_roles(profile, intent)
-    ctx = replace(ctx, roles=tuple(roles))
+    ctx = replace(ctx, roles=tuple(roles), emphasis=tuple(intent.emphasis), deep_bass=intent.deep_bass)
+    if intent.percussion == "rich":
+        have = {str(p["voice"]) for p in list(profile["rhythm"].get("percussion", [])) + list(ctx.rhythm.get("percussion", []))}
+        extra = [p for p in RICH_PERCUSSION if p["voice"] not in have]
+        ctx = replace(ctx, rhythm={**ctx.rhythm, "percussion": list(profile["rhythm"].get("percussion", [])) + extra})
+    elif intent.percussion == "minimal":
+        ctx = replace(ctx, rhythm={**ctx.rhythm, "percussion": [], "open_hat_offbeat": False})
     unit = int(profile["arrangement"].get("section_bars", 8))
     output = intent.output or "loop"
     kinds = [s.name for s in intent.sections] or None
@@ -333,6 +361,17 @@ def plan_from_text(text: str, styles: Optional[StyleLibrary] = None, seed: Optio
 
 # ── DAW-neutral build spec ───────────────────────────────────────────────
 
+def _volume(role: str, intent: CreativeIntent) -> float:
+    """Mixer level per role; a part the producer wants in front comes up, the harmony steps back."""
+    level = VOLUMES.get(role, 0.6)
+    if "bass" in intent.emphasis:
+        if role == "bass":
+            return 0.9
+        if role in ("chords", "keys", "pad", "lead", "arp"):
+            return round(level * 0.88, 2)
+    return level
+
+
 def to_build_spec(plan: ProductionPlan, include_effects: bool = True) -> Dict[str, Any]:
     """A template-engine spec (notes parts per section), so the existing verified build path applies."""
     tracks: List[Dict[str, Any]] = []
@@ -347,7 +386,7 @@ def to_build_spec(plan: ProductionPlan, include_effects: bool = True) -> Dict[st
         entry: Dict[str, Any] = {
             "name": track.name, "type": "midi", "color_index": 1 + i * 7 % 60,
             "instrument": {"category": category, "candidates": track.instrument.preferred},
-            "mixer": {"volume": VOLUMES.get(track.role, 0.6)},
+            "mixer": {"volume": _volume(track.role, plan.intent)},
             "part": {"kind": "notes"}, "sections": by_section,
         }
         sends = SENDS.get(track.role)

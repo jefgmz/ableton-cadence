@@ -506,3 +506,45 @@ def test_two_subgenres_of_one_family_make_a_hybrid_but_a_family_word_does_not():
     assert {"guiro_short", "conga_open", "guiro_long", "bongo_high"} <= voices      # both styles' percussion
     plan, _, _ = plan_from_text("lofi hip hop beat with rhodes", seed=1)
     assert "+" not in plan.genre_profile
+
+
+# ── a bass that leads, and how much percussion ───────────────────────────
+
+def test_words_ask_for_a_deep_leading_bass_and_an_amount_of_percussion():
+    from aca.intent import interpret
+    rich = interpret("loop de reggae con un bajo profundo y una línea de bajo protagonista, con más percusiones").intent
+    assert rich.deep_bass and rich.emphasis == ["bass"] and rich.percussion == "rich"
+    lean = interpret("a reggae loop with a leading bass and minimal percussion").intent
+    assert lean.emphasis == ["bass"] and not lean.deep_bass and lean.percussion == "minimal"
+
+
+def test_a_leading_bass_sings_low_and_the_band_leaves_room():
+    plan, _, ctx = plan_from_text("loop de reggae one drop en La menor con bajo profundo y bajo protagonista, poca percusion",
+                                  seed=3)
+    roles = [t.role for t in plan.tracks]
+    assert "lead" not in roles and "percussion" not in roles                 # the bass carries the melody
+    bass = next(t for t in plan.tracks if t.role == "bass")
+    notes = next(iter(bass.patterns.values())).notes
+    assert "reggae_lead" in next(iter(bass.patterns.values())).description
+    assert all(26 <= n.pitch <= 45 for n in notes) and len({n.pitch for n in notes}) >= 5
+    from aca.planner import to_build_spec
+    vols = {t["name"]: t["mixer"]["volume"] for t in to_build_spec(plan)["tracks"]}
+    assert vols["Bass"] > max(v for k, v in vols.items() if k != "Bass" and k != "Drums")
+
+
+def test_more_percussion_adds_a_percussion_track_with_a_kit_that_sounds():
+    plan, _, ctx = plan_from_text("loop de reggae steppers con mucha percusion", seed=3)
+    perc = next(t for t in plan.tracks if t.role == "percussion")
+    assert perc.instrument.preferred[0] == "Percussion Core Kit"
+    assert len(ctx.rhythm["percussion"]) >= 4 and next(iter(perc.patterns.values())).notes
+
+
+def test_adding_an_idea_to_a_set_with_music_keeps_its_tempo_and_labels_the_tracks(band_live):
+    out = _tool("build_from_idea", idea="loop de reggae en La menor")
+    assert out["state"] == "awaiting_approval", out
+    notes = out["data"]["fits_the_set"]
+    assert any("tempo" in n for n in notes) and any("labelled" in n for n in notes)
+    tempo = band_live.tempo
+    _tool("execute_production_plan", operation_id=out["operation_id"])
+    names = [t.name for t in band_live.tracks]
+    assert "Reggae · Bass" in names and band_live.tempo == tempo

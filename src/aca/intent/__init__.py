@@ -237,6 +237,20 @@ def interpret(text: str, styles: Optional[StyleLibrary] = None, seed: Optional[i
         intent.extensions = "triads"
     if intent.extensions:
         result.inferred["extensions"] = intent.extensions
+    if re.search(r"bajo(s)? (muy )?(profundo|grave|gordo)|deep bass|sub ?bass|deep low end|low end profundo", t):
+        intent.deep_bass = True
+        result.inferred["deep_bass"] = "deep bass"
+    if re.search(r"bajo(s)? protagonista|linea de bajo (que sea |como )?protagonista|bajo (que sea |como )?(el )?protagonista|"
+                 r"bass[- ]led|leading bass|bass (line )?(as|is) the lead|melodic bass|bass (line )?up front|bajo al frente", t):
+        intent.emphasis = ["bass"]
+        result.inferred["emphasis"] = "bass"
+    if re.search(r"(mas|mucha|muchas|harta|bastante) percusion|percusion(es)? (rica|abundante)|(more|lots of|heavy|rich) percussion|"
+                 r"percusivo|percussive", t):
+        intent.percussion = "rich"
+    elif re.search(r"(menos|poca|pocas|sin|minima) percusion|(less|minimal|no) percussion|solo la bateria", t):
+        intent.percussion = "minimal"
+    if intent.percussion:
+        result.inferred["percussion"] = intent.percussion
     comp = _first(t, COMPLEXITY_WORDS)
     if comp:
         intent.complexity = "simple" if comp[0][0] == "simple" else "complex"

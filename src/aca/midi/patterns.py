@@ -169,6 +169,7 @@ BASS_STYLES: Dict[str, str] = {
     "octave": "Alternating root and octave eighths (disco/house).",
     "offbeat": "Root on every offbeat eighth (house, garage).",
     "reggae": "Reggae line: root, then chord tones dancing around beat 3.",
+    "reggae_lead": "Reggae bass as the lead voice: a two-bar melodic figure (rise through the chord, octave leap, fall back) that the rest of the band leaves room for.",
     "steppers_bass": "Reggae steppers: root on each beat with a pickup.",
     "sub_808": "Long 808 sub notes following the trap kick.",
     "dembow_bass": "Short root hits locked to the dembow kick.",
@@ -387,6 +388,29 @@ def render_bass(
                 add(bar_off + 2.0, 0.45, fifth, 96)
                 add(bar_off + 2.5, 0.9, root + 12 if rng.random() < 0.4 else fifth, 92)
                 add(bar_off + 3.5, 0.45, third, 84)
+        elif style == "reggae_lead":
+            # Scale steps above the root (0 = root, 2 = third, 4 = fifth, 7 = octave): a question bar that climbs
+            # through the chord and an answer bar that leaps to the octave and falls home. Long, singing notes.
+            ladder = [p for p in scale_notes if p >= root - 12]
+            base = ladder.index(root) if root in ladder else 0
+            def step(k: int) -> int:
+                return ladder[max(0, min(len(ladder) - 1, base + k))]
+            figures = [
+                ([(0.0, 0.9, 0, 112), (1.0, 0.45, 2, 94), (1.5, 0.45, 4, 98), (2.0, 0.9, 4, 106),
+                  (3.0, 0.45, 5, 92), (3.5, 0.45, 4, 96)],
+                 [(0.5, 0.45, 0, 96), (1.0, 0.9, 7, 108), (2.0, 0.45, 4, 98), (2.5, 0.45, 2, 94),
+                  (3.0, 0.9, 0, 104)]),
+                # a second line: starts off the beat, walks up to the octave, answers with a descending run
+                ([(0.5, 0.45, 0, 100), (1.0, 0.9, 2, 108), (2.0, 0.45, 4, 102), (2.5, 0.45, 5, 94),
+                  (3.0, 0.9, 7, 106)],
+                 [(0.0, 0.9, 7, 110), (1.0, 0.45, 5, 94), (1.5, 0.45, 4, 98), (2.0, 0.9, 2, 104),
+                  (3.0, 0.45, 1, 92), (3.5, 0.45, 0, 96)]),
+            ]
+            question, answer = figures[seed % len(figures)]
+            for bar_off in range(0, beats, beats_per_bar):
+                bar_index = int(round((start + bar_off) / beats_per_bar))
+                for off, dur, k, vel in (question if bar_index % 2 == 0 else answer):
+                    add(bar_off + off, dur, step(k), vel)
         elif style == "steppers_bass":
             for b in range(beats):
                 add(b, 0.7, root, 104)

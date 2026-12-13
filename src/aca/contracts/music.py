@@ -58,6 +58,9 @@ class CreativeIntent(Contract):
     sections: list[SectionIntent] = []
     bars: int | None = None
     references: list[str] = []               # descriptive only, never used to copy material
+    emphasis: list[Literal["bass"]] = []     # a part the producer wants in front ("a leading bass line")
+    deep_bass: bool = False                  # "bajo profundo", "deep bass": keep the bass low and round
+    percussion: Literal["minimal", "rich"] | None = None   # how much percussion beyond the kit
     seed: int | None = None
 
 

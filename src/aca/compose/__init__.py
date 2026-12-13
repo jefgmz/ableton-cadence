@@ -47,6 +47,10 @@ COMPLEMENT = {"skank": "bubble", "double_skank": "skank", "bubble": "skank", "st
               "pop_pulse": "broken", "broken": "sustained", "sustained": "broken", "dembow_chords": "sustained",
               "arp_up": "sustained", "arp_updown": "sustained", "montuno": "sustained", "requinto": "sustained"}
 HARMONY_ROLES = ("chords", "keys", "pad")
+# When the bass leads, styles that only mark the roots become a melodic line of the same family.
+LEAD_BASS = {"reggae": "reggae_lead", "steppers_bass": "reggae_lead", "root_fifth": "reggae_lead",
+             "root_whole": "reggae_lead", "one_drop": "reggae_lead"}
+DEEP_BASS_RANGE = (26, 45)                # D1..A2: the fundamental sits where a sub speaks
 
 
 @dataclass(frozen=True)
@@ -61,6 +65,8 @@ class Context:
     swing_unit: float = 0.25
     pocket: Dict[str, float] = field(default_factory=lambda: {})
     roles: Tuple[str, ...] = ()           # every role of the piece: parts are written knowing each other
+    emphasis: Tuple[str, ...] = ()        # parts the producer wants in front ("bass": the bass line leads)
+    deep_bass: bool = False               # keep the bass low and round
     humanize: float = 0.15
     complexity: float = 0.5
     seed: int = 0
@@ -467,6 +473,8 @@ def generate_part(role: str, profile: Profile, ctx: Context, bars: int, energy: 
         integral = _integral_meter(ctx)
         bpb = int(ctx.bar_beats)
         if role == "bass":
+            if "bass" in ctx.emphasis:
+                style = LEAD_BASS.get(style, style)
             raw = (render_bass(style, timeline, ctx.key.root, ctx.key.scale, octave=int(spec.get("octave", 1)),
                                beats_per_bar=bpb, seed=seed) if integral and style in BASS_STYLES
                    else _generic_bass(timeline, ctx, int(spec.get("octave", 1))))
@@ -488,6 +496,8 @@ def generate_part(role: str, profile: Profile, ctx: Context, bars: int, energy: 
             raw = (render_chords(style, timeline, center=where, beats_per_bar=bpb, seed=seed, bass_present=bass_present)
                    if integral else _generic_chords(timeline, ctx, "sustained" if style == "sustained" else "pulse",
                                                     where, bass_present))
+        if role == "bass" and ctx.deep_bass:
+            low, high = DEEP_BASS_RANGE
         raw = fit_register(raw, low, high)
         raw = feel_mod.apply_swing(raw, ctx.swing, ctx.swing_unit)
         raw = feel_mod.humanize(raw, ctx.humanize, seed + 1, ctx.bar_beats, anchor=feel_mod.pulse(ctx.meter))
@@ -497,7 +507,7 @@ def generate_part(role: str, profile: Profile, ctx: Context, bars: int, energy: 
         if ctx.swing > 0:
             description += ", swing %d%%" % feel_mod.swing_percent(ctx.swing)
     raw = _scale_velocity(raw, energy)
-    if under_melody and role in HARMONY_ROLES:
+    if (under_melody or "bass" in ctx.emphasis) and role in HARMONY_ROLES:
         raw = [dict(n, velocity=max(1, int(round(float(n["velocity"]) * 0.92)))) for n in raw]
     length = bars * ctx.bar_beats
     notes = [Note(pitch=int(n["pitch"]), start_time=max(0.0, float(n["start_time"])),

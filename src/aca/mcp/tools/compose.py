@@ -63,6 +63,35 @@ def fit_drum_tracks(spec: Dict[str, Any], plan: ProductionPlan) -> list[str]:
     return notes
 
 
+def fit_to_set(spec: Dict[str, Any], plan: ProductionPlan) -> list[str]:
+    """Adding an idea to a set that already holds music: keep the set's tempo and key (the producer's other
+    material plays at them) and give the new tracks and scene the idea's own label when the plain names are
+    already taken (two 'Bass' tracks are hard to tell apart). An empty set takes the plan's tempo and key."""
+    live = SERVICE.connected()
+    if isinstance(live, dict):
+        return []
+    session = live[0].session()
+    notes: list[str] = []
+    if any(s.has_clips for s in session.scenes):
+        spec["song_settings"] = False
+        notes.append("The set already has music: its tempo (%s BPM) and key stay; this idea is written for %g BPM in "
+                     "%s %s" % (session.tempo, plan.tempo_bpm, plan.key.root, plan.key.scale))
+    taken = {n.lower() for n in session.track_names}
+    if any(str(t["name"]).lower() in taken for t in spec["tracks"]):
+        label = plan.genre_profile.split("+")[0].split("/")[-1].replace("_", " ").title()
+        for t in spec["tracks"]:
+            t["name"] = "%s · %s" % (label, t["name"])
+        for sec in spec["sections"]:
+            old = sec["name"]
+            sec["name"] = "%s %s" % (label, old)
+            for t in spec["tracks"]:
+                parts: Dict[str, Any] = t.get("sections") or {}
+                if old in parts:
+                    parts[sec["name"]] = parts.pop(old)
+        notes.append("Tracks and scene are labelled '%s' so they stand apart from the tracks already in the set" % label)
+    return notes
+
+
 def _styles() -> StyleLibrary:
     return StyleLibrary(extra_dirs=[user_data_dir() / "styles"])
 
@@ -135,6 +164,7 @@ def register(mcp: FastMCP) -> None:
         plan = out[0]
         spec = to_build_spec(plan)
         drum_notes = fit_drum_tracks(spec, plan)
+        set_notes = fit_to_set(spec, plan)
         try:
             engine.validate_spec(spec)
         except engine.TemplateError as e:
@@ -144,6 +174,7 @@ def register(mcp: FastMCP) -> None:
         if result.get("data") is not None:
             result["data"]["plan"] = summary(plan)
             result["data"]["drum_fit"] = drum_notes
+            result["data"]["fits_the_set"] = set_notes
         result["warnings"] = list(result.get("warnings", [])) + [DRAFT]
         return result
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- **Vallenato**, and hybrids of two styles of one family ("un loop híbrido entre cumbia y vallenato").
+- **A bass that leads**: "bajo protagonista" / "leading bass" turns a root-marking bass into a melodic line, brings
+  it up in the mix and leaves out a competing lead; "bajo profundo" / "deep bass" keeps it between D1 and A2.
+- **How much percussion**: "más percusión" adds a percussion track (hand drums, shaker, tambourine) when the style
+  has none; "poca percusión" leaves only the kit.
+- **Adding to a set that already has music** keeps its tempo and key, and labels the new tracks and scene with the
+  style ("Steppers · Bass") when the plain names are taken.
+- Drum and percussion tracks reach for a kit with sounds before an empty Drum Rack.
+
 ## 0.2.1 — fixes (Dec 2026)
 
 - **Cumbia and bachata keep their bass drum**: their drum track asked first for the Percussion Core Kit, which has
