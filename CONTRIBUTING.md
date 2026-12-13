@@ -58,8 +58,10 @@ agree your work is released under the [MIT License](LICENSE).
 1. Update the version in `pyproject.toml` and in both places in `server.json`, and add the release to
    `CHANGELOG.md`.
 2. Run `./scripts/check.sh`, commit, then tag and push: `git tag v0.1.1 && git push origin v0.1.1`.
-3. The Release workflow tests and builds the package, publishes it to PyPI (Trusted Publishing, no stored
-   token) and then publishes `server.json` to the official MCP Registry with GitHub OIDC. A published version
+3. The Release workflow tests and builds the package and the Claude Desktop bundle
+   (`scripts/build_mcpb.py`), publishes the package to PyPI (Trusted Publishing, no stored token), creates the
+   GitHub release with the bundle attached, and publishes `server.json` (PyPI package and bundle) to the official
+   MCP Registry with GitHub OIDC. A published version
    cannot be changed: fix mistakes with a new version.
 
 ## Conduct

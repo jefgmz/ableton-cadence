@@ -64,9 +64,9 @@ Deleting or replacing content always asks for confirmation, in every mode and wh
 
 | Profile | Tools | For |
 |---|---|---|
-| `essentials` | 18 | Starting tracks, listening, arranging, getting help, approving and undoing |
-| `standard` | 33 | Adds editing, devices, automation and explanations (recommended) |
-| `full` | 49 | Everything, including saving, importing and exporting templates |
+| `essentials` | 19 | Setting up, starting tracks, listening, arranging, getting help, approving and undoing |
+| `standard` | 34 | Adds editing, devices, automation and explanations (recommended) |
+| `full` | 50 | Everything, including saving, importing and exporting templates |
 
 Choose with `cadence --profile standard` in your MCP client's configuration, the `ACA_TOOL_PROFILE`
 environment variable, or `tool_profile` in the profile, in that order of precedence. Default: `full`.

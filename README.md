@@ -69,7 +69,11 @@ flowchart LR
 
 ## Quick install
 
-You need Ableton Live 11 or 12, Claude Desktop or Claude Code, and [uv](https://docs.astral.sh/uv/).
+**One click (Claude Desktop):** download `cadence-<version>.mcpb` from the
+[latest release](https://github.com/jefgmz/ableton-cadence/releases/latest), open it, then ask Claude
+*"Set up Cadence in Live"*, restart Live and choose **AbletonCreativeAssistant** as a Control Surface.
+
+**Command line** (Claude Code or Claude Desktop), with [uv](https://docs.astral.sh/uv/):
 
 ```bash
 uvx --from ableton-cadence cadence-install     # copies the Remote Script into Live

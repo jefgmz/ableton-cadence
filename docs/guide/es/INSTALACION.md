@@ -18,11 +18,24 @@ Todo se queda en tu máquina. El servidor no hace llamadas propias a IA ni recop
 |---|---|
 | Ableton Live | 11 o 12. Verificado en **Live 11.3.22 Suite, macOS**. Live 12 y Windows deberían funcionar, pero aún no están verificados |
 | Claude | Claude Desktop o Claude Code |
-| uv | El ejecutor de herramientas de Python: [docs.astral.sh/uv](https://docs.astral.sh/uv/). En macOS: `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
-| git | `uvx` descarga Cadence desde GitHub con git ([git-scm.com](https://git-scm.com/)); en macOS lo instala `xcode-select --install` |
+| uv | Solo para la instalación por línea de comandos (no para el paquete de un clic): [docs.astral.sh/uv](https://docs.astral.sh/uv/). En macOS: `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
 
 No necesitas una edición concreta de Live, ningún plugin ni pack de sonidos. Cadence usa los
 dispositivos nativos de tu edición y te avisa cuando tiene que sustituir un sonido.
+
+## Lo más rápido: un clic en Claude Desktop
+
+1. Descarga `cadence-<versión>.mcpb` desde la [última versión](https://github.com/jefgmz/ableton-cadence/releases/latest).
+2. Ábrelo (doble clic, o arrástralo sobre Claude Desktop) y elige **Instalar**. Claude Desktop pone Python y las
+   dependencias por su cuenta. Puedes elegir el conjunto de herramientas (se recomienda standard).
+3. En un chat, pide: *"Prepara Cadence en Live."* Claude te muestra dónde va el Remote Script y lo instala cuando
+   aceptas (la herramienta `install_remote_script`).
+4. **Cierra Live del todo y vuelve a abrirlo**, y en **Settings → Link, Tempo & MIDI → Control Surface** elige
+   **AbletonCreativeAssistant** (Input y Output: None).
+5. Pregunta: *"¿Qué tengo abierto en Live?"*
+
+Eso es todo. El resto de esta página es la instalación por línea de comandos (Claude Code, otras configuraciones,
+desarrollo).
 
 ## 1. Comprueba que arranca
 
@@ -100,14 +113,14 @@ En Claude, pregunta: *"¿Qué tengo abierto en Live y qué puede hacer esta conf
 
 ## Perfiles de herramientas
 
-Cadence ofrece 49 herramientas. Algunos clientes funcionan mejor con menos, así que hay tres
+Cadence ofrece 50 herramientas. Algunos clientes funcionan mejor con menos, así que hay tres
 perfiles:
 
 | Perfil | Herramientas | Para |
 |---|---|---|
-| `essentials` | 18 | Empezar tracks, escuchar, arreglar, pedir ayuda, aprobar y deshacer |
-| `standard` | 33 | Además: edición, dispositivos, automatización y explicaciones (recomendado) |
-| `full` | 49 | Todo, incluidas las plantillas que guardas, importas y exportas |
+| `essentials` | 19 | Configurar, empezar tracks, escuchar, arreglar, pedir ayuda, aprobar y deshacer |
+| `standard` | 34 | Además: edición, dispositivos, automatización y explicaciones (recomendado) |
+| `full` | 50 | Todo, incluidas las plantillas que guardas, importas y exportas |
 
 Elige uno con `--profile`, con la variable de entorno `ACA_TOOL_PROFILE` o con `"tool_profile"` en
 tu perfil de productor. Por defecto se usa `full`. Todo lo demás que puedes ajustar (modos, sonidos

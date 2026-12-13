@@ -42,9 +42,9 @@ async def server_lifespan(server: FastMCP) -> AsyncGenerator[Dict[str, Any], Non
 mcp = FastMCP("cadence", instructions=INSTRUCTIONS, lifespan=server_lifespan)
 
 from aca.mcp import prompts, resources  # noqa: E402
-from aca.mcp.tools import analysis, coach, compose, creative, edit, perform, session, templates  # noqa: E402
+from aca.mcp.tools import analysis, coach, compose, creative, edit, perform, session, setup, templates  # noqa: E402
 
-for module in (session, edit, creative, templates, compose, analysis, coach, perform):
+for module in (session, setup, edit, creative, templates, compose, analysis, coach, perform):
     module.register(mcp)
 resources.register(mcp)
 prompts.register(mcp)

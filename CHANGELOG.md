@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 — one-click install (Dec 2026)
+
+- **One-click install for Claude Desktop**: every release attaches `cadence-<version>.mcpb`, an MCP Bundle that
+  Claude Desktop installs with a double-click, providing Python and the dependencies itself. It is also listed in
+  the official MCP Registry next to the PyPI package.
+- **`install_remote_script`**: set up Live from the chat ("Set up Cadence in Live"). It shows where the Remote
+  Script goes and installs it only when you confirm; useful when there is no terminal. 50 tools (essentials 19,
+  standard 34).
+- An icon for the bundle and the registry; GitHub Discussions and first issues for contributors.
+
 ## 0.1.0 — first public beta (Nov 2026)
 
 Verified on Ableton Live 11.3.22 Suite, macOS, with Claude Desktop and Claude Code.

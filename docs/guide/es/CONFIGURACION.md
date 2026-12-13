@@ -64,9 +64,9 @@ Borrar o reemplazar contenido siempre pide confirmación, en cualquier modo y di
 
 | Perfil | Herramientas | Para |
 |---|---|---|
-| `essentials` | 18 | Empezar tracks, escuchar, arreglar, pedir ayuda, aprobar y deshacer |
-| `standard` | 33 | Además: edición, dispositivos, automatización y explicaciones (recomendado) |
-| `full` | 49 | Todo, incluido guardar, importar y exportar plantillas |
+| `essentials` | 19 | Configurar, empezar tracks, escuchar, arreglar, pedir ayuda, aprobar y deshacer |
+| `standard` | 34 | Además: edición, dispositivos, automatización y explicaciones (recomendado) |
+| `full` | 50 | Todo, incluido guardar, importar y exportar plantillas |
 
 Elígelo con `cadence --profile standard` en la configuración de tu cliente MCP, con la variable `ACA_TOOL_PROFILE`
 o con `tool_profile` en el perfil, en ese orden de prioridad. Por defecto: `full`.

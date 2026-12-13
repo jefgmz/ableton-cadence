@@ -1,6 +1,8 @@
 # Release: push a tag like v0.1.0 whose number matches pyproject.toml and server.json.
-# 1. builds and tests the package, 2. publishes it to PyPI with Trusted Publishing (no API token stored),
-# 3. publishes server.json to the official MCP Registry, authenticated with GitHub OIDC.
+# 1. builds and tests the package and the one-click Claude Desktop bundle (.mcpb),
+# 2. publishes the package to PyPI with Trusted Publishing (no API token stored),
+# 3. creates the GitHub release with the bundle attached and the CHANGELOG section as notes,
+# 4. publishes server.json (PyPI package + bundle) to the official MCP Registry, authenticated with GitHub OIDC.
 name: Release
 
 on:
@@ -41,6 +43,15 @@ jobs:
         with:
           name: dist
           path: dist/
+      - name: Build the Claude Desktop bundle
+        run: |
+          mkdir -p bundle
+          uv run python scripts/build_mcpb.py
+          mv dist/*.mcpb bundle/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bundle
+          path: bundle/
 
   pypi:
     needs: build
@@ -57,14 +68,55 @@ jobs:
           path: dist/
       - uses: pypa/gh-action-pypi-publish@release/v1
 
-  mcp-registry:
+  github-release:
     needs: pypi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write          # create the release and upload the bundle
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: bundle
+          path: bundle/
+      - name: Release notes from CHANGELOG.md
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="$version" '$0 ~ "^## "v" " {on=1; next} on && /^## / {exit} on {print}' CHANGELOG.md > notes.md
+          printf '\n**One-click install for Claude Desktop:** download `cadence-%s.mcpb` below and open it.\n' "$version" >> notes.md
+          printf '**Or with uv:** `uvx --from ableton-cadence cadence-install`, then see the install guide.\n' >> notes.md
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" bundle/*.mcpb --title "Cadence ${GITHUB_REF_NAME#v}" --notes-file notes.md --verify-tag
+
+  mcp-registry:
+    needs: [pypi, github-release]
     runs-on: ubuntu-latest
     permissions:
       id-token: write          # GitHub OIDC login to the MCP Registry for io.github.jefgmz/*
       contents: read
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: bundle
+          path: bundle/
+      - name: Add the released bundle to server.json
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          file="cadence-${version}.mcpb"
+          sha=$(sha256sum "bundle/$file" | cut -d' ' -f1)
+          url="https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/${file}"
+          python3 - "$url" "$version" "$sha" <<'PY'
+          import json, sys
+          url, version, sha = sys.argv[1:]
+          doc = json.load(open("server.json"))
+          doc["packages"].append({"registryType": "mcpb", "identifier": url, "version": version,
+                                  "fileSha256": sha, "transport": {"type": "stdio"}})
+          json.dump(doc, open("server.json", "w"), indent=2)
+          PY
+          cat server.json
       - name: Install cosign
         uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
       - name: Download and verify mcp-publisher

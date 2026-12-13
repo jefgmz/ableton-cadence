@@ -17,11 +17,23 @@ Everything stays on your machine. The server makes no AI calls of its own and co
 |---|---|
 | Ableton Live | 11 or 12. Verified on **Live 11.3.22 Suite, macOS**. Live 12 and Windows are expected to work but are not verified yet |
 | Claude | Claude Desktop, or Claude Code |
-| uv | The Python tool runner: [docs.astral.sh/uv](https://docs.astral.sh/uv/). On macOS: `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
-| git | `uvx` fetches Cadence from GitHub with git ([git-scm.com](https://git-scm.com/)); on macOS, `xcode-select --install` provides it |
+| uv | Only for the command-line install (not for the one-click bundle): [docs.astral.sh/uv](https://docs.astral.sh/uv/). On macOS: `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
 
 You don't need a specific Live edition, plugin or sound pack. Cadence uses the native devices
 your edition has and tells you when it has to substitute a sound.
+
+## Quickest: one click in Claude Desktop
+
+1. Download `cadence-<version>.mcpb` from the [latest release](https://github.com/jefgmz/ableton-cadence/releases/latest).
+2. Open it (double-click, or drag it onto Claude Desktop) and choose **Install**. Claude Desktop provides Python
+   and the dependencies itself. You can pick the tool set (standard is recommended).
+3. In a chat, ask: *"Set up Cadence in Live."* Claude shows where the Remote Script will go and installs it when
+   you agree (the `install_remote_script` tool).
+4. **Quit Live completely and open it again**, then in **Settings → Link, Tempo & MIDI → Control Surface** choose
+   **AbletonCreativeAssistant** (Input and Output: None).
+5. Ask: *"What do I have open in Live?"*
+
+That's all. The rest of this page is the command-line install (Claude Code, other setups, development).
 
 ## 1. Check that it runs
 
@@ -99,13 +111,13 @@ In Claude, ask: *"What do I have open in Live, and what can this setup do?"*
 
 ## Tool profiles
 
-Cadence offers 49 tools. Some clients work better with fewer, so there are three profiles:
+Cadence offers 50 tools. Some clients work better with fewer, so there are three profiles:
 
 | Profile | Tools | For |
 |---|---|---|
-| `essentials` | 18 | Starting tracks, listening, arranging, getting help, approving and undoing |
-| `standard` | 33 | Adds editing, devices, automation and explanations (recommended) |
-| `full` | 49 | Everything, including templates you save, import and export |
+| `essentials` | 19 | Setting up, starting tracks, listening, arranging, getting help, approving and undoing |
+| `standard` | 34 | Adds editing, devices, automation and explanations (recommended) |
+| `full` | 50 | Everything, including templates you save, import and export |
 
 Choose one with `--profile`, with the `ACA_TOOL_PROFILE` environment variable, or with
 `"tool_profile"` in your producer profile. The default is `full`. Everything else you can set (modes, preferred

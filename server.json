@@ -3,7 +3,7 @@
   "name": "io.github.jefgmz/ableton-cadence",
   "title": "Cadence for Ableton Live",
   "description": "Describe a track in words; get a verified, undoable Ableton Live session with voice-led parts.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "websiteUrl": "https://github.com/jefgmz/ableton-cadence",
   "repository": {
     "url": "https://github.com/jefgmz/ableton-cadence",
@@ -14,7 +14,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "ableton-cadence",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
@@ -23,7 +23,7 @@
         {
           "type": "named",
           "name": "--profile",
-          "description": "Which tools to offer: essentials (18), standard (33, recommended) or full (49)",
+          "description": "Which tools to offer: essentials (19), standard (34, recommended) or full (50)",
           "choices": ["essentials", "standard", "full"],
           "default": "standard",
           "isRequired": false

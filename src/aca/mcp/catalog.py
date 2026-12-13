@@ -1,8 +1,8 @@
 """Tool catalogue: groups, profiles and annotations.
 
 Profiles keep the surface small for clients that work better with fewer tools:
-- essentials (18): start, create, listen, arrange, get help, approve and undo;
-- standard (33): essentials plus editing, devices, automation and explanations;
+- essentials (19): set up, start, create, listen, arrange, get help, approve and undo;
+- standard (34): essentials plus editing, devices, automation and explanations;
 - full: everything.
 Choose with ACA_TOOL_PROFILE or "tool_profile" in the producer profile; the default is full. Every
 profile keeps the workflow tools (execute_production_plan, undo_last_operation), so nothing a profile
@@ -19,6 +19,7 @@ from mcp.types import ToolAnnotations
 GROUPS: List[Tuple[str, str, List[str]]] = [
     ("session", "Session and status", ["get_session_status", "get_session_context", "get_track_details",
                                        "get_selected_clip"]),
+    ("setup", "Setup", ["install_remote_script"]),
     ("edit", "Tracks and clips", ["create_track", "rename_track", "delete_track", "duplicate_track", "create_midi_clip",
                                   "add_midi_notes", "modify_midi_notes", "duplicate_clip", "vary_clip"]),
     ("song", "Song, scenes and Arrangement", ["set_song", "create_song_structure", "add_arrangement_marker",
@@ -35,7 +36,7 @@ GROUPS: List[Tuple[str, str, List[str]]] = [
 ]
 
 ESSENTIALS = [
-    "get_session_context", "get_session_status", "plan_from_idea", "build_from_idea", "list_templates",
+    "get_session_context", "get_session_status", "install_remote_script", "plan_from_idea", "build_from_idea", "list_templates",
     "preview_template", "build_template", "generate_part", "vary_clip", "audition", "stop_audition", "arrange_scenes",
     "diagnose_project", "ask_coach", "get_lesson", "execute_production_plan", "get_operation_status",
     "undo_last_operation",

@@ -11,7 +11,7 @@ from aca.integrations.fake import FakeAdapter
 from aca.mcp.service import SERVICE
 
 EXPECTED_TOOLS = {
-    "get_session_status", "get_session_context", "get_track_details", "get_selected_clip",
+    "get_session_status", "get_session_context", "get_track_details", "get_selected_clip", "install_remote_script",
     "create_track", "rename_track", "delete_track", "duplicate_track", "create_midi_clip", "add_midi_notes",
     "modify_midi_notes", "duplicate_clip", "vary_clip",
     "set_song", "create_song_structure", "add_arrangement_marker", "arrange_scenes",
