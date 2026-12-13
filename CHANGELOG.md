@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 — fixes (Dec 2026)
+
+- **Cumbia and bachata keep their bass drum**: their drum track asked first for the Percussion Core Kit, which has
+  no kick pad, so the bombo was left out. They now ask for the 808 Core Kit, and a test checks that no style's drum
+  track asks first for a kit without a kick. Found building a cumbia loop in Live 11.3.22.
+
 ## 0.2.0 — one-click install (Dec 2026)
 
 - **One-click install for Claude Desktop**: every release attaches `cadence-<version>.mcpb`, an MCP Bundle that
