@@ -69,7 +69,7 @@ Deleting or replacing content always asks for confirmation, in every mode and wh
 | `full` | 50 | Everything, including saving, importing and exporting templates |
 
 Choose with `cadence --profile standard` in your MCP client's configuration, the `ACA_TOOL_PROFILE`
-environment variable, or `tool_profile` in the profile, in that order of precedence. Default: `full`.
+environment variable, or `tool_profile` in the profile, in that order of precedence. Default: `standard`.
 
 ## Environment variables
 
@@ -77,7 +77,7 @@ Set them in your MCP client's server entry (`"env": {...}` in Claude Desktop's c
 
 | Variable | Default | What it does |
 |---|---|---|
-| `ACA_TOOL_PROFILE` | `full` | Tool profile (see above) |
+| `ACA_TOOL_PROFILE` | `standard` | Tool profile (see above) |
 | `ACA_DATA_DIR` | per OS (above) | Use another data folder |
 | `ACA_TEMPLATES_DIR` | `<data>/templates` | Use another folder for your templates |
 | `ACA_LIVE_HOST` | `127.0.0.1` | Where Live is. Inside Live it also widens what the Remote Script listens on: only for two machines on a network you trust |

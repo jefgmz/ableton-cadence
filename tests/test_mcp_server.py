@@ -442,7 +442,7 @@ def test_profiles_keep_a_way_to_approve_and_undo(monkeypatch):
     monkeypatch.setenv("ACA_TOOL_PROFILE", "standard")
     assert catalog.selected_profile() == "standard"
     monkeypatch.setenv("ACA_TOOL_PROFILE", "nonsense")
-    assert catalog.selected_profile() == "full"
+    assert catalog.selected_profile() == "standard"
 
 
 def test_profile_from_producer_profile(fake, tmp_path, monkeypatch):

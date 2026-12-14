@@ -123,7 +123,7 @@ perfiles:
 | `full` | 50 | Todo, incluidas las plantillas que guardas, importas y exportas |
 
 Elige uno con `--profile`, con la variable de entorno `ACA_TOOL_PROFILE` o con `"tool_profile"` en
-tu perfil de productor. Por defecto se usa `full`. Todo lo demás que puedes ajustar (modos, sonidos
+tu perfil de productor. Por defecto se usa `standard`; usa `full` para las 50 herramientas. Todo lo demás que puedes ajustar (modos, sonidos
 preferidos, carpetas, variables de entorno) está en [CONFIGURACION.md](CONFIGURACION.md).
 
 ## Extras opcionales

@@ -69,7 +69,7 @@ Borrar o reemplazar contenido siempre pide confirmación, en cualquier modo y di
 | `full` | 50 | Todo, incluido guardar, importar y exportar plantillas |
 
 Elígelo con `cadence --profile standard` en la configuración de tu cliente MCP, con la variable `ACA_TOOL_PROFILE`
-o con `tool_profile` en el perfil, en ese orden de prioridad. Por defecto: `full`.
+o con `tool_profile` en el perfil, en ese orden de prioridad. Por defecto: `standard`.
 
 ## Variables de entorno
 
@@ -77,7 +77,7 @@ Ponlas en la entrada del servidor en tu cliente MCP (`"env": {...}` en la config
 
 | Variable | Por defecto | Qué hace |
 |---|---|---|
-| `ACA_TOOL_PROFILE` | `full` | Perfil de herramientas (arriba) |
+| `ACA_TOOL_PROFILE` | `standard` | Perfil de herramientas (arriba) |
 | `ACA_DATA_DIR` | según el sistema (arriba) | Usar otra carpeta de datos |
 | `ACA_TEMPLATES_DIR` | `<datos>/templates` | Usar otra carpeta para tus plantillas |
 | `ACA_LIVE_HOST` | `127.0.0.1` | Dónde está Live. Dentro de Live también amplía dónde escucha el Remote Script: solo para dos máquinas en una red de confianza |

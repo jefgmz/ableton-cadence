@@ -32,7 +32,7 @@ class ProducerProfile(BaseModel):
     sound_map: dict[str, list[str]] = {}
     language: str | None = None
     accessibility: dict[str, Any] = {}
-    tool_profile: Literal["essentials", "standard", "full"] | None = None   # which MCP tools to offer (default full)
+    tool_profile: Literal["essentials", "standard", "full"] | None = None   # which MCP tools to offer (default standard)
 
 
 def path():

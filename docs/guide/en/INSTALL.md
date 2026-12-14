@@ -120,7 +120,7 @@ Cadence offers 50 tools. Some clients work better with fewer, so there are three
 | `full` | 50 | Everything, including templates you save, import and export |
 
 Choose one with `--profile`, with the `ACA_TOOL_PROFILE` environment variable, or with
-`"tool_profile"` in your producer profile. The default is `full`. Everything else you can set (modes, preferred
+`"tool_profile"` in your producer profile. The default is `standard`; use `full` for all 50 tools. Everything else you can set (modes, preferred
 sounds, folders, environment variables) is in [CONFIGURATION.md](CONFIGURATION.md).
 
 ## Optional extras

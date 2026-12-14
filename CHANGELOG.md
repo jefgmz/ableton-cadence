@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **The default tool profile is now standard (34 tools)**, as the install guides already recommended. Pass
+  `--profile full` or set `ACA_TOOL_PROFILE=full` to keep all 50 tools.
 - **Vallenato**, and hybrids of two styles of one family ("un loop híbrido entre cumbia y vallenato").
 - **A bass that leads**: "bajo protagonista" / "leading bass" turns a root-marking bass into a melodic line, brings
   it up in the mix and leaves out a competing lead; "bajo profundo" / "deep bass" keeps it between D1 and A2.

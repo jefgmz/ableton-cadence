@@ -4,7 +4,7 @@ Profiles keep the surface small for clients that work better with fewer tools:
 - essentials (19): set up, start, create, listen, arrange, get help, approve and undo;
 - standard (34): essentials plus editing, devices, automation and explanations;
 - full: everything.
-Choose with ACA_TOOL_PROFILE or "tool_profile" in the producer profile; the default is full. Every
+Choose with ACA_TOOL_PROFILE or "tool_profile" in the producer profile; the default is standard. Every
 profile keeps the workflow tools (execute_production_plan, undo_last_operation), so nothing a profile
 offers is left without a way to approve or undo it.
 """
@@ -47,6 +47,7 @@ STANDARD = ESSENTIALS + [
     "add_transition_automation", "list_styles", "explain_pattern", "explain_progression",
 ]
 PROFILES: Dict[str, List[str] | None] = {"essentials": ESSENTIALS, "standard": STANDARD, "full": None}
+DEFAULT_PROFILE = "standard"   # D31: what install docs, the registry entry and the bundle already recommended
 
 READ_ONLY = {
     *GROUPS[0][2], "get_available_devices", "get_device_parameters", "list_styles", "get_style", "interpret_idea",
@@ -132,8 +133,8 @@ def selected_profile() -> str:
     name = (env("ACA_TOOL_PROFILE") or "").strip().lower()
     if not name:
         prof, _ = profile_mod.load()
-        name = (prof.tool_profile or "full").lower()
-    return name if name in PROFILES else "full"
+        name = (prof.tool_profile or DEFAULT_PROFILE).lower()
+    return name if name in PROFILES else DEFAULT_PROFILE
 
 
 def apply(mcp: FastMCP, profile: str | None = None) -> Dict[str, object]:
@@ -157,5 +158,5 @@ def describe(active: Dict[str, object] | None = None) -> Dict[str, object]:
             "active": active or {}, "groups": [{"id": gid, "title": title, "tools": tools} for gid, title, tools in GROUPS]}
 
 
-__all__ = ["DESTRUCTIVE", "ESSENTIALS", "GROUPS", "PROFILES", "READ_ONLY", "STANDARD", "apply", "describe", "describe_parameters",
+__all__ = ["DEFAULT_PROFILE", "DESTRUCTIVE", "ESSENTIALS", "GROUPS", "PROFILES", "READ_ONLY", "STANDARD", "apply", "describe", "describe_parameters",
            "group_of", "selected_profile", "tool_annotations"]

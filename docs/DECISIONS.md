@@ -271,3 +271,10 @@ Remote Script it reports that the notes stayed General MIDI instead of failing. 
 preview say in advance where each voice goes; nothing is remapped at planning time (remapping twice would misread
 pad notes as General MIDI). A voice with no pad of its own falls back to the nearest family: the one drop's rim
 plays on a snare rather than disappearing.
+
+## D31 — The default tool profile is standard (Dec 2026)
+Without `--profile`, `ACA_TOOL_PROFILE` or `tool_profile`, the server now offers the standard profile (34
+tools) instead of full (50). Install docs, the MCP Registry entry and the Claude Desktop bundle already
+recommended standard; Glama's tool-definition score marked 50 tools as too many for a model to choose well
+from. Nothing is removed: `--profile full` (or `ACA_TOOL_PROFILE=full`) offers every tool, and every profile
+keeps approve, status and undo. Supersedes the "full is the default" part of D25.
