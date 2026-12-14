@@ -100,12 +100,10 @@ def _attach(out: Result, data: Dict[str, Any], key: str = "lesson") -> Result:
 def register(mcp: FastMCP) -> None:
     @mcp.tool()
     def diagnose_project(areas: Optional[List[str]] = None, level: str = "") -> Result:
-        """Project Doctor (read-only): organization (names, groups, order, empty/duplicate/redundant tracks),
-        arrangement (section lengths, repetition, variation, activity, density, transitions, balance), musical
-        context (tempo, meter, key estimate, chords, roles, development) and technical context (missing
-        instruments, plugins without parameters, long chains, heavy devices). Each recommendation has its
-        finding, evidence, why it matters, suggestion, benefit, confidence, nature (fact / observation /
-        creative suggestion) and whether it can be automated. Lists what could not be checked."""
+        """Project Doctor, read-only: check the open set and list what to improve. areas (any of organization,
+        arrangement, musical, technical; default all) limits the checks. Each recommendation gives the finding,
+        the evidence read from Live, why it matters, a suggestion, confidence and whether Cadence can apply it.
+        Also lists what could not be checked (sound, mix levels). Use ask_coach for one specific question."""
         lvl = _level(level)
         if isinstance(lvl, dict):
             return lvl
@@ -126,10 +124,10 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def ask_coach(question: str, level: str = "") -> Result:
-        """Ask the Music Coach ("my bass sounds muddy", "my groove feels stiff", "how do chord progressions
-        work?"). The answer uses the open project (track roles, instruments, effects, notes, arrangement) and
-        separates what was read from the session, what only listening or audio analysis could confirm, and
-        general advice adapted to your level. Read-only."""
+        """Music Coach, read-only: answer one free question about the producer's music ("my bass sounds muddy",
+        "my groove feels stiff"). Reads the open project (track roles, instruments, effects, notes, arrangement)
+        and separates what was read from Live, what only listening could confirm, and general advice for the
+        level. For a whole-project checkup use diagnose_project; for a topic lesson use get_lesson."""
         lvl = _level(level)
         if isinstance(lvl, dict):
             return lvl
@@ -143,12 +141,11 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def get_lesson(topic: str = "", level: str = "") -> Result:
-        """A lesson adapted to your level (beginner: Live basics, MIDI and audio, clips and tracks, instruments and
-        effects, drums, theory, progressions, structure, mixing; intermediate: groove, harmony, bass and drums,
-        sound selection, transitions, automation, effects chains, mixing; advanced: routing, resampling, sound
-        design, parallel processing, complex automation, dynamic arrangements, workflows). No topic lists them.
-        Mentions your own project when Live is open. Also explains Live concepts: scenes, deactivated clips,
-        locators, returns, sends, sidechain, warping, quantize, groove pool, racks, session vs arrangement."""
+        """Read-only: a short lesson on one topic for the producer's level, pointing at their open project when
+        Live is connected. Call it with no topic to list the topics for that level (beginner: Live basics to
+        mixing; intermediate: groove, harmony, transitions, automation; advanced: routing, resampling, sound
+        design) and Live concepts such as scenes, sends, sidechain, warping and racks. For a question about the
+        producer's own song use ask_coach; for a hands-on task use create_exercise."""
         lvl = _level(level)
         if isinstance(lvl, dict):
             return lvl
@@ -169,8 +166,9 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def explain_pattern(track_index: int = -1, clip_index: int = -1, pattern: str = "", level: str = "") -> Result:
-        """Explain a MIDI pattern in plain words for your level: one of your clips (track_index, clip_index) or a
-        library pattern (pattern="drums/one_drop"). Reads notes only, never the sound."""
+        """Read-only: explain what a MIDI pattern does, in plain words for the producer's level: rhythm, accents,
+        notes and its role in the style. Give one of the producer's clips (track_index, clip_index) or a library
+        pattern (pattern="drums/one_drop"). Reads notes only, never the sound. For chords use explain_progression."""
         lvl = _level(level)
         if isinstance(lvl, dict):
             return lvl
@@ -278,9 +276,9 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def analyze_audio(kind: str, file: str = "") -> Result:
-        """Audio analysis (spectral, loudness, phase, masking, transients, mix). Answers honestly: it runs only
-        when an audio analyzer is installed and a suitable exported audio file is given. None ships today, so
-        this explains what is missing instead of guessing."""
+        """A practice exercise for the producer's level built from their project (focus: drums, groove, harmony
+        or arrangement). Read-only unless create_in_live=true, which plans a new practice track with a copy of
+        their material (the original is never changed) for approval. mode: guided | copilot | autopilot, capped by the producer profile (autopilot only if allowed there)."""
         res = audio.request(kind, AudioInput(path=file) if file else None)
         if res.status != "completed":
             return error("analysis.unavailable", "%s analysis is not available: %s" % (kind, res.reason),

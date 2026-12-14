@@ -96,8 +96,9 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def get_template_details(name: str) -> Result:
-        """A template's full document (format aca.template v2): groups, tracks, devices, patterns, sections, routing,
-        notes and dependencies, plus the options it accepts and the saved presets for it."""
+        """Read-only: one template's full document (format aca.template v2): groups, tracks, devices, patterns,
+        sections, routing, notes and dependencies, plus the options it accepts and its saved presets. Use
+        list_templates to find names and preview_template to see what it would build in the open set."""
         lib = _library()
         try:
             entry = lib.entry(name)
@@ -212,8 +213,10 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def import_template(source: str, rename: str = "", overwrite: bool = False) -> Result:
-        """Import a template from JSON text or a .json file path. It is validated (schema, patterns, references)
-        and stored in your library; templates are data and are never executed."""
+        """Add a template to the producer's library from JSON text or a path to a .json file (as written by
+        export_template). It is validated (schema, patterns, references) before it is stored, and templates are
+        data, never executed. rename stores it under another name; overwrite replaces one with the same id.
+        Live is not needed; build it with build_template."""
         try:
             doc = _library().import_template(source if source.lstrip().startswith("{") else Path(source),
                                              overwrite=overwrite, rename=rename or None)
@@ -223,7 +226,9 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def export_template(name: str, filename: str = "", overwrite: bool = False) -> Result:
-        """Write a template as a portable .json file (format aca.template v2) to the app's exports folder."""
+        """Write one library template to a portable .json file (format aca.template v2) in the app's
+        exports/templates folder and return its path, to share or back up. Fails if the file exists unless
+        overwrite=true. Live is not needed. The reverse is import_template."""
         try:
             doc = _library().get(name)
         except tl.LibraryError as e:

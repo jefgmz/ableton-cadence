@@ -109,9 +109,11 @@ def _plan(idea: str, overrides: Optional[Dict[str, Any]], seed: Optional[int]) -
 def register(mcp: FastMCP) -> None:
     @mcp.tool()
     def interpret_idea(idea: str) -> Result:
-        """Read a musical idea in plain words (English or Spanish) into structured intent: style and subgenre,
-        hybrids, mood, energy, tempo, meter, key, instruments, exclusions, rhythm feel, complexity, output and
-        level. Shows which words set each field and which defaults will be assumed. Creates nothing."""
+        """Step 1 of 3 for an idea, read-only: show how Cadence reads the words, before any music is written.
+        Returns the structured intent (style and subgenre, hybrid, mood, energy, tempo, meter, key, instruments,
+        exclusions, rhythm feel, complexity, output, level), the words that set each field and the defaults it
+        will assume. Use it to check or correct the reading; to see the music use plan_from_idea, to put it in
+        Live use build_from_idea."""
         r = interpret(idea, _styles())
         return read_ok("Interpreted the idea.", {"intent": r.intent.model_dump(exclude_defaults=True),
                                                   "inferred_from": r.inferred, "assumptions": r.assumptions})
@@ -128,9 +130,10 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def get_style(style: str, subgenre: str = "", blend_with: str = "", blend_weight: float = 0.35) -> Result:
-        """Conventions of a style: tempo, groove (kick/snare/hats/swing), roles and pattern styles, harmony
-        approach, form and production techniques. blend_with describes a hybrid (blend_weight 0-1: how much the
-        second style colors the first)."""
+        """Read-only: the conventions of one style from the genre library: typical tempo, groove (kick, snare, hats,
+        swing, percussion), each role's pattern style and sounds, harmony, form and production tips. blend_with
+        names a second style for a hybrid; blend_weight (0-1) is how much it colors the first. Names come from
+        list_styles. Use it to explain a style; plan_from_idea already applies it."""
         lib = _styles()
         try:
             profile = lib.resolve(style, subgenre or None)
@@ -142,10 +145,10 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def plan_from_idea(idea: str, overrides: Optional[Dict[str, Any]] = None, seed: Optional[int] = None) -> Result:
-        """Turn an idea into a production plan without touching Live: style, tempo, key, progression with chord
-        functions, sections with energy, tracks with sounds and generated clips, explanations, assumptions and a
-        validation report. overrides take CreativeIntent fields (e.g. {"tempo_bpm": 100, "output": "song"}) and
-        win over the words. The same idea and seed always give the same plan."""
+        """Step 2 of 3 for an idea, read-only: write the music without touching Live. Returns style, tempo,
+        key, progression with chord functions, sections, tracks with sounds and their generated MIDI clips,
+        assumptions and a validation report. Use it to discuss or refine the music; build_from_idea takes the
+        same arguments when the producer wants it in Live. The same idea, overrides and seed give the same plan."""
         out = _plan(idea, overrides, seed)
         if not isinstance(out, tuple):
             return out
@@ -155,9 +158,11 @@ def register(mcp: FastMCP) -> None:
     @mcp.tool()
     def build_from_idea(idea: str, overrides: Optional[Dict[str, Any]] = None, seed: Optional[int] = None,
                         mode: Optional[str] = None) -> Result:
-        """Plan an idea and prepare it in Live as tracks, instruments, effects, one scene per section and one clip
-        per track and section. Returns a preview with an operation_id; nothing changes until
-        execute_production_plan runs it (every step verified, undone as a whole on failure)."""
+        """Step 3 of 3 for an idea: prepare it in the open Live set. Plans like plan_from_idea, then returns a
+        preview of every change (tracks, instruments, effects, one scene per section, one clip per track and
+        section, drum notes fitted to the kit's pads) with an operation_id. Nothing changes until
+        execute_production_plan(operation_id) runs it after the producer agrees; every step is read back and
+        the whole build is undone if one fails. Adds after existing tracks; never edits them."""
         out = _plan(idea, overrides, seed)
         if not isinstance(out, tuple):
             return out

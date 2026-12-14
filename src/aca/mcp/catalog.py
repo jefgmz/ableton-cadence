@@ -57,6 +57,65 @@ DESTRUCTIVE = {"delete_track", "modify_midi_notes", "vary_clip", "undo_last_oper
 # Changes Live only after approval, or not at all; never deletes: annotated as non-destructive writes.
 
 
+# Parameter descriptions shown to the model in each tool's input schema. Shared names first, then the ones
+# whose meaning depends on the tool. A description written in the tool's own signature always wins.
+PARAM_DOCS: Dict[str, str] = {
+    "mode": "guided (always ask), copilot or autopilot (run without asking); capped by the producer profile. "
+            "Omit to use the profile's mode.",
+    "track_index": "0-based track position as listed by get_session_context.",
+    "clip_index": "0-based clip slot (scene row) on that track.",
+    "scene_index": "0-based scene row.",
+    "device_index": "0-based device position on the track, as listed by get_track_details.",
+    "track_kind": "track (default), return or master.",
+    "expected_name": "The track's current name; the call is refused if it differs, so a moved track is never hit.",
+    "level": "beginner, intermediate or advanced; omit to use the producer profile's level.",
+    "idea": "The idea in plain words, English or Spanish, e.g. \"loop de cumbia en La menor a 96 bpm\".",
+    "overrides": "CreativeIntent fields that win over the words, e.g. {\"tempo_bpm\": 100, \"output\": \"song\"}.",
+    "seed": "Integer for a different take; the same inputs and seed always give the same music.",
+    "key": "Root note, e.g. C, F#, Bb.",
+    "scale": "Scale name, e.g. major, minor, dorian.",
+    "confirm": "true to run a step that deletes or replaces something; required for destructive plans.",
+    "operation_id": "The operation_id returned by the tool that prepared the plan.",
+    "create_in_live": "true to also prepare an example in Live (a plan to approve); false only explains.",
+    "overwrite": "true to replace an existing file or template with the same name.",
+    "filename": "File name without extension; defaults to the template or idea name.",
+    "name": "Name as shown in Live or in the library (matched ignoring case).",
+}
+TOOL_PARAM_DOCS: Dict[Tuple[str, str], str] = {
+    ("diagnose_project", "areas"): "Any of organization, arrangement, musical, technical; omit for all four.",
+    ("get_lesson", "topic"): "A topic or Live concept, e.g. groove, sidechain, scenes; omit to list the topics.",
+    ("get_style", "style"): "Style family or subgenre from list_styles, e.g. reggae, latin, cumbia.",
+    ("get_style", "subgenre"): "Subgenre of that family, e.g. steppers; omit for the family's own conventions.",
+    ("get_style", "blend_with"): "A second style for a hybrid, e.g. vallenato; omit for one style.",
+    ("get_style", "blend_weight"): "0-1: how much blend_with colors the first style (0.35 colors, 0.5 is even).",
+    ("add_arrangement_marker", "name"): "Locator name (Live 11 numbers locators and ignores it).",
+    ("add_arrangement_marker", "bar"): "1-based bar, in the song's time signature. Give bar or beat, not both.",
+    ("add_arrangement_marker", "beat"): "Position in beats (quarter notes) from the start. Give bar or beat, not both.",
+    ("rename_track", "name"): "The new name.",
+    ("export_template", "name"): "Template name or id from list_templates.",
+    ("get_template_details", "name"): "Template name or id from list_templates.",
+    ("import_template", "source"): "JSON text of an aca.template v2 document, or a path to a .json file.",
+    ("import_template", "rename"): "Store the template under this name instead of the one in the file.",
+    ("explain_pattern", "pattern"): "A library pattern as role/name, e.g. drums/one_drop; or give a clip instead.",
+    ("explain_progression", "progression"): "Roman numerals or chord names, e.g. \"ii V I\" or \"Am F C G\".",
+    ("teach_transition", "kind"): "build, fill, breakdown, drop, riser or filter_sweep.",
+    ("create_exercise", "focus"): "drums, groove, harmony or arrangement; omit to pick from the project.",
+    ("ask_coach", "question"): "The producer's question in their own words.",
+}
+
+
+def describe_parameters(tool_name: str, schema: Dict[str, object]) -> None:
+    """Fill in missing parameter descriptions of one tool's input schema, in place."""
+    props = schema.get("properties")
+    if not isinstance(props, dict):
+        return
+    for param, spec in props.items():  # pyright: ignore[reportUnknownVariableType]
+        if isinstance(spec, dict) and "description" not in spec:
+            text = TOOL_PARAM_DOCS.get((tool_name, str(param))) or PARAM_DOCS.get(str(param))  # pyright: ignore[reportUnknownArgumentType]
+            if text:
+                spec["description"] = text
+
+
 def group_of(tool: str) -> str | None:
     return next((gid for gid, _, tools in GROUPS if tool in tools), None)
 
@@ -89,6 +148,7 @@ def apply(mcp: FastMCP, profile: str | None = None) -> Dict[str, object]:
             removed.append(tool_name)
             continue
         tools[tool_name].annotations = tool_annotations(tool_name)
+        describe_parameters(tool_name, tools[tool_name].parameters)
     return {"profile": name, "tools": len(tools), "removed": removed}
 
 
@@ -97,5 +157,5 @@ def describe(active: Dict[str, object] | None = None) -> Dict[str, object]:
             "active": active or {}, "groups": [{"id": gid, "title": title, "tools": tools} for gid, title, tools in GROUPS]}
 
 
-__all__ = ["DESTRUCTIVE", "ESSENTIALS", "GROUPS", "PROFILES", "READ_ONLY", "STANDARD", "apply", "describe",
+__all__ = ["DESTRUCTIVE", "ESSENTIALS", "GROUPS", "PROFILES", "READ_ONLY", "STANDARD", "apply", "describe", "describe_parameters",
            "group_of", "selected_profile", "tool_annotations"]

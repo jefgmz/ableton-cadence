@@ -10,6 +10,8 @@
 - **Adding to a set that already has music** keeps its tempo and key, and labels the new tracks and scene with the
   style ("Steppers · Bass") when the plain names are taken.
 - Drum and percussion tracks reach for a kit with sounds before an empty Drum Rack.
+- **Clearer tool descriptions**: the idea tools say which step each one is (interpret → plan → build), the coach
+  tools say when to use which, and every parameter of those tools is described in its schema.
 
 ## 0.2.1 — fixes (Dec 2026)
 

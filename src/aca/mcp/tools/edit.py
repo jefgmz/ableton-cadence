@@ -59,8 +59,8 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def rename_track(track_index: int, name: str, track_kind: str = "track", mode: Optional[str] = None) -> Result:
-        """Rename a track or return. 
-        mode: guided | copilot | autopilot, capped by the producer profile (autopilot only if allowed there)."""
+        """Rename one track (track_kind "track") or return track ("return"); the master cannot be renamed. Returns
+        a plan to approve; undo restores the old name. mode: guided | copilot | autopilot, capped by the producer profile (autopilot only if allowed there)."""
         return SERVICE.change([{"op": "track.set_properties",
                                 "args": {"track_index": track_index, "track_kind": track_kind, "name": name}}],
                               mode, title="rename track %d" % track_index)
@@ -140,8 +140,9 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def duplicate_clip(track_index: int, clip_index: int, mode: Optional[str] = None) -> Result:
-        """Duplicate a Session clip into the next slot below (Live's own Duplicate). 
-        mode: guided | copilot | autopilot, capped by the producer profile (autopilot only if allowed there)."""
+        """Copy a Session clip into the slot below it on the same track, like Live's Duplicate (the original stays).
+        Returns a plan to approve; undo removes the copy. To change notes on the copy use vary_clip or
+        modify_midi_notes. mode: guided | copilot | autopilot, capped by the producer profile (autopilot only if allowed there)."""
         return SERVICE.change([{"op": "clip.duplicate", "args": {"track_index": track_index, "clip_index": clip_index}}],
                               mode, title="duplicate clip")
 
@@ -172,9 +173,10 @@ def register(mcp: FastMCP) -> None:
     @mcp.tool()
     def add_arrangement_marker(name: str, bar: Optional[float] = None, beat: Optional[float] = None,
                                mode: Optional[str] = None) -> Result:
-        """Place an Arrangement locator at a bar (1-based) or beat. Live 11 numbers locators instead of naming
-        them, and cannot place them past the end of the Arrangement; both are reported. 
-        mode: guided | copilot | autopilot, capped by the producer profile (autopilot only if allowed there)."""
+        """Add one Arrangement locator at a bar (1-based, using the song's time signature) or a beat; give exactly
+        one of them. Live 11 numbers locators instead of naming them and cannot place one past the end of the
+        Arrangement; the result says when either happened. Returns a plan to approve. For many sections at once
+        use create_song_structure. mode: guided | copilot | autopilot, capped by the producer profile (autopilot only if allowed there)."""
         if (bar is None) == (beat is None):
             return error("input.invalid", "give exactly one of bar (1-based) or beat")
         if beat is None:
@@ -222,7 +224,9 @@ def register(mcp: FastMCP) -> None:
 
     @mcp.tool()
     def get_device_parameters(track_index: int, device_index: int, track_kind: str = "track") -> Result:
-        """Parameters of one device: name, value, range. Most native parameters are normalized 0..1."""
+        """Read-only: every parameter of one device, with its name, current value, min and max, so
+        set_device_parameter can be given a valid name and value. Find device_index with get_track_details.
+        Most native parameters are normalized 0..1; is_quantized marks switches and mode selectors."""
         live = SERVICE.connected()
         if isinstance(live, dict):
             return live
