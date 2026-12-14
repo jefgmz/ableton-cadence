@@ -33,8 +33,8 @@ with a small Remote Script that runs inside Live.
 ## What it does
 
 - **From an idea to a session.** Style, tempo, key, harmony, form, parts and sounds, planned together and built as
-  tracks, scenes and editable MIDI. 18 style families and 40 subgenres: house, techno, hip-hop, pop, rock, R&B,
-  jazz, ambient and cinematic, plus reggae, ska, salsa, cumbia, bolero, bachata and more. You can also define your
+  tracks, scenes and editable MIDI. 18 style families and 41 subgenres: house, techno, hip-hop, pop, rock, R&B,
+  jazz, ambient and cinematic, plus reggae, ska, salsa, cumbia, vallenato, bolero, bachata and more. You can also define your
   own styles.
 - **Parts that sound played, not programmed.** Chords are voice-led across the progression (no clusters, rootless
   over a bass). One swing is shared by every part. Four-bar phrases close the way a player would close them, and

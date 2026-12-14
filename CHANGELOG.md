@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 — a bass that leads, vallenato, a smaller default (Dec 2026)
 
 - **The default tool profile is now standard (34 tools)**, as the install guides already recommended. Pass
   `--profile full` or set `ACA_TOOL_PROFILE=full` to keep all 50 tools.

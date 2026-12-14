@@ -1,6 +1,6 @@
 [project]
 name = "ableton-cadence"
-version = "0.2.1"
+version = "0.3.0"
 description = "Cadence: a music production assistant for Ableton Live, over MCP"
 readme = "README.md"
 requires-python = ">=3.10"

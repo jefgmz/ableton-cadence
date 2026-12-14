@@ -19,7 +19,7 @@ idea text ──► intent ──► styles ──► compose / arrange ──�
 | `aca.theory.harmony` | Intervals, 24 chord qualities, inversions, diatonic chords, function (T/S/D) and tension, progression grammars with scoring, explanations | theory.core |
 | `aca.rhythm` | Meter-aware grids and metric weight, euclidean rhythms, syncopation, accents, half/double time, displacement, evolving bars, convention-driven drums with phrase pickups | theory |
 | `aca.rhythm.feel` | One feel per piece: swing as a time warp (sixteenths or eighths), humanisation that keeps chords together and beats anchored, phrase velocity arc, pocket, overlap trimming (D27) | — |
-| `aca.styles` | Genre Knowledge Engine: 18 families / 40 subgenres as JSON (`data/styles/`), subgenre inheritance, text lookup, hybrid blending, user-defined styles, profile validation | theory, rhythm |
+| `aca.styles` | Genre Knowledge Engine: 18 families / 41 subgenres as JSON (`data/styles/`), subgenre inheritance, text lookup, hybrid blending, user-defined styles, profile validation | theory, rhythm |
 | `aca.intent` | Intent Interpreter: deterministic lexicon parser (English and Spanish) → `CreativeIntent`, recording which words set each field and which defaults will be assumed | styles, contracts |
 | `aca.compose` | MIDI Generator: tempo/key/progression choice, mode-aware harmony, diatonic extensions, per-role parts (drums, percussion, bass, chords, keys, pad, lead, arp), phrase-built melodies, register fitting, energy and complexity | theory, rhythm, styles, midi |
 | `aca.arrange` | Arrangement Engine: genre-specific forms, energy per section, which roles play, and edits (extend, insert, remove, add/remove role, simplify, vary, fit length) | contracts |
